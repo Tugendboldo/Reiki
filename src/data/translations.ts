@@ -21,7 +21,7 @@ export const translations = {
       timeToExplore: 'Zeit zum Erforschen.',
       pathToIntegrate: 'Ein Weg zur Integration.',
       bookAppointment: 'In den Kreis kommen',
-      discoverServices: 'Reiki lernen wollen'
+      discoverServices: 'Reiki lernen'
     },
     features: {
       holisticHealing: {
