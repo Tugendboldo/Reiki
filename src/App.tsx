@@ -234,6 +234,45 @@ function App() {
         </div>
       </section>
 
+      {/* Workshop Banner */}
+      <section id="workshops" className="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-teal-50 via-cyan-50 to-purple-50/40">
+        <div className="max-w-5xl mx-auto">
+          <div className="relative overflow-hidden rounded-3xl shadow-xl group cursor-pointer"
+            onClick={() => handleServiceClick('makramee-workshops')}
+          >
+            <div className="absolute inset-0 z-0">
+              <img
+                src="/photo_2026-08-14_17-52-21.jpg"
+                alt="Workshops"
+                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+              <div className="absolute inset-0 bg-gradient-to-r from-teal-900/85 via-teal-900/70 to-teal-900/40"></div>
+            </div>
+
+            <div className="relative z-10 p-8 md:p-12 lg:p-16">
+              <div className="inline-flex items-center space-x-2 bg-teal-500/30 backdrop-blur-sm text-teal-50 px-4 py-2 rounded-full text-sm font-medium mb-6">
+                <Sparkles className="w-4 h-4" />
+                <span>{t.workshopBanner.badge}</span>
+              </div>
+              <h2 className="text-3xl md:text-4xl font-light text-white mb-6 leading-tight">
+                {t.workshopBanner.title}
+                <span className="block text-teal-300 font-normal">{t.workshopBanner.titleHighlight}</span>
+              </h2>
+              <p className="text-lg text-stone-200 mb-8 leading-relaxed max-w-2xl font-light">
+                {t.workshopBanner.description}
+              </p>
+              <button
+                onClick={(e) => { e.stopPropagation(); handleServiceClick('makramee-workshops'); }}
+                className="inline-flex items-center gap-2 px-6 py-3 bg-teal-600 hover:bg-teal-700 text-white rounded-lg text-sm tracking-wide transition-all duration-300 transform hover:scale-105 shadow-lg"
+              >
+                <Sparkles className="w-5 h-5" />
+                <span>{t.workshopBanner.buttonText}</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Approach Section */}
       <section id="approach" className="pt-20 pb-4 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-cyan-50 via-purple-50/30 to-pink-50/40">
         <div className="max-w-6xl mx-auto">
@@ -414,45 +453,6 @@ function App() {
                   className="w-full rounded-2xl shadow-lg"
                 />
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Workshop Banner */}
-      <section id="workshops" className="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-teal-50 via-cyan-50 to-purple-50/40">
-        <div className="max-w-5xl mx-auto">
-          <div className="relative overflow-hidden rounded-3xl shadow-xl group cursor-pointer"
-            onClick={() => handleServiceClick('makramee-workshops')}
-          >
-            <div className="absolute inset-0 z-0">
-              <img
-                src="/photo_2026-08-14_17-52-21.jpg"
-                alt="Workshops"
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-r from-teal-900/85 via-teal-900/70 to-teal-900/40"></div>
-            </div>
-
-            <div className="relative z-10 p-8 md:p-12 lg:p-16">
-              <div className="inline-flex items-center space-x-2 bg-teal-500/30 backdrop-blur-sm text-teal-50 px-4 py-2 rounded-full text-sm font-medium mb-6">
-                <Sparkles className="w-4 h-4" />
-                <span>{t.workshopBanner.badge}</span>
-              </div>
-              <h2 className="text-3xl md:text-4xl font-light text-white mb-6 leading-tight">
-                {t.workshopBanner.title}
-                <span className="block text-teal-300 font-normal">{t.workshopBanner.titleHighlight}</span>
-              </h2>
-              <p className="text-lg text-stone-200 mb-8 leading-relaxed max-w-2xl font-light">
-                {t.workshopBanner.description}
-              </p>
-              <button
-                onClick={(e) => { e.stopPropagation(); handleServiceClick('makramee-workshops'); }}
-                className="inline-flex items-center gap-2 px-6 py-3 bg-teal-600 hover:bg-teal-700 text-white rounded-lg text-sm tracking-wide transition-all duration-300 transform hover:scale-105 shadow-lg"
-              >
-                <Sparkles className="w-5 h-5" />
-                <span>{t.workshopBanner.buttonText}</span>
-              </button>
             </div>
           </div>
         </div>
