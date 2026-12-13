@@ -899,17 +899,15 @@ export const translations = {
       brandSubtitle: 'Reiki & Acompañamiento Holístico'
     },
     hero: {
-      badge: 'Maestra Reiki Certificada',
-      title: 'Bienvenido a ',
-      titleHighlight: 'Erika Natural Healing',
-      subtitle: 'Cuando el cuerpo descansa, la energía recuerda su equilibrio natural.',
-      description: 'Aquí encontrarás mis servicios: sesiones individuales y formaciones en Reiki Usui Tibetano y Reiki tradicional japonés, además de espacios vivenciales que te llevan, con suavidad, de vuelta a tu cuerpo, tu presencia y tu percepción interior. Tómate tu tiempo para explorar – y descubre lo que resuena contigo ahora.',
+      badge: 'Maestra de Reiki federada · más de 12 años',
+      title: 'Cuidas de todo.',
+      titleHighlight: 'Aquí aprendes a ser hogar para ti.',
+      subtitle: 'Círculos y formaciones de Reiki, talleres y sesiones, online y en Hannover, para mujeres que quieren dejar de vivir en automático.',
+      description: 'Resuelves, trabajas, sostienes a otros. Y cuando por fin hay silencio, no sabes muy bien cómo estar contigo. No te falta fuerza. Quizás te falta un lugar donde no tengas que usarla. Aquí nada se fuerza.',
       featuresHeading: 'Todas las propuestas nacen del mismo respeto: el respeto por tu ritmo individual. Aquí nada se fuerza. Solo se crea un espacio protegido – un espacio donde la sanación puede mostrarse, en cuanto la calma, la apertura y la confianza estén presentes.',
-      spaceToHold: 'Un espacio para sostener.',
-      timeToExplore: 'Un tiempo para explorar.',
-      pathToIntegrate: 'Un proceso para integrar.',
-      bookAppointment: 'Reservar Cita',
-      discoverServices: 'Descubrir Servicios'
+      spaceToHold: '¿Te pasa?',
+      bookAppointment: 'Ven al círculo',
+      discoverServices: 'Quiero aprender Reiki'
     },
     features: {
       holisticHealing: {

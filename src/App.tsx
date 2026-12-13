@@ -66,7 +66,7 @@ function App() {
               alt="Erika Natural Healing Logo" 
               className="h-10 w-10 rounded-full object-cover"
             />
-            <span className="hidden sm:block text-sm font-medium tracking-wide text-stone-700">
+            <span className="text-xs sm:text-sm font-medium tracking-wide text-stone-700">
               Erika Natural Healing
             </span>
           </button>
@@ -139,14 +139,17 @@ function App() {
               {t.hero.subtitle}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-start">
-              <button className="relative z-10 px-6 py-3 bg-teal-700 hover:bg-teal-800 text-white rounded-lg text-sm tracking-wide transition-colors">
+              <button 
+                onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                className="relative z-10 px-6 py-3 bg-teal-700 hover:bg-teal-800 text-white rounded-lg text-sm tracking-wide transition-colors"
+              >
                 <div className="flex items-center space-x-2">
                   <Calendar className="w-5 h-5" />
                   <span>{t.hero.bookAppointment}</span>
                 </div>
               </button>
               <button 
-                onClick={() => document.getElementById('features')?.scrollIntoView({ behavior: 'smooth' })}
+                onClick={() => handleServiceClick('fortbildungskurse')}
                 className="relative z-10 px-6 py-3 border border-white/30 hover:border-white/60 text-white rounded-lg text-sm tracking-wide transition-colors"
               >
                 {t.hero.discoverServices}
@@ -157,31 +160,20 @@ function App() {
       </section>
 
       {/* Hero Tagline */}
-      <section className="pt-16 pb-6 px-6 sm:px-10 lg:px-16 bg-stone-50">
-        <div className="max-w-5xl mx-auto">
-          <div className="grid md:grid-cols-3 gap-4 md:gap-8 text-center">
-            <p className="text-lg md:text-xl font-medium text-teal-700">
-              {t.hero.spaceToHold}
-            </p>
-            <p className="text-lg md:text-xl font-medium text-teal-700">
-              {t.hero.timeToExplore}
-            </p>
-            <p className="text-lg md:text-xl font-medium text-teal-700">
-              {t.hero.pathToIntegrate}
-            </p>
-          </div>
+      <section className="pt-16 pb-14 px-6 sm:px-10 lg:px-16 bg-stone-50">
+        <div className="max-w-2xl mx-auto text-center">
+          <h2 className="text-2xl md:text-3xl font-medium text-teal-700 mb-4">
+            {t.hero.spaceToHold}
+          </h2>
+          <p className="text-base md:text-lg text-stone-700 font-light leading-relaxed">
+            {t.hero.description}
+          </p>
         </div>
       </section>
 
       {/* Features Section */}
       <section id="features" className="pt-6 pb-16 px-4 sm:px-6 lg:px-8 bg-stone-50">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl mx-auto mb-10 bg-white/70 backdrop-blur-sm border border-teal-100 rounded-2xl p-6 md:p-8 shadow-sm">
-            <p className="text-center text-base md:text-lg text-stone-700 font-light leading-relaxed">
-              {t.hero.description}
-            </p>
-          </div>
-
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             <button
               onClick={() => handleServiceClick('reiki')}
