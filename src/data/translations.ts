@@ -11,17 +11,17 @@ export const translations = {
       brandSubtitle: 'Reiki & ganzheitliche Begleitung'
     },
     hero: {
-      badge: 'Federierte Reiki-Meisterin · über 12 Jahre',
-      title: 'Du kümmerst dich um alles.',
-      titleHighlight: 'Hier lernst du, dir selbst ein Zuhause zu sein.',
-      subtitle: 'Reiki-Kreise und Ausbildungen, Workshops und Sitzungen – online und in Hannover – für Frauen, die aufhören wollen, im Autopiloten zu leben.',
-      description: 'Du erledigst, du arbeitest, du hältst andere. Und wenn endlich Stille einkehrt, weißt du nicht recht, wie du bei dir selbst sein sollst. Dir fehlt es nicht an Kraft. Vielleicht fehlt dir nur ein Ort, an dem du sie nicht brauchst. Hier wird nichts erzwungen.',
+      badge: 'Zertifizierte Reiki-Meisterin',
+      title: 'Willkommen bei ',
+      titleHighlight: 'Erika Natural Healing',
+      subtitle: 'Wenn der Körper zur Ruhe kommt, erinnert sich die Energie an ihre natürlich Harmonie.',
+      description: 'Hier findest du meine Angebote: persönliche Sitzungen und Ausbildungen in Reiki Usui Tibetano und traditionellem japanischem Reiki, sowie erfahrungsbasierte Räume, die dich sanft zurück zu deinem Körper, deiner Präsenz und deiner inneren Wahrnehmung führen. Schau dich in Ruhe um – und finde, was gerade zu dir passt.',
       featuresHeading: 'Alle Angebote entstehen aus demselben Respekt: dem Respekt vor deinem individuellen Rhythmus. Nichts wird hier erzwungen. Es entsteht lediglich ein geschützter Raum – ein Raum, in dem sich Heilung zeigen kann, sobald Ruhe, Offenheit und Vertrauen da sind.',
-      spaceToHold: 'Kennst du das?',
+      spaceToHold: 'Ein Raum zum Halten.',
       timeToExplore: 'Zeit zum Erforschen.',
       pathToIntegrate: 'Ein Weg zur Integration.',
-      bookAppointment: 'In den Kreis kommen',
-      discoverServices: 'Reiki lernen'
+      bookAppointment: 'Termin buchen',
+      discoverServices: 'Leistungen entdecken'
     },
     features: {
       holisticHealing: {
@@ -455,17 +455,17 @@ export const translations = {
       brandSubtitle: 'Reiki & Holistic Support'
     },
     hero: {
-      badge: 'Federated Reiki Master · over 12 years',
-      title: 'You take care of everything.',
-      titleHighlight: 'Here you learn to be a home for yourself.',
-      subtitle: 'Reiki circles and trainings, workshops and sessions – online and in Hannover – for women who want to stop living on autopilot.',
-      description: 'You solve, you work, you hold others. And when there is finally silence, you are not quite sure how to be with yourself. You are not lacking strength. Perhaps you are lacking a place where you don´t have to use it. Nothing here is forced.',
+      badge: 'Certified Reiki Master',
+      title: 'Welcome to ',
+      titleHighlight: 'Erika Natural Healing',
+      subtitle: 'When the body comes to rest, energy remembers its natural harmony.',
+      description: 'Here you´ll find what I offer: individual sessions and trainings in Usui Tibetan Reiki and traditional Japanese Reiki, along with experiential spaces that gently guide you back to your body, your presence, and your inner awareness. Take your time to look around – and discover what resonates with you right now.',
       featuresHeading: 'Every offering comes from the same respect: respect for your individual rhythm. Nothing here is forced. What emerges is simply a protected space – a space where healing can reveal itself, once calm, openness, and trust are present.',
-      spaceToHold: 'Does that sound familiar?',
+      spaceToHold: 'A space to hold.',
       timeToExplore: 'Time to explore.',
       pathToIntegrate: 'A path to integrate.',
-      bookAppointment: 'Join the circle',
-      discoverServices: 'I want to learn Reiki'
+      bookAppointment: 'Book Appointment',
+      discoverServices: 'Discover Services'
     },
     features: {
       holisticHealing: {
