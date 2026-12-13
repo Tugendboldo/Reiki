@@ -48,7 +48,7 @@ export const translations = {
       intro: 'Ich bin Erika Yuliana Castro.',
       introDescription: 'Ich begleite Menschen auf ihrem Weg zurück zu sich selbst – durch Reiki, Körperarbeit und ein tiefes Lauschen auf das, was Körper und Energie zu sagen haben. Denn ich glaube: Heilung lässt sich nicht erzwingen. Sie zeigt sich von selbst – in dem Moment, in dem sich dein Körper sicher, gehalten und wirklich präsent fühlt.',
       philosophyTitle: 'Meine Philosophie',
-      philosophy: 'Meine Praxis gründet auf dem Usui-Tibetischen Reiki sowie dem traditionellen japanischen Reiki. Für mich ist Heilung kein Ziel, das man erreichen oder erzwingen kann – sie ist ein natürlicher Vorgang, der sich entfaltet, sobald dein Körper Sicherheit, Ruhe und Präsenz erfährt. Deshalb betrachte ich Körper, Energie und emotionale Prozesse nie getrennt, sondern immer als ein Ganzes.',
+      philosophy: 'Vielleicht fragst du dich, worauf meine Arbeit eigentlich basiert. Hier eine ehrliche Antwort: Meine Praxis gründet auf dem Usui-Tibetischen Reiki sowie dem traditionellen japanischen Reiki. Für mich ist Heilung kein Ziel, das man erreichen oder erzwingen kann – sie ist ein natürlicher Vorgang, der sich entfaltet, sobald dein Körper Sicherheit, Ruhe und Präsenz erfährt. Deshalb betrachte ich Körper, Energie und emotionale Prozesse nie getrennt, sondern immer als ein Ganzes.',
       credentialsTitle: 'Meine Qualifikationen',
       credentials: 'Ich bin Reiki-Meisterin im Usui-Tibetischen Reiki, anerkannt und federiert bei der Asociación Española de Reiki. Das bedeutet konkret: Ich bin berechtigt, Reiki-Ausbildungen in allen Stufen anzubieten, zu zertifizieren und selbst neue Reiki-Meister:innen auszubilden – immer im Einklang mit der Tradition, professioneller Ethik und dem individuellen Tempo jedes Menschen.',
       trainingTitle: 'Meine Weiterbildung',
@@ -492,7 +492,7 @@ export const translations = {
       intro: 'I am Erika Yuliana Castro.',
       introDescription: 'I accompany people on their journey back to themselves – through Reiki, bodywork, and a deep listening to what the body and energy have to say. Because I believe healing can´t be forced. It reveals itself on its own – in the moment your body feels safe, held, and truly present.',
       philosophyTitle: 'My Philosophy',
-      philosophy: 'My practice is grounded in Usui Tibetan Reiki and traditional Japanese Reiki. To me, healing isn´t a goal to be reached or forced — it´s a natural process that unfolds the moment your body experiences safety, calm, and presence. That´s why I never separate body, energy, and emotional processes; I always see them as one whole.',
+      philosophy: 'You might be wondering what my work is actually built on. Here´s an honest answer: My practice is grounded in Usui Tibetan Reiki and traditional Japanese Reiki. To me, healing isn´t a goal to be reached or forced — it´s a natural process that unfolds the moment your body experiences safety, calm, and presence. That´s why I never separate body, energy, and emotional processes; I always see them as one whole.',
       credentialsTitle: 'My Qualifications',
       credentials: 'I am a Reiki Master in Usui Tibetan Reiki, recognized and federated by the Asociación Española de Reiki. In practice, this means I´m authorized to offer Reiki training at every level, certify it, and train new Reiki Masters myself — always in alignment with tradition, professional ethics, and each person´s individual pace.',
       trainingTitle: 'Continuing Education',
@@ -899,15 +899,17 @@ export const translations = {
       brandSubtitle: 'Reiki & Acompañamiento Holístico'
     },
     hero: {
-      badge: 'Maestra de Reiki federada · más de 12 años',
-      title: 'Cuidas de todo.',
-      titleHighlight: 'Aquí aprendes a ser hogar para ti.',
-      subtitle: 'Círculos y formaciones de Reiki, talleres y sesiones, online y en Hannover, para mujeres que quieren dejar de vivir en automático.',
-      description: 'Resuelves, trabajas, sostienes a otros. Y cuando por fin hay silencio, no sabes muy bien cómo estar contigo. No te falta fuerza. Quizás te falta un lugar donde no tengas que usarla. Aquí nada se fuerza.',
+      badge: 'Maestra Reiki Certificada',
+      title: 'Bienvenido a ',
+      titleHighlight: 'Erika Natural Healing',
+      subtitle: 'Cuando el cuerpo descansa, la energía recuerda su equilibrio natural.',
+      description: 'Aquí encontrarás mis servicios: sesiones individuales y formaciones en Reiki Usui Tibetano y Reiki tradicional japonés, además de espacios vivenciales que te llevan, con suavidad, de vuelta a tu cuerpo, tu presencia y tu percepción interior. Tómate tu tiempo para explorar – y descubre lo que resuena contigo ahora.',
       featuresHeading: 'Todas las propuestas nacen del mismo respeto: el respeto por tu ritmo individual. Aquí nada se fuerza. Solo se crea un espacio protegido – un espacio donde la sanación puede mostrarse, en cuanto la calma, la apertura y la confianza estén presentes.',
-      spaceToHold: '¿Te pasa?',
-      bookAppointment: 'Ven al círculo',
-      discoverServices: 'Quiero aprender Reiki'
+      spaceToHold: 'Un espacio para sostener.',
+      timeToExplore: 'Un tiempo para explorar.',
+      pathToIntegrate: 'Un proceso para integrar.',
+      bookAppointment: 'Reservar Cita',
+      discoverServices: 'Descubrir Servicios'
     },
     features: {
       holisticHealing: {
