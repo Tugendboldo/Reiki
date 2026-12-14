@@ -24,7 +24,6 @@ export interface Translations {
     pathToIntegrate: string;
     bookAppointment: string;
     discoverServices: string;
-    thirdButton: string;
   };
   
   // Features

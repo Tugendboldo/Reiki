@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Phone, MapPin, Clock, Heart, Sparkles, Menu, X, Star, User, Activity, Compass, Award, BookOpen, Shield, Quote } from 'lucide-react';
+import { Phone, MapPin, Clock, Heart, Sparkles, Menu, X, Star, User, Calendar, Activity, Compass, Award, BookOpen, Shield, Quote } from 'lucide-react';
 import { BioenergetischeMassage, Reiki, Kristalltherapie, Fortbildungskurse, MakrameeWorkshops } from './components/ServicePages';
 import { LanguageSelector } from './components/LanguageSelector';
 import { LeafletMap } from './components/LeafletMap';
@@ -127,35 +127,33 @@ function App() {
         
         {/* Content */}
         <div className="relative z-10 w-full py-20">
-          <div className="text-left max-w-[700px]">
-            <div className="relative z-10 inline-block px-4 py-1.5 rounded-full bg-teal-700/80 text-teal-50 text-[11px] sm:text-[13px] tracking-widest uppercase mb-6">
+          <div className="text-left">
+            <div className="relative z-10 inline-block px-4 py-1.5 rounded-full bg-teal-700/80 text-teal-50 text-xs tracking-widest uppercase mb-6">
               <Sparkles className="w-4 h-4 inline mr-1.5" />
               <span>{t.hero.badge}</span>
             </div>
-            <h1 className="relative z-10 text-[28px] sm:text-[44px] font-light text-white leading-tight mb-4 drop-shadow-lg whitespace-pre-line">
-              {t.hero.title}
+            <h1 className="relative z-10 text-4xl md:text-6xl font-light text-white leading-tight mb-6 drop-shadow-lg">
+              {t.hero.title}{' '}
+              <span className="block text-teal-300 font-normal">{t.hero.titleHighlight}</span>
             </h1>
-            <p className="relative z-10 text-[16px] sm:text-[18px] text-stone-100 mb-8 leading-[1.6] drop-shadow-md font-light">
+            <p className="relative z-10 text-base sm:text-lg md:text-xl text-stone-100 mb-8 leading-relaxed drop-shadow-md font-light max-w-3xl whitespace-pre-line">
               {t.hero.subtitle}
             </p>
-            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-start">
+            <div className="flex flex-col sm:flex-row gap-4 justify-start">
               <button
                 onClick={() => handleServiceClick('reiki')}
-                className="relative z-10 px-5 py-2.5 sm:px-6 sm:py-3 bg-teal-700 hover:bg-teal-800 text-white text-[16px] rounded-lg tracking-wide transition-colors"
+                className="relative z-10 px-6 py-3 bg-teal-700 hover:bg-teal-800 text-white rounded-lg text-sm tracking-wide transition-colors"
               >
-                {t.hero.bookAppointment}
+                <div className="flex items-center space-x-2">
+                  <Calendar className="w-5 h-5" />
+                  <span>{t.hero.bookAppointment}</span>
+                </div>
               </button>
               <button
                 onClick={() => handleServiceClick('fortbildungskurse')}
-                className="relative z-10 px-5 py-2.5 sm:px-6 sm:py-3 border border-white/30 hover:border-white/60 text-white text-[16px] rounded-lg tracking-wide transition-colors"
+                className="relative z-10 px-6 py-3 border border-white/30 hover:border-white/60 text-white rounded-lg text-sm tracking-wide transition-colors"
               >
                 {t.hero.discoverServices}
-              </button>
-              <button
-                onClick={() => document.getElementById('workshops')?.scrollIntoView({ behavior: 'smooth' })}
-                className="relative z-10 px-5 py-2.5 sm:px-6 sm:py-3 border border-white/30 hover:border-white/60 text-white text-[16px] rounded-lg tracking-wide transition-colors"
-              >
-                {t.hero.thirdButton}
               </button>
             </div>
           </div>
@@ -165,19 +163,11 @@ function App() {
       {/* Hero Tagline */}
       <section className="pt-16 pb-6 px-6 sm:px-10 lg:px-16 bg-stone-50">
         <div className="max-w-5xl mx-auto">
-          {isDe ? (
-            <div className="flex flex-col gap-4 md:gap-6 text-center max-w-2xl mx-auto">
-              <p className="text-[20px] sm:text-[22px] font-medium text-teal-700">{t.hero.spaceToHold}</p>
-              <p className="text-[20px] sm:text-[22px] font-medium text-teal-700">{t.hero.timeToExplore}</p>
-              <p className="text-[20px] sm:text-[22px] font-medium text-teal-700">{t.hero.pathToIntegrate}</p>
-            </div>
-          ) : (
-            <div className="grid md:grid-cols-3 gap-4 md:gap-8 text-center">
-              <p className="text-[20px] sm:text-[22px] font-medium text-teal-700">{t.hero.spaceToHold}</p>
-              <p className="text-[20px] sm:text-[22px] font-medium text-teal-700">{t.hero.timeToExplore}</p>
-              <p className="text-[20px] sm:text-[22px] font-medium text-teal-700">{t.hero.pathToIntegrate}</p>
-            </div>
-          )}
+          <div className="grid md:grid-cols-3 gap-4 md:gap-8 text-center">
+            <p className="text-lg md:text-xl font-medium text-teal-700">{t.hero.spaceToHold}</p>
+            <p className="text-lg md:text-xl font-medium text-teal-700">{t.hero.timeToExplore}</p>
+            <p className="text-lg md:text-xl font-medium text-teal-700">{t.hero.pathToIntegrate}</p>
+          </div>
         </div>
       </section>
 
