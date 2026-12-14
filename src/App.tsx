@@ -182,7 +182,11 @@ function App() {
                   <Icon className={`w-5 h-5 ${isRose ? 'text-[#B76E79]' : 'text-[#1B6B5A]'}`} />
                 </div>
                 <h3 className="font-serif text-xl text-[#1E2B28] mb-3">{card.title}</h3>
-                <p className="text-[14px] sm:text-[15px] text-[#3A4A46] leading-[1.75]">{card.text}</p>
+                <div className="space-y-3">
+                  {card.text.split('\n\n').map((paragraph, i) => (
+                    <p key={i} className="text-[14px] sm:text-[15px] text-[#3A4A46] leading-[1.75]">{paragraph}</p>
+                  ))}
+                </div>
               </div>
             );
           })}
