@@ -129,6 +129,7 @@ function App() {
         {/* Content */}
         <div className="relative z-10 w-full py-20">
           <div className="text-left max-w-[700px]">
+            <div className="w-10 h-px bg-[#D99B9B] mb-6" aria-hidden="true"></div>
             <div className="relative z-10 text-[11px] sm:text-[12px] tracking-widest uppercase text-[#F5F2EB] mb-5">
               {t.hero.badge}
             </div>
@@ -159,6 +160,7 @@ function App() {
       {/* Hero Tagline */}
       <section className="py-20 px-6 sm:px-10 lg:px-16 bg-[#F9F7F2]">
         <div className="max-w-2xl mx-auto text-center">
+          <div className="w-10 h-px bg-[#D99B9B] mx-auto mb-10" aria-hidden="true"></div>
           <div className="space-y-2 mb-10">
             {t.manifesto.lines.map((line, index) => (
               <p key={index} className="font-serif text-[26px] sm:text-[30px] text-[#1B6B5A] leading-snug">{line}</p>
@@ -184,7 +186,7 @@ function App() {
                 onClick={() => handleServiceClick(serviceKeys[index])}
                 className="text-left p-8 bg-[#FCFBF9] border border-[#E6E2D8] rounded-2xl shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 cursor-pointer"
               >
-                <span className="inline-block text-[11px] tracking-widest uppercase text-[#1B6B5A] bg-[#1B6B5A]/10 px-3 py-1 rounded-full mb-4">
+                <span className={`inline-block text-[11px] tracking-widest uppercase px-3 py-1 rounded-full mb-4 ${index % 2 === 0 ? 'text-[#1B6B5A] bg-[#1B6B5A]/10' : 'text-[#B76E79] bg-[#E8C5CE]/60'}`}>
                   {item.modality}
                 </span>
                 <h3 className="font-serif text-2xl text-[#1E2B28] mb-3">{item.title}</h3>
@@ -239,16 +241,16 @@ function App() {
       </section>
 
       {/* Approach Section */}
-      <section id="approach" className="pt-20 pb-4 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-cyan-50 via-purple-50/30 to-pink-50/40">
+      <section id="approach" className="pt-20 pb-4 px-4 sm:px-6 lg:px-8 bg-[#F9F2F4]">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <div className="inline-flex items-center space-x-2 bg-gradient-to-r from-cyan-100 to-purple-100 text-purple-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
+            <div className="inline-flex items-center space-x-2 bg-[#E8C5CE]/50 text-[#1B6B5A] px-4 py-2 rounded-full text-sm font-medium mb-6">
               <Compass className="w-4 h-4" />
               <span>{t.approach.badge}</span>
             </div>
-            <h2 className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent text-[28px] sm:text-[36px] font-bold mb-6">
+            <h2 className="font-serif text-[28px] sm:text-[36px] font-medium text-[#1B6B5A] mb-6">
               {t.approach.title}
-              <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">{t.approach.titleHighlight}</span>
+              <span>{t.approach.titleHighlight}</span>
             </h2>
 
             <div className="mt-8 mb-12">
@@ -260,10 +262,10 @@ function App() {
             </div>
           </div>
 
-          <div className="bg-white rounded-3xl shadow-lg p-8 md:p-12 mb-8 border border-cyan-100/50">
+          <div className="bg-white rounded-3xl shadow-lg p-8 md:p-12 mb-8 border border-[#E8C5CE]/70">
             <div className="flex items-start gap-4 mb-6">
-              <div className="w-12 h-12 bg-gradient-to-br from-cyan-100 to-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
-                <Quote className="w-6 h-6 text-cyan-600" />
+              <div className="w-12 h-12 bg-[#1B6B5A]/10 rounded-full flex items-center justify-center flex-shrink-0">
+                <Quote className="w-6 h-6 text-[#1B6B5A]" />
               </div>
               <div>
                 <p className="text-[28px] sm:text-[36px] font-light text-gray-800 mb-4 leading-relaxed">
@@ -285,63 +287,63 @@ function App() {
             </div>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8 mb-8">
-            <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow border border-cyan-100/50">
+          <div className="grid md:grid-cols-2 gap-6 md:gap-8 mb-10 items-stretch">
+            <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow border border-[#E8C5CE]/60">
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 bg-gradient-to-br from-cyan-100 to-blue-100 rounded-full flex items-center justify-center">
-                  <Heart className="w-5 h-5 text-cyan-600" />
+                <div className="w-10 h-10 bg-[#1B6B5A]/10 rounded-full flex items-center justify-center flex-shrink-0">
+                  <Heart className="w-5 h-5 text-[#1B6B5A]" />
                 </div>
-                <h3 className="text-xl font-semibold text-gray-900">{t.approach.philosophyTitle}</h3>
+                <h3 className="text-xl font-semibold text-[#1E2B28]">{t.approach.philosophyTitle}</h3>
               </div>
-              <p className="text-gray-600 leading-relaxed">{t.approach.philosophy}</p>
+              <p className="text-[#3A4A46] leading-[1.75]">{t.approach.philosophy}</p>
             </div>
 
-            <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow border border-purple-100/50">
+            <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow border border-[#E8C5CE]/60">
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 bg-gradient-to-br from-blue-100 to-purple-100 rounded-full flex items-center justify-center">
-                  <Award className="w-5 h-5 text-purple-600" />
+                <div className="w-10 h-10 bg-[#E8C5CE]/60 rounded-full flex items-center justify-center flex-shrink-0">
+                  <Award className="w-5 h-5 text-[#B76E79]" />
                 </div>
-                <h3 className="text-xl font-semibold text-gray-900">{t.approach.credentialsTitle}</h3>
+                <h3 className="text-xl font-semibold text-[#1E2B28]">{t.approach.credentialsTitle}</h3>
               </div>
-              <p className="text-gray-600 leading-relaxed">{t.approach.credentials}</p>
+              <p className="text-[#3A4A46] leading-[1.75]">{t.approach.credentials}</p>
             </div>
-          </div>
 
-          <div className="bg-white rounded-2xl p-8 shadow-sm mb-8 border border-blue-100/50">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 bg-gradient-to-br from-blue-100 to-purple-100 rounded-full flex items-center justify-center">
-                <BookOpen className="w-5 h-5 text-blue-600" />
+            <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow border border-[#E8C5CE]/60">
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 bg-[#1B6B5A]/10 rounded-full flex items-center justify-center flex-shrink-0">
+                  <BookOpen className="w-5 h-5 text-[#1B6B5A]" />
+                </div>
+                <h3 className="text-xl font-semibold text-[#1E2B28]">{t.approach.trainingTitle}</h3>
               </div>
-              <h3 className="text-xl font-semibold text-gray-900">{t.approach.trainingTitle}</h3>
+              <p className="text-[#3A4A46] leading-[1.75]">{t.approach.training}</p>
             </div>
-            <p className="text-gray-600 leading-relaxed">{t.approach.training}</p>
-          </div>
 
-          <div className="bg-gradient-to-br from-purple-50 to-pink-50 rounded-3xl p-8 md:p-12 mb-8 shadow-xl border border-purple-100/50">
-            <div className="flex items-center gap-3 mb-6">
-              <div className="w-10 h-10 bg-purple-200 rounded-full flex items-center justify-center">
-                <Shield className="w-5 h-5 text-purple-700" />
+            <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow border border-[#E8C5CE]/60">
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 bg-[#E8C5CE]/60 rounded-full flex items-center justify-center flex-shrink-0">
+                  <Shield className="w-5 h-5 text-[#B76E79]" />
+                </div>
+                <h3 className="text-xl font-semibold text-[#1E2B28]">{t.approach.principlesTitle}</h3>
               </div>
-              <h3 className="text-2xl font-semibold text-gray-900">{t.approach.principlesTitle}</h3>
-            </div>
-            <div className="space-y-4">
-              {t.approach.principles.map((principle, index) => (
-                <div key={index} className="flex items-start gap-3">
-                  <div className="w-6 h-6 bg-purple-200 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
-                    <span className="text-sm font-medium text-purple-700">{index + 1}</span>
+              <div className="space-y-4">
+                {t.approach.principles.map((principle, index) => (
+                  <div key={index} className="flex items-start gap-3">
+                    <div className="w-6 h-6 bg-[#E8C5CE]/70 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <span className="text-sm font-medium text-[#B76E79]">{index + 1}</span>
+                    </div>
+                    <p className="text-[#3A4A46] leading-[1.75]">{principle}</p>
                   </div>
-                  <p className="text-gray-700 leading-relaxed">{principle}</p>
-                </div>
-              ))}
+                ))}
+              </div>
             </div>
           </div>
 
           <div className="text-center">
-            <p className="text-xl text-gray-700 leading-relaxed mb-8 max-w-3xl mx-auto">
+            <p className="text-xl text-[#3A4A46] leading-[1.75] mb-8 max-w-3xl mx-auto">
               {t.approach.vision}
             </p>
-            <div className="bg-gradient-to-r from-cyan-50 via-purple-50 to-pink-50 rounded-2xl p-8 inline-block border border-purple-200/50">
-              <p className="text-lg bg-gradient-to-r from-cyan-700 via-purple-700 to-pink-700 bg-clip-text text-transparent font-medium italic">
+            <div className="bg-white/70 rounded-2xl p-8 inline-block border border-[#D99B9B]/40">
+              <p className="text-lg text-[#1B6B5A] font-medium italic">
                 "{t.approach.closing}"
               </p>
             </div>
@@ -350,12 +352,12 @@ function App() {
       </section>
 
       {/* About Section */}
-      <section id="about" className="pt-12 pb-10 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-purple-50 to-pink-50">
+      <section id="about" className="pt-12 pb-16 px-4 sm:px-6 lg:px-8 bg-[#F9F2F4]">
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-16 items-start">
             <div className="space-y-8">
               <div>
-                <div className="inline-flex items-center space-x-2 bg-white/80 backdrop-blur-sm text-purple-700 px-4 py-2 rounded-full text-sm font-medium shadow-sm mb-6">
+                <div className="inline-flex items-center space-x-2 bg-white/80 backdrop-blur-sm text-[#B76E79] px-4 py-2 rounded-full text-sm font-medium shadow-sm mb-6">
                   <User className="w-4 h-4" />
                   <span>{t.about.badge}</span>
                 </div>
@@ -371,37 +373,37 @@ function App() {
 
                 <h2 className="font-serif text-[28px] sm:text-[36px] font-medium text-[#1B6B5A] mb-8">
                   {t.about.title}
-                  <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">{t.about.titleHighlight}</span>
+                  <span>{t.about.titleHighlight}</span>
                 </h2>
               </div>
 
               <div className="prose prose-lg max-w-none">
-                <p className="text-xl text-gray-800 leading-relaxed font-light mb-6 first-letter:text-5xl first-letter:font-bold first-letter:text-purple-600 first-letter:float-left first-letter:mr-3 first-letter:leading-none first-letter:mt-1">
+                <p className="text-xl text-[#2C3A36] leading-[1.8] font-light mb-6 first-letter:text-5xl first-letter:font-bold first-letter:text-[#1B6B5A] first-letter:float-left first-letter:mr-3 first-letter:leading-none first-letter:mt-1">
                   {t.about.description1}
                 </p>
 
                 <div className="space-y-5">
-                  <p className="text-lg text-gray-700 leading-relaxed">
+                  <p className="text-lg text-[#3A4A46] leading-[1.8] mb-5">
                     {t.about.description2}
                   </p>
-                  <p className="text-lg text-gray-700 leading-relaxed">
+                  <p className="text-lg text-[#3A4A46] leading-[1.8] mb-5 font-medium">
                     {t.about.description3}
                   </p>
-                  <p className="text-lg text-gray-700 leading-relaxed">
+                  <p className="text-lg text-[#3A4A46] leading-[1.8] mb-5">
                     {t.about.description4}
                   </p>
 
-                  <div className="bg-white/60 backdrop-blur-sm border-l-4 border-purple-400 pl-6 py-4 rounded-r-lg shadow-sm">
-                    <p className="text-lg text-gray-800 leading-relaxed font-medium italic">
+                  <div className="bg-white/70 backdrop-blur-sm border-l-4 border-[#D99B9B] pl-6 py-4 rounded-r-lg shadow-sm">
+                    <p className="text-lg text-[#2C3A36] leading-[1.8] font-medium italic">
                       {t.about.description5}
                     </p>
                   </div>
 
-                  <div className="bg-gradient-to-br from-purple-200 to-pink-200 border border-purple-300/60 rounded-2xl px-6 pt-6 pb-5 shadow-md mt-2">
-                    <p className="text-base md:text-lg text-purple-900 leading-relaxed font-light italic mb-5">
+                  <div className="bg-gradient-to-br from-[#E8C5CE]/50 to-[#F7EFF1] border border-[#D99B9B]/40 rounded-2xl px-6 pt-6 pb-5 shadow-md mt-2">
+                    <p className="text-base md:text-lg text-[#1E2B28] leading-[1.8] font-light italic mb-5">
                       {t.about.closingText}
                     </p>
-                    <p className="text-base md:text-lg text-purple-900 leading-relaxed font-medium italic">
+                    <p className="text-base md:text-lg text-[#1B6B5A] leading-[1.8] font-medium italic">
                       {t.about.closingText2}
                     </p>
                   </div>
@@ -411,7 +413,7 @@ function App() {
               <div className="pt-6">
                 <button
                   onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-                  className="inline-block bg-gradient-to-r from-cyan-500 via-purple-500 to-pink-500 text-white px-8 py-4 rounded-full font-semibold hover:from-cyan-600 hover:via-purple-600 hover:to-pink-600 transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl"
+                  className="inline-block bg-[#1B6B5A] hover:bg-[#145346] text-white px-8 py-4 rounded-full font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl"
                 >
                   {t.about.bookPersonalAppointment}
                 </button>
