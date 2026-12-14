@@ -2,35 +2,34 @@
 
 ## Product intent & audience
 
-- Personal practitioner website for "Erika Natural Healing" — Reiki Usui master offering individual sessions, Reiki trainings/formaciones, and experiential workshops.
-- Primary audience language is Spanish; the site has a language selector with German, English, and Spanish versions (German section names like "Mein Ansatz" earlier caused language confusion — now explained by i18n).
-- Homepage flow: hero (portada), introduction/approach section ("Mi Enfoque"/"Mein Ansatz", `id="approach"`), services, about, contact; a workshop banner sits between services and the approach section.
-- Owner is based in Hannover; offerings run both online (live) and in person.
+- Personal practitioner website for "Erika Natural Healing" — Reiki Usui master offering individual sessions, Reiki trainings (Ausbildungen/formaciones), and experiential workshops.
+- Site languages are now Spanish and German only; the header includes a compact "ES | DE" selector that is visible on mobile (in both desktop menu and mobile dropdown menu). The English option was removed from the selector; visitors with a saved "English" preference stay in English until they pick ES or DE.
+- Owner is based in Hannover; offerings run both online (live) and in person. Reiki-Ausbildungen are taught in Spanish (noted in German hero copy).
 
 ## Brand personality & voice
 
 - Calm, reflective, poetic copy centered on presence, listening to the body, and inner connection.
-- User supplies exact copy for sensitive sections and expects it applied verbatim, without rewriting — preserve wording unless explicitly changed.
-- Signature phrasing introduced in the hero: "Volver a tu raíz. Escuchar lo sutil. Honrar tu ritmo."
+- User supplies exact copy for sensitive sections (hero, intro) and expects it applied verbatim in the target language, without rewriting — preserve wording unless explicitly changed.
+- Signature phrasing: ES "Volver a tu raíz. Escuchar lo sutil. Honrar tu ritmo."; DE "Zurück zu deinen Wurzeln. Dem Feinen lauschen. Deinen Rhythmus achten."
 
 ## Visual design & UX direction
 
-- Hero structure: small label lines (name, title/credentials, tagline lines, "Online y presencial"), large title, multi-paragraph intro text, two CTA buttons (services anchor, formaciones page).
-- Users care about legibility on mobile — hero and intro text should use readable font sizes on small screens.
-- Preserve existing colors, typography, and photos when only text changes are requested.
-- Text boxes in the intro should respect line breaks where intended.
+- Hero structure: small label lines (name, credentials, tagline lines, "Online y presencial"/"Online und vor Ort"), large title, multi-paragraph intro text, two CTA buttons (services anchor, formaciones page).
+- Keep identical design, colors, typography, and photos across languages when only copy changes; respect intended line breaks in text boxes.
+- Mobile legibility matters — readable font sizes for hero/intro on small screens.
+- Language selector should remain compact and always visible, including in the mobile menu.
 - Prefer smooth-scroll to named section anchors (`id="approach"`, services) for CTA buttons.
 
 ## Decisions, constraints & rationale
 
-- Fully replaced hero and intro copy with user-provided exact texts (label, title, subtitle, three text paragraphs, intro title + five paragraphs, two buttons with destinations: services section and Formaciones page).
-- The new Spanish copy was applied across all three language versions (de/en/es) so it displays identically regardless of selector; user was informed and may request per-language variants later — treat this as a pending possible follow-up.
-- Earlier: workshop banner moved above the "Mein Ansatz" section for early visibility; removed an intro sentence from the philosophy section.
-- i18n structure: translations live in a translations file per language plus a types/default-language module; hero keys were extended with new fields.
+- Added ES | DE language selector in the menu, visible on mobile, without touching the Spanish version.
+- Applied user-provided German texts verbatim to the DE hero (labels, title, three paragraphs, buttons: "Sitzungen und Erlebnisse entdecken" → services section; "Reiki-Ausbildungen ansehen" → Formaciones page) and DE intro (title + five paragraphs), same design as Spanish.
+- English option removed from the selector to simplify to ES | DE per user request.
+- i18n structure: per-language translation files plus a types/default-language module; language blocks are currently identical in structure, so edits target the specific language block by context.
 - Stack: Vite + React (global tooling/UI instructions live in `.bolt/prompt`).
 
 ## Open questions & assumptions
 
-- Should German and English versions eventually get their own translations of the new copy, or keep the Spanish text everywhere? Awaiting user direction.
+- Confirm whether any English content should be kept or fully removed from translation files later; selector currently omits English.
 - Exact design system tokens (colors, type scale) are not documented here; infer from existing components when styling.
 - Assume future edits stay localized to requested sections unless told otherwise.
