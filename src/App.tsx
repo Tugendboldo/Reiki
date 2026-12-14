@@ -315,27 +315,12 @@ function App() {
                 className="w-full max-w-2xl mx-auto rounded-2xl shadow-xl"
               />
             </div>
-          </div>
-
-          <div className="bg-white rounded-3xl shadow-lg p-8 md:p-12 mb-10 border border-[#E8C5CE]/70">
-            <div className="grid md:grid-cols-2 gap-8 items-center">
-              <img
-                src="/erika-49 copy.jpg"
-                alt="Erika Yuliana Castro"
-                className="w-full rounded-2xl shadow-xl grayscale"
-              />
-              <div>
-                <p className="font-serif text-[26px] sm:text-[32px] text-[#1B6B5A] leading-snug mb-2">
-                  {t.approach.title}
-                </p>
-                <p className="text-[16px] sm:text-[17px] font-medium text-[#B76E79] mb-5">
-                  {t.approach.subtitle}
-                </p>
-                <p className="text-[16px] sm:text-[17px] text-[#3A4A46] leading-[1.75]">
-                  {t.approach.welcome}
-                </p>
-              </div>
-            </div>
+            <p className="text-[16px] sm:text-[17px] font-medium text-[#B76E79] mb-4">
+              {t.approach.subtitle}
+            </p>
+            <p className="text-[16px] sm:text-[17px] text-[#3A4A46] leading-[1.8] max-w-2xl mx-auto">
+              {t.approach.welcome}
+            </p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-6 md:gap-8 mb-10 items-stretch">
