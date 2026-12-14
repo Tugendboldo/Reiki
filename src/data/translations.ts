@@ -12,14 +12,14 @@ export const translations = {
     },
     hero: {
       badge: 'USUI-REIKI-MEISTERIN · TRADITIONELLE JAPANISCHE REIKI-PRAKTIKEN',
-      title: 'ERIKA NATURAL HEALING',
+      title: 'Zurück zu deinen Wurzeln. Dem Feinen lauschen. Deinen Rhythmus achten.',
       titleHighlight: 'GANZHEITLICHES WOHLBEFINDEN · BEWUSSTE BEWEGUNG · KREATIVITÄT',
       subtitle: 'ONLINE UND VOR ORT',
       description: 'Ein Raum der Ruhe, Präsenz und inneren Verbindung, in dem Usui-Reiki, traditionelle japanische Praktiken, bewusste Bewegung und Kreativität zusammenkommen und neue Wege der persönlichen und gemeinsamen Erkundung öffnen.\n\nIch lade dich ein, innezuhalten, deinem Körper zuzuhören, deine Feinfühligkeit zu wecken und durch Stille, Bewegung, Symbole und kreatives Gestalten neue Ausdrucksformen zu entdecken.\n\nEinzelsitzungen, Reiki-Ausbildungen und Erlebnis-Workshops, live online und vor Ort in Hannover. Die Reiki-Ausbildungen finden auf Spanisch statt.',
       featuresHeading: 'Alle Angebote entstehen aus demselben Respekt: dem Respekt vor deinem individuellen Rhythmus. Nichts wird hier erzwungen. Es entsteht lediglich ein geschützter Raum – ein Raum, in dem sich Heilung zeigen kann, sobald Ruhe, Offenheit und Vertrauen da sind.',
-      spaceToHold: 'GANZHEITLICHES WOHLBEFINDEN',
-      timeToExplore: 'BEWUSSTE BEWEGUNG',
-      pathToIntegrate: 'KREATIVITÄT',
+      spaceToHold: 'Ein eigener Rhythmus.',
+      timeToExplore: 'Ein Körper, der lauscht.',
+      pathToIntegrate: 'Eine Praxis mit Wurzeln.',
       bookAppointment: 'Sitzungen und Erlebnisse entdecken',
       discoverServices: 'Reiki-Ausbildungen ansehen'
     },
@@ -43,7 +43,7 @@ export const translations = {
     },
     approach: {
       badge: 'Mein Ansatz',
-      title: 'Zurück zu deinen Wurzeln. Dem Feinen lauschen. Deinen Rhythmus achten.',
+      title: 'Hallo, schön, dass du da bist.',
       titleHighlight: ' ',
       intro: 'Manchmal brauchen wir Abstand vom Lärm des Alltags und einen Raum, um einfach da zu sein, zu spüren und zuzuhören.',
       introDescription: 'Meine Arbeit verbindet die Einfachheit und Tiefe des tibetischen Usui-Reiki und traditioneller japanischer Praktiken mit bewusster Bewegung, bioenergetischer Massage und kreativer Erkundung.',
