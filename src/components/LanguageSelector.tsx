@@ -1,5 +1,4 @@
-import React, { useState } from 'react';
-import { ChevronDown, Globe } from 'lucide-react';
+import React from 'react';
 import { Language } from '../types/translations';
 
 interface LanguageSelectorProps {
@@ -7,66 +6,31 @@ interface LanguageSelectorProps {
   onLanguageChange: (language: Language) => void;
 }
 
-const languages = [
-  { code: 'de' as Language, name: 'Deutsch', flag: '🇩🇪' },
-  { code: 'en' as Language, name: 'English', flag: '🇺🇸' },
-  { code: 'es' as Language, name: 'Español', flag: '🇪🇸' }
+const options: { code: Language; label: string }[] = [
+  { code: 'es', label: 'ES' },
+  { code: 'de', label: 'DE' }
 ];
 
 export const LanguageSelector: React.FC<LanguageSelectorProps> = ({
   currentLanguage,
   onLanguageChange
 }) => {
-  const [isOpen, setIsOpen] = useState(false);
-  
-  const currentLang = languages.find(lang => lang.code === currentLanguage);
-
   return (
-    <div className="relative">
-      <button
-        onClick={() => setIsOpen(!isOpen)}
-        className="flex items-center space-x-2 px-3 py-2 rounded-lg hover:bg-gray-100 transition-colors"
-      >
-        <Globe className="w-4 h-4 text-gray-600" />
-        <span className="text-sm font-medium text-gray-700">
-          {currentLang?.flag} {currentLang?.name}
-        </span>
-        <ChevronDown className={`w-4 h-4 text-gray-600 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
-      </button>
-
-      {isOpen && (
-        <>
-          {/* Backdrop */}
-          <div 
-            className="fixed inset-0 z-10" 
-            onClick={() => setIsOpen(false)}
-          />
-          
-          {/* Dropdown */}
-          <div className="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-lg border border-gray-200 z-20">
-            <div className="py-1">
-              {languages.map((language) => (
-                <button
-                  key={language.code}
-                  onClick={() => {
-                    onLanguageChange(language.code);
-                    setIsOpen(false);
-                  }}
-                  className={`w-full text-left px-4 py-2 text-sm hover:bg-gray-100 transition-colors flex items-center space-x-3 ${
-                    currentLanguage === language.code ? 'bg-purple-50 text-purple-600' : 'text-gray-700'
-                  }`}
-                >
-                  <span className="text-lg">{language.flag}</span>
-                  <span>{language.name}</span>
-                  {currentLanguage === language.code && (
-                    <span className="ml-auto text-purple-600">✓</span>
-                  )}
-                </button>
-              ))}
-            </div>
-          </div>
-        </>
-      )}
+    <div className="inline-flex items-center rounded-full border border-stone-300 bg-white/80 p-0.5" role="group" aria-label="Language">
+      {options.map((option) => (
+        <button
+          key={option.code}
+          onClick={() => onLanguageChange(option.code)}
+          aria-pressed={currentLanguage === option.code}
+          className={`px-2.5 py-1 rounded-full text-xs font-semibold tracking-wide transition-colors ${
+            currentLanguage === option.code
+              ? 'bg-teal-700 text-white'
+              : 'text-stone-600 hover:text-teal-700'
+          }`}
+        >
+          {option.label}
+        </button>
+      ))}
     </div>
   );
 };

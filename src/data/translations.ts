@@ -11,17 +11,17 @@ export const translations = {
       brandSubtitle: 'Reiki & ganzheitliche Begleitung'
     },
     hero: {
-      badge: 'MAESTRA DE REIKI USUI · PRÁCTICAS DE REIKI TRADICIONAL JAPONÉS',
+      badge: 'USUI-REIKI-MEISTERIN · TRADITIONELLE JAPANISCHE REIKI-PRAKTIKEN',
       title: 'ERIKA NATURAL HEALING',
-      titleHighlight: 'Volver a tu raíz. Escuchar lo sutil. Honrar tu ritmo.',
-      subtitle: 'ONLINE Y PRESENCIAL',
-      description: 'Un espacio de calma, presencia y conexión interior donde el Reiki Usui, las prácticas tradicionales japonesas, el movimiento consciente y la creatividad se encuentran para abrir nuevas formas de exploración personal y colectiva.\n\nTe invito a hacer una pausa, escuchar tu cuerpo, despertar tu sensibilidad y descubrir otras maneras de expresarte a través de la quietud, el movimiento, los símbolos y la creación.\n\nSesiones individuales, formaciones de Reiki y talleres vivenciales, online en directo y presenciales en Hannover.',
+      titleHighlight: 'GANZHEITLICHES WOHLBEFINDEN · BEWUSSTE BEWEGUNG · KREATIVITÄT',
+      subtitle: 'ONLINE UND VOR ORT',
+      description: 'Ein Raum der Ruhe, Präsenz und inneren Verbindung, in dem Usui-Reiki, traditionelle japanische Praktiken, bewusste Bewegung und Kreativität zusammenkommen und neue Wege der persönlichen und gemeinsamen Erkundung öffnen.\n\nIch lade dich ein, innezuhalten, deinem Körper zuzuhören, deine Feinfühligkeit zu wecken und durch Stille, Bewegung, Symbole und kreatives Gestalten neue Ausdrucksformen zu entdecken.\n\nEinzelsitzungen, Reiki-Ausbildungen und Erlebnis-Workshops, live online und vor Ort in Hannover. Die Reiki-Ausbildungen finden auf Spanisch statt.',
       featuresHeading: 'Alle Angebote entstehen aus demselben Respekt: dem Respekt vor deinem individuellen Rhythmus. Nichts wird hier erzwungen. Es entsteht lediglich ein geschützter Raum – ein Raum, in dem sich Heilung zeigen kann, sobald Ruhe, Offenheit und Vertrauen da sind.',
-      spaceToHold: 'BIENESTAR INTEGRAL',
-      timeToExplore: 'MOVIMIENTO CONSCIENTE',
-      pathToIntegrate: 'CREATIVIDAD',
-      bookAppointment: 'Descubrir sesiones y experiencias',
-      discoverServices: 'Explorar formaciones de Reiki'
+      spaceToHold: 'GANZHEITLICHES WOHLBEFINDEN',
+      timeToExplore: 'BEWUSSTE BEWEGUNG',
+      pathToIntegrate: 'KREATIVITÄT',
+      bookAppointment: 'Sitzungen und Erlebnisse entdecken',
+      discoverServices: 'Reiki-Ausbildungen ansehen'
     },
     features: {
       holisticHealing: {
@@ -43,13 +43,13 @@ export const translations = {
     },
     approach: {
       badge: 'Mein Ansatz',
-      title: 'Un ritmo propio. Un cuerpo que escucha. Una práctica con raíces.',
+      title: 'Zurück zu deinen Wurzeln. Dem Feinen lauschen. Deinen Rhythmus achten.',
       titleHighlight: ' ',
-      intro: 'Hay momentos en los que necesitamos alejarnos del ruido cotidiano y encontrar un espacio para simplemente estar, sentir y escuchar.',
-      introDescription: 'Mi trabajo reúne la sencillez y la profundidad del Reiki Usui Tibetano y las prácticas tradicionales japonesas con el movimiento consciente, el masaje bioenergético y la exploración creativa.',
-      intro3: 'A través de la danza libre, la escritura, los relatos, los símbolos y la creación manual, te invito a explorar aquello que a veces no encuentra palabras, pero puede expresarse de otras maneras.',
-      intro4: 'Creo en el valor de los procesos personales y también en la riqueza de crear en comunidad: compartir historias, escuchar otras voces, descubrir nuevas perspectivas y dar espacio a nuestra imaginación.',
-      intro5: 'Desde la quietud de una sesión individual hasta la libertad del movimiento y la creación colectiva, cada experiencia es una invitación a explorar tu propio ritmo, con sensibilidad, respeto y presencia.',
+      intro: 'Manchmal brauchen wir Abstand vom Lärm des Alltags und einen Raum, um einfach da zu sein, zu spüren und zuzuhören.',
+      introDescription: 'Meine Arbeit verbindet die Einfachheit und Tiefe des tibetischen Usui-Reiki und traditioneller japanischer Praktiken mit bewusster Bewegung, bioenergetischer Massage und kreativer Erkundung.',
+      intro3: 'Durch freien Tanz, Schreiben, Geschichten, Symbole und Gestalten mit den Händen lade ich dich ein, das zu erforschen, wofür manchmal die Worte fehlen, das sich aber auf andere Weise ausdrücken kann.',
+      intro4: 'Ich glaube an den Wert persönlicher Prozesse und an den Reichtum gemeinsamen Gestaltens: Geschichten teilen, andere Stimmen hören, neue Perspektiven entdecken und unserer Fantasie Raum geben.',
+      intro5: 'Von der Stille einer Einzelsitzung bis zur Freiheit der Bewegung und des gemeinsamen Gestaltens ist jede Erfahrung eine Einladung, deinen eigenen Rhythmus mit Feingefühl, Respekt und Präsenz zu erkunden.',
       philosophyTitle: 'Meine Philosophie',
       philosophy: 'Vielleicht fragst du dich, worauf meine Arbeit eigentlich basiert. Hier eine ehrliche Antwort: Meine Praxis gründet auf dem Usui-Tibetischen Reiki sowie dem traditionellen japanischen Reiki. Für mich ist Heilung kein Ziel, das man erreichen oder erzwingen kann – sie ist ein natürlicher Vorgang, der sich entfaltet, sobald dein Körper Sicherheit, Ruhe und Präsenz erfährt. Deshalb betrachte ich Körper, Energie und emotionale Prozesse nie getrennt, sondern immer als ein Ganzes.',
       credentialsTitle: 'Meine Qualifikationen',
