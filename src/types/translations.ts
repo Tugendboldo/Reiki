@@ -59,11 +59,8 @@ export interface Translations {
     badge: string;
     title: string;
     titleHighlight: string;
-    intro: string;
-    introDescription: string;
-    intro3: string;
-    intro4: string;
-    intro5: string;
+    subtitle: string;
+    welcome: string;
     philosophyTitle: string;
     philosophy: string;
     credentialsTitle: string;
@@ -74,6 +71,7 @@ export interface Translations {
     principles: string[];
     vision: string;
     closing: string;
+    ctaButton: string;
   };
 
   // About Section

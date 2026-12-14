@@ -67,13 +67,10 @@ export const translations = {
       badge: 'Mein Ansatz',
       title: 'Hallo, schön, dass du da bist.',
       titleHighlight: ' ',
-      intro: 'Manchmal brauchen wir Abstand vom Lärm des Alltags und einen Raum, um einfach da zu sein, zu spüren und zuzuhören.',
-      introDescription: 'Meine Arbeit verbindet die Einfachheit und Tiefe des tibetischen Usui-Reiki und traditioneller japanischer Praktiken mit bewusster Bewegung, bioenergetischer Massage und kreativer Erkundung.',
-      intro3: 'Durch freien Tanz, Schreiben, Geschichten, Symbole und Gestalten mit den Händen lade ich dich ein, das zu erforschen, wofür manchmal die Worte fehlen, das sich aber auf andere Weise ausdrücken kann.',
-      intro4: 'Ich glaube an den Wert persönlicher Prozesse und an den Reichtum gemeinsamen Gestaltens: Geschichten teilen, andere Stimmen hören, neue Perspektiven entdecken und unserer Fantasie Raum geben.',
-      intro5: 'Von der Stille einer Einzelsitzung bis zur Freiheit der Bewegung und des gemeinsamen Gestaltens ist jede Erfahrung eine Einladung, deinen eigenen Rhythmus mit Feingefühl, Respekt und Präsenz zu erkunden.',
+      subtitle: 'Ich bin Erika Yuliana Castro.',
+      welcome: 'Ich begleite Wohlbefindens- und Selbst Erkundungsprozesse aus einer gelassenen, ehrlichen und respektvollen Präsenz heraus — in deinem eigenen Rhythmus. Hier teile ich die Grundlagen und das Engagement, die meine Arbeit tragen:',
       philosophyTitle: 'Meine Philosophie',
-      philosophy: 'Vielleicht fragst du dich, worauf meine Arbeit eigentlich basiert. Hier eine ehrliche Antwort: Meine Praxis gründet auf dem Usui-Tibetischen Reiki sowie dem traditionellen japanischen Reiki. Für mich ist Heilung kein Ziel, das man erreichen oder erzwingen kann – sie ist ein natürlicher Vorgang, der sich entfaltet, sobald dein Körper Sicherheit, Ruhe und Präsenz erfährt. Deshalb betrachte ich Körper, Energie und emotionale Prozesse nie getrennt, sondern immer als ein Ganzes.',
+      philosophy: 'Meine Praxis gründet auf dem Usui-Tibetischen Reiki sowie dem traditionellen japanischen Reiki. Für mich ist das innere Gleichgewicht kein Ziel, das man erreichen oder erzwingen kann – es ist ein natürlicher Vorgang, der sich entfaltet, sobald dein Körper Sicherheit, Ruhe und Präsenz erfährt. Deshalb betrachte ich Körper, Energie und emotionale Prozesse nie getrennt, sondern immer als ein Ganzes.',
       credentialsTitle: 'Meine Qualifikationen',
       credentials: 'Ich bin Reiki-Meisterin im Usui-Tibetischen Reiki, anerkannt und federiert bei der Asociación Española de Reiki. Das bedeutet konkret: Ich bin berechtigt, Reiki-Ausbildungen in allen Stufen anzubieten, zu zertifizieren und selbst neue Reiki-Meister:innen auszubilden – immer im Einklang mit der Tradition, professioneller Ethik und dem individuellen Tempo jedes Menschen.',
       trainingTitle: 'Meine Weiterbildung',
@@ -85,7 +82,8 @@ export const translations = {
         'Meine Aufgabe ist es, einen sicheren Rahmen zu schaffen – für Selbstregulation und innere Balance.'
       ],
       vision: 'Für mich ist Reiki eine lebendige Praxis und ein Weg innerer Klarheit, getragen von Einfachheit, Ethik und Transparenz. Du begegnest ihm bei mir in Einzelsitzungen, Gruppenangeboten und Ausbildungen.',
-      closing: 'Hast du eine Frage zu meiner Arbeit oder möchtest wissen, welcher Weg zu dir passt? Schreib mir – ich melde mich persönlich bei dir zurück.'
+      closing: 'Hast du eine Frage zu meiner Arbeit oder möchtest wissen, welcher Weg zu dir passt? Schreib mir – ich melde mich persönlich bei dir zurück.',
+      ctaButton: 'Mit Erika sprechen'
     },
     about: {
       badge: 'Über mich',
@@ -983,13 +981,10 @@ export const translations = {
       badge: 'Mi Enfoque',
       title: 'Hola, qué bueno que estás aquí.',
       titleHighlight: ' ',
-      intro: 'Hay momentos en los que necesitamos alejarnos del ruido cotidiano y encontrar un espacio para simplemente estar, sentir y escuchar.',
-      introDescription: 'Mi trabajo reúne la sencillez y la profundidad del Reiki Usui Tibetano y las prácticas tradicionales japonesas con el movimiento consciente, el masaje bioenergético y la exploración creativa.',
-      intro3: 'A través de la danza libre, la escritura, los relatos, los símbolos y la creación manual, te invito a explorar aquello que a veces no encuentra palabras, pero puede expresarse de otras maneras.',
-      intro4: 'Creo en el valor de los procesos personales y también en la riqueza de crear en comunidad: compartir historias, escuchar otras voces, descubrir nuevas perspectivas y dar espacio a nuestra imaginación.',
-      intro5: 'Desde la quietud de una sesión individual hasta la libertad del movimiento y la creación colectiva, cada experiencia es una invitación a explorar tu propio ritmo, con sensibilidad, respeto y presencia.',
+      subtitle: 'Soy Erika Yuliana Castro.',
+      welcome: 'Acompaño procesos de bienestar y autoconocimiento desde una presencia serena, honesta y respetuosa con tu propio ritmo. Aquí te comparto las bases y el compromiso que sostienen mi trabajo:',
       philosophyTitle: 'Mi Filosofía',
-      philosophy: 'Mi práctica se fundamenta en el Reiki Usui Tibetano y en el Reiki tradicional japonés. Para mí, la sanación no es una meta que se pueda alcanzar o forzar — es un proceso natural que se despliega en el momento en que tu cuerpo experimenta seguridad, calma y presencia. Por eso nunca separo el cuerpo, la energía y los procesos emocionales: siempre los entiendo como un todo.',
+      philosophy: 'Mi práctica se fundamenta en el Reiki Usui Tibetano y en el Reiki tradicional japonés. Para mí, el equilibrio interior no es una meta que se pueda alcanzar o forzar — es un proceso natural que se despliega en el momento en que tu cuerpo experimenta seguridad, calma y presencia. Por eso nunca separo el cuerpo, la energía y los procesos emocionales: siempre los entiendo como un todo.',
       credentialsTitle: 'Mis cualificaciones',
       credentials: 'Soy Maestra de Reiki Usui Tibetano, reconocida y federada por la Asociación Española de Reiki. Esto significa, en concreto, que estoy autorizada para impartir formaciones de Reiki en todos sus niveles, certificarlas y formar a nuevos Maestros y Maestras de Reiki — siempre en coherencia con la tradición, la ética profesional y el ritmo individual de cada persona.',
       trainingTitle: 'Mi formación continua',
@@ -1001,7 +996,8 @@ export const translations = {
         'Mi labor es crear un espacio seguro — para la autorregulación y el equilibrio interior.'
       ],
       vision: 'Para mí, el Reiki es una práctica viva y un camino de claridad interior, sostenido por la sencillez, la ética y la transparencia. Lo encuentras en mis sesiones individuales, espacios grupales y formaciones.',
-      closing: '¿Tienes alguna pregunta sobre mi trabajo o quieres saber qué camino es el adecuado para ti? Escríbeme — te responderé personalmente.'
+      closing: '¿Tienes alguna pregunta sobre mi trabajo o quieres saber qué camino es el adecuado para ti? Escríbeme — te responderé personalmente.',
+      ctaButton: 'Conversar con Erika'
     },
     about: {
       badge: 'Sobre mí',

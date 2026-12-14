@@ -317,26 +317,22 @@ function App() {
             </div>
           </div>
 
-          <div className="bg-white rounded-3xl shadow-lg p-8 md:p-12 mb-8 border border-[#E8C5CE]/70">
-            <div className="flex items-start gap-4 mb-6">
-              <div className="w-12 h-12 bg-[#1B6B5A]/10 rounded-full flex items-center justify-center flex-shrink-0">
-                <Quote className="w-6 h-6 text-[#1B6B5A]" />
-              </div>
+          <div className="bg-white rounded-3xl shadow-lg p-8 md:p-12 mb-10 border border-[#E8C5CE]/70">
+            <div className="grid md:grid-cols-2 gap-8 items-center">
+              <img
+                src="/erika-49 copy.jpg"
+                alt="Erika Yuliana Castro"
+                className="w-full rounded-2xl shadow-xl grayscale"
+              />
               <div>
-                <p className="text-[28px] sm:text-[36px] font-light text-gray-800 mb-4 leading-relaxed">
-                  {t.approach.intro}
+                <p className="font-serif text-[26px] sm:text-[32px] text-[#1B6B5A] leading-snug mb-2">
+                  {t.approach.title}
                 </p>
-                <p className="text-[16px] sm:text-[18px] text-gray-600 leading-[1.6]">
-                  {t.approach.introDescription}
+                <p className="text-[16px] sm:text-[17px] font-medium text-[#B76E79] mb-5">
+                  {t.approach.subtitle}
                 </p>
-                <p className="text-[16px] sm:text-[18px] text-gray-600 leading-[1.6] mt-4">
-                  {t.approach.intro3}
-                </p>
-                <p className="text-[16px] sm:text-[18px] text-gray-600 leading-[1.6] mt-4">
-                  {t.approach.intro4}
-                </p>
-                <p className="text-[16px] sm:text-[18px] text-gray-600 leading-[1.6] mt-4">
-                  {t.approach.intro5}
+                <p className="text-[16px] sm:text-[17px] text-[#3A4A46] leading-[1.75]">
+                  {t.approach.welcome}
                 </p>
               </div>
             </div>
@@ -398,9 +394,17 @@ function App() {
               {t.approach.vision}
             </p>
             <div className="bg-white/70 rounded-2xl p-8 inline-block border border-[#D99B9B]/40">
-              <p className="text-lg text-[#1B6B5A] font-medium italic">
+              <p className="text-lg text-[#1B6B5A] font-medium italic mb-6">
                 "{t.approach.closing}"
               </p>
+              <div>
+                <button
+                  onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-[15px] font-medium bg-[#1B6B5A] hover:bg-[#145346] text-white transition-colors duration-300"
+                >
+                  {t.approach.ctaButton} <span aria-hidden="true">→</span>
+                </button>
+              </div>
             </div>
           </div>
         </div>
