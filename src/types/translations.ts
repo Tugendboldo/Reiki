@@ -30,7 +30,7 @@ export interface Translations {
 
   // Services Grid
   servicesGrid: {
-    items: { title: string; modality: string; description: string; link: string }[];
+    items: { title: string; modality: string; keyPhrases: string[]; paragraph1: string; paragraph2: string; link: string }[];
     closing: string;
   };
   

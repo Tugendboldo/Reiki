@@ -221,20 +221,30 @@ function App() {
               <div
                 key={index}
                 onClick={() => handleServiceClick(serviceKeys[index])}
-                className="text-left p-8 bg-[#FCFBF9] border border-[#E6E2D8] rounded-2xl shadow-sm hover:shadow-[0_16px_36px_-16px_rgba(27,107,90,0.3)] hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col justify-between"
+                className="relative overflow-hidden text-left p-8 bg-[#FCFBF9] border border-[#E6E2D8] rounded-2xl shadow-sm hover:shadow-[0_16px_36px_-16px_rgba(27,107,90,0.3)] hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col justify-between"
               >
-                <div>
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none select-none absolute -top-4 -right-3 font-serif text-[110px] leading-none text-[#1B6B5A] opacity-[0.05]"
+                >
+                  霊気
+                </span>
+                <div className="relative">
                   <span className={`inline-block text-[11px] tracking-widest uppercase px-3 py-1 rounded-full mb-4 ${isGreen ? 'text-[#1B6B5A] bg-[#E6F0ED]' : 'text-[#A65A64] bg-[#F5E6E8]'}`}>
                     {item.modality}
                   </span>
-                  <div className="flex items-center gap-2.5 mb-3">
+                  <div className="flex items-center gap-2.5 mb-4">
                     <Icon className={`w-5 h-5 flex-shrink-0 ${isGreen ? 'text-[#1B6B5A]' : 'text-[#B86B75]'}`} strokeWidth={1.5} />
                     <h3 className="font-serif text-2xl text-[#1B6B5A]">{item.title}</h3>
                   </div>
-                  <p className="text-[15px] text-[#2C3A36] leading-[1.7] mb-6">{item.description}</p>
+                  <p className={`font-serif italic text-[16px] mb-4 ${isGreen ? 'text-[#1B6B5A]' : 'text-[#9E525C]'}`}>
+                    {item.keyPhrases.join(' ')}
+                  </p>
+                  <p className="text-[14px] sm:text-[15px] text-[#2C3A36] leading-[1.7] mb-3">{item.paragraph1}</p>
+                  <p className="text-[14px] sm:text-[15px] text-[#3A4A46] leading-[1.7]">{item.paragraph2}</p>
                 </div>
                 <span
-                  className={`inline-flex items-center gap-2 self-start px-5 py-2.5 rounded-full text-[14px] font-medium transition-all duration-300 group ${isGreen ? 'bg-[#E6F0ED] text-[#1B6B5A] hover:bg-[#1B6B5A] hover:text-white' : 'bg-[#F5E6E8] text-[#9E525C] hover:bg-[#B86B75] hover:text-white'}`}
+                  className={`relative inline-flex items-center gap-2 self-start px-5 py-2.5 rounded-full text-[14px] font-medium transition-all duration-300 group mt-6 ${isGreen ? 'bg-[#E6F0ED] text-[#1B6B5A] hover:bg-[#1B6B5A] hover:text-white' : 'bg-[#F5E6E8] text-[#9E525C] hover:bg-[#B86B75] hover:text-white'}`}
                 >
                   {item.link} <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </span>
