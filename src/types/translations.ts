@@ -24,6 +24,8 @@ export interface Translations {
   manifesto: {
     lines: string[];
     paragraphs: string[];
+    cards: { title: string; text: string }[];
+    cta: { question: string; sessions: string; workshops: string };
   };
 
   // Services Grid

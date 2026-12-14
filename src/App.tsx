@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Phone, MapPin, Clock, Heart, Menu, X, User, Compass, Award, BookOpen, Shield, Quote } from 'lucide-react';
+import { Phone, MapPin, Clock, Heart, Menu, X, User, Compass, Award, BookOpen, Shield, Quote, Leaf, Circle } from 'lucide-react';
 import { BioenergetischeMassage, Reiki, Kristalltherapie, Fortbildungskurse, MakrameeWorkshops } from './components/ServicePages';
 import { LanguageSelector } from './components/LanguageSelector';
 import { LeafletMap } from './components/LeafletMap';
@@ -166,12 +166,45 @@ function App() {
               <p key={index} className="font-serif text-[26px] sm:text-[30px] text-[#1B6B5A] leading-snug">{line}</p>
             ))}
           </div>
-          <div className="space-y-5">
-            {t.manifesto.paragraphs.map((paragraph, index) => (
-              <p key={index} className="text-[15px] sm:text-[17px] text-[#2C3A36] leading-[1.7]">
-                {paragraph}
-              </p>
-            ))}
+          <p className="font-serif text-[20px] sm:text-[24px] text-[#1B6B5A] leading-[1.6] mb-6">
+            {t.manifesto.paragraphs[0]}
+          </p>
+        </div>
+
+        <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 mt-12">
+          {t.manifesto.cards.map((card, index) => {
+            const icons = [Leaf, Circle, Compass];
+            const Icon = icons[index % icons.length];
+            const isRose = index % 2 === 1;
+            return (
+              <div key={index} className="bg-[#FCFBF9] border border-[#E6E2D8] rounded-2xl p-8 text-left hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+                <div className={`w-10 h-10 rounded-full flex items-center justify-center mb-5 ${isRose ? 'bg-[#E8C5CE]/60' : 'bg-[#1B6B5A]/10'}`}>
+                  <Icon className={`w-5 h-5 ${isRose ? 'text-[#B76E79]' : 'text-[#1B6B5A]'}`} />
+                </div>
+                <h3 className="font-serif text-xl text-[#1E2B28] mb-3">{card.title}</h3>
+                <p className="text-[14px] sm:text-[15px] text-[#3A4A46] leading-[1.75]">{card.text}</p>
+              </div>
+            );
+          })}
+        </div>
+
+        <div className="max-w-2xl mx-auto text-center mt-14">
+          <p className="text-[15px] text-[#3A4A46] leading-[1.7] mb-6">
+            {t.manifesto.cta.question}
+          </p>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <button
+              onClick={() => document.getElementById('features')?.scrollIntoView({ behavior: 'smooth' })}
+              className="px-6 py-3 bg-[#1B6B5A]/10 hover:bg-[#1B6B5A]/20 text-[#1B6B5A] text-[14px] font-medium rounded-lg tracking-wide transition-colors"
+            >
+              {t.manifesto.cta.sessions} <span aria-hidden="true">→</span>
+            </button>
+            <button
+              onClick={() => handleServiceClick('makramee-workshops')}
+              className="px-6 py-3 border border-[#D99B9B]/60 hover:bg-[#E8C5CE]/30 text-[#B76E79] text-[14px] font-medium rounded-lg tracking-wide transition-colors"
+            >
+              {t.manifesto.cta.workshops} <span aria-hidden="true">→</span>
+            </button>
           </div>
         </div>
       </section>

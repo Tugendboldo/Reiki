@@ -24,7 +24,17 @@ export const translations = {
         'Meine Arbeit verbindet die Einfachheit und Tiefe des tibetischen Usui-Reiki und traditioneller japanischer Praktiken mit bewusster Bewegung, bioenergetischer Massage und kreativer Erkundung. Durch freien Tanz, Schreiben, Geschichten, Symbole und Gestalten mit den Händen lade ich dich ein, das zu erforschen, wofür manchmal die Worte fehlen, das sich aber auf andere Weise ausdrücken kann.',
         'Ich glaube an den Wert persönlicher Prozesse und an den Reichtum gemeinsamen Gestaltens: Geschichten teilen, andere Stimmen hören, neue Perspektiven entdecken und unserer Fantasie Raum geben.',
         'Von der Stille einer Einzelsitzung bis zur Freiheit der Bewegung und des gemeinsamen Gestaltens ist jede Erfahrung eine Einladung, deinen eigenen Rhythmus — mit Feingefühl, Respekt und Präsenz — zu erkunden.'
-      ]
+      ],
+      cards: [
+        { title: 'Die Praxis', text: 'Meine Arbeit verbindet die Einfachheit und Tiefe des tibetischen Usui-Reiki und traditioneller japanischer Praktiken mit bewusster Bewegung, bioenergetischer Massage und kreativer Erkundung. Durch freien Tanz, Schreiben, Geschichten, Symbole und Gestalten mit den Händen lade ich dich ein, das zu erforschen, wofür manchmal die Worte fehlen, das sich aber auf andere Weise ausdrücken kann.' },
+        { title: 'Die Gemeinschaft', text: 'Ich glaube an den Wert persönlicher Prozesse und an den Reichtum gemeinsamen Gestaltens: Geschichten teilen, andere Stimmen hören, neue Perspektiven entdecken und unserer Fantasie Raum geben.' },
+        { title: 'Dein Rhythmus', text: 'Von der Stille einer Einzelsitzung bis zur Freiheit der Bewegung und des gemeinsamen Gestaltens ist jede Erfahrung eine Einladung, deinen eigenen Rhythmus — mit Feingefühl, Respekt und Präsenz — zu erkunden.' }
+      ],
+      cta: {
+        question: 'Was resoniert heute in dir: die stille Einzelsitzung oder die gemeinsame Erkundung?',
+        sessions: 'Einzelsitzungen entdecken',
+        workshops: 'Kreise & Workshops ansehen'
+      }
     },
     servicesGrid: {
       items: [
@@ -930,7 +940,17 @@ export const translations = {
         'Mi trabajo reúne la sencillez y la profundidad del Reiki Usui Tibetano y las prácticas tradicionales japonesas con el movimiento consciente, el masaje bioenergético y la exploración creativa. A través de la danza libre, la escritura, los relatos, los símbolos y la creación manual, te invito a explorar aquello que a veces no encuentra palabras, pero puede expresarse de otras maneras.',
         'Creo en el valor de los procesos personales y también en la riqueza de crear en comunidad: compartir historias, escuchar otras voces, descubrir nuevas perspectivas y dar espacio a nuestra imaginación.',
         'Desde la quietud de una sesión individual hasta la libertad del movimiento y la creación colectiva, cada experiencia es una invitación a explorar tu propio ritmo — con sensibilidad, respeto y presencia.'
-      ]
+      ],
+      cards: [
+        { title: 'La práctica', text: 'Mi trabajo reúne la sencillez y la profundidad del Reiki Usui Tibetano y las prácticas tradicionales japonesas con el movimiento consciente, el masaje bioenergético y la exploración creativa. A través de la danza libre, la escritura, los relatos, los símbolos y la creación manual, te invito a explorar aquello que a veces no encuentra palabras, pero puede expresarse de otras maneras.' },
+        { title: 'La comunidad', text: 'Creo en el valor de los procesos personales y también en la riqueza de crear en comunidad: compartir historias, escuchar otras voces, descubrir nuevas perspectivas y dar espacio a nuestra imaginación.' },
+        { title: 'Tu ritmo', text: 'Desde la quietud de una sesión individual hasta la libertad del movimiento y la creación colectiva, cada experiencia es una invitación a explorar tu propio ritmo — con sensibilidad, respeto y presencia.' }
+      ],
+      cta: {
+        question: '¿Qué resuena contigo hoy: la quietud individual o la exploración compartida?',
+        sessions: 'Explorar sesiones individuales',
+        workshops: 'Ver encuentros y talleres'
+      }
     },
     servicesGrid: {
       items: [
