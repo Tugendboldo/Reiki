@@ -74,16 +74,22 @@ export const translations = {
           ],
       introClosing: 'Diese sind die Wurzeln, die Erfahrungen und die Werte, die meine Arbeit tragen.',
       philosophyTitle: 'Meine Philosophie',
-      philosophy: 'Meine Praxis gründet auf dem Usui-Tibetischen Reiki sowie dem traditionellen japanischen Reiki. Für mich ist das innere Gleichgewicht kein Ziel, das man erreichen oder erzwingen kann – es ist ein natürlicher Vorgang, der sich entfaltet, sobald dein Körper Sicherheit, Ruhe und Präsenz erfährt. Deshalb betrachte ich Körper, Energie und emotionale Prozesse nie getrennt, sondern immer als ein Ganzes.',
-      credentialsTitle: 'Meine Qualifikationen',
-      credentials: 'Ich bin Reiki-Meisterin im Usui-Tibetischen Reiki, anerkannt und federiert bei der Asociación Española de Reiki. Das bedeutet konkret: Ich bin berechtigt, Reiki-Ausbildungen in allen Stufen anzubieten, zu zertifizieren und selbst neue Reiki-Meister:innen auszubilden – immer im Einklang mit der Tradition, professioneller Ethik und dem individuellen Tempo jedes Menschen.',
-      trainingTitle: 'Meine Weiterbildung',
-      training: 'Mein Lernen endet hier nicht. Ich habe mich zusätzlich im traditionellen japanischen Reiki (Gendai Reiki Ho) weitergebildet, sowie in ergänzenden Ansätzen wie integrativer Frauenpsychologie und körper- und emotionsorientierter Arbeit. Diese Elemente fließen achtsam in meine Gruppen- und Erfahrungsräume ein – ohne ausbildenden oder zertifizierenden Charakter.',
+      philosophy: [
+        'Meine Praxis hat ihre Wurzeln im Usui-Tibetischen Reiki und dem traditionellen japanischen Reiki und wird durch bewusste Bewegung und Kreativität bereichert.',
+        'Ich glaube an eine Form des Wohlbefindens, die den Körper, die Feinfühligkeit und die individuellen Prozesse respektiert.',
+        'Ein Weg der Präsenz und Selbst Erkundung, bei dem nichts erzwungen werden muss und jede Person in ihrem eigenen Tempo erkunden kann.'
+      ],
+      credentialsTitle: 'Meine Qualifikationen und Ausbildung',
+      credentialBlocks: [
+        { title: 'Usui-Tibetisches Reiki', text: 'Ich bin Reiki-Meisterin im Usui-Tibetischen Reiki und federiertes Mitglied der Federación Española de Reiki, mit der Ausbildung, um die verschiedenen Stufen zu unterrichten.' },
+        { title: 'Ergänzende Ausbildung', text: 'Ich habe meinen Weg erweitert mit Gendai Reiki Ho, Integrativer Frauenpsychologie und alten Traditionen der Verbindung mit der Natur, Meditation und symbolischer Erkundung.' },
+        { title: 'Mein Ansatz', text: 'Diese Kenntnisse bereichern meine Arbeit aus einer sensiblen, kreativen und integrativen Perspektive.' }
+      ],
       principlesTitle: 'Was du bei mir erwarten kannst',
       principles: [
-        'Ich begleite dich mit Präsenz, Zuhören und Respekt.',
-        'Ich stelle keine Diagnosen und interpretiere keine gesundheitlichen Zustände.',
-        'Meine Aufgabe ist es, einen sicheren Rahmen zu schaffen – für Selbstregulation und innere Balance.'
+        { title: 'Präsenz und nahe Zuhören', text: 'Eine warme, ehrliche und respektvolle Begleitung, in der du frei bist, in deinem eigenen Tempo zu erkunden.' },
+        { title: 'Freiheit zum Fühlen und Ausdrücken', text: 'Ein Raum für Stille, Bewegung und Kreativität – ohne Anforderungen und ohne die Notwendigkeit, es perfekt zu machen.' },
+        { title: 'Engagement, Klarheit und Respekt', text: 'Eine Praxis, die sich ihrer Möglichkeiten und Grenzen bewusst ist, ohne Diagnosen oder Versprechen von Ergebnissen.' }
       ],
       vision: 'Für mich ist Reiki eine lebendige Praxis und ein Weg innerer Klarheit, getragen von Einfachheit, Ethik und Transparenz. Du begegnest ihm bei mir in Einzelsitzungen, Gruppenangeboten und Ausbildungen.',
       closing: 'Hast du eine Frage zu meiner Arbeit oder möchtest wissen, welcher Weg zu dir passt? Schreib mir – ich melde mich persönlich bei dir zurück.',
@@ -992,17 +998,23 @@ export const translations = {
         'Porque para mí, el bienestar también puede ser un camino de curiosidad, expresión y disfrute.'
       ],
       introClosing: 'Estas son las raíces, la experiencia y los valores que sostienen mi trabajo.',
-      philosophyTitle: 'Mi Filosofía',
-      philosophy: 'Mi práctica se fundamenta en el Reiki Usui Tibetano y en el Reiki tradicional japonés. Para mí, el equilibrio interior no es una meta que se pueda alcanzar o forzar — es un proceso natural que se despliega en el momento en que tu cuerpo experimenta seguridad, calma y presencia. Por eso nunca separo el cuerpo, la energía y los procesos emocionales: siempre los entiendo como un todo.',
-      credentialsTitle: 'Mis cualificaciones',
-      credentials: 'Soy Maestra de Reiki Usui Tibetano, reconocida y federada por la Asociación Española de Reiki. Esto significa, en concreto, que estoy autorizada para impartir formaciones de Reiki en todos sus niveles, certificarlas y formar a nuevos Maestros y Maestras de Reiki — siempre en coherencia con la tradición, la ética profesional y el ritmo individual de cada persona.',
-      trainingTitle: 'Mi formación continua',
-      training: 'Mi aprendizaje es un camino en constante evolución. Además de mi formación como Maestra de Reiki Usui Tibetano, he profundizado en las prácticas tradicionales japonesas a través de Gendai Reiki Ho.\n\nContinúo ampliando mi mirada con estudios de Psicología Femenina Integrativa y formación en tradiciones ancestrales de conexión con la naturaleza, prácticas rituales y exploración simbólica, que incorporan recursos como el tambor, la meditación y el trabajo con los elementos naturales.\n\nEl movimiento consciente y la expresión creativa también forman parte de mi camino. Estos aprendizajes enriquecen mi manera de facilitar experiencias individuales y colectivas, siempre desde la escucha, el respeto y los límites de mi formación profesional.',
+      philosophyTitle: 'Mi filosofía',
+      philosophy: [
+        'Mi práctica tiene sus raíces en el Reiki Usui Tibetano y el Reiki tradicional japonés, y se enriquece con el movimiento consciente y la creatividad.',
+        'Creo en una forma de bienestar que respeta el cuerpo, la sensibilidad y los procesos individuales.',
+        'Un camino de presencia y autoconocimiento donde nada necesita forzarse y cada persona puede explorar a su propio ritmo.'
+      ],
+      credentialsTitle: 'Mis cualificaciones y formación',
+      credentialBlocks: [
+        { title: 'Reiki Usui Tibetano', text: 'Soy Maestra de Reiki Usui Tibetano y miembro federado de la Federación Española de Reiki, con formación para enseñar sus diferentes niveles.' },
+        { title: 'Formación complementaria', text: 'He ampliado mi camino con Gendai Reiki Ho, Psicología Femenina Integrativa y prácticas ancestrales de conexión con la naturaleza, meditación y exploración simbólica.' },
+        { title: 'Mi enfoque', text: 'Estos conocimientos enriquecen mi trabajo desde una mirada sensible, creativa e integradora.' }
+      ],
       principlesTitle: 'Qué puedes esperar de mí',
       principles: [
-        'Presencia y escucha cercana. Un acompañamiento cálido, honesto y respetuoso, donde puedes sentirte libre de explorar a tu propio ritmo.',
-        'Libertad para sentir, descubrir y expresarte. Un espacio donde la quietud, el movimiento y la creatividad tienen lugar, sin exigencias ni necesidad de hacerlo perfecto.',
-        'Compromiso, claridad y respeto. Una práctica consciente de sus posibilidades y límites, sin diagnósticos ni promesas de resultados, en la que tu autonomía y bienestar son siempre importantes.'
+        { title: 'Presencia y escucha cercana', text: 'Un acompañamiento cálido, honesto y respetuoso, donde puedes explorar a tu propio ritmo.' },
+        { title: 'Libertad para sentir y expresarte', text: 'Un espacio para la quietud, el movimiento y la creatividad, sin exigencias ni necesidad de hacerlo perfecto.' },
+        { title: 'Compromiso, claridad y respeto', text: 'Una práctica consciente de sus posibilidades y límites, sin diagnósticos ni promesas de resultados.' }
       ],
       vision: 'Para mí, el Reiki es una práctica viva y un camino de claridad interior, sostenido por la sencillez, la ética y la transparencia. Lo encuentras en mis sesiones individuales, espacios grupales y formaciones.',
       closing: '¿Tienes alguna pregunta sobre mi trabajo o quieres saber qué camino es el adecuado para ti? Escríbeme — te responderé personalmente.',

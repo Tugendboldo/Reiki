@@ -330,7 +330,7 @@ function App() {
             </div>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-6 md:gap-8 mb-10 items-stretch">
+          <div className="grid md:grid-cols-2 gap-6 md:gap-8 mb-6 md:mb-8 items-start">
             <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow border border-[#E8C5CE]/60">
               <div className="flex items-center gap-3 mb-4">
                 <div className="w-10 h-10 bg-[#1B6B5A]/10 rounded-full flex items-center justify-center flex-shrink-0">
@@ -338,34 +338,33 @@ function App() {
                 </div>
                 <h3 className="text-xl font-semibold text-[#1E2B28]">{t.approach.philosophyTitle}</h3>
               </div>
-              <p className="text-[#3A4A46] leading-[1.75]">{t.approach.philosophy}</p>
-            </div>
-
-            <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow border border-[#E8C5CE]/60">
-              <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 bg-[#E8C5CE]/60 rounded-full flex items-center justify-center flex-shrink-0">
-                  <Award className="w-5 h-5 text-[#B76E79]" />
-                </div>
-                <h3 className="text-xl font-semibold text-[#1E2B28]">{t.approach.credentialsTitle}</h3>
-              </div>
-              <p className="text-[#3A4A46] leading-[1.75]">{t.approach.credentials}</p>
-            </div>
-
-            <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow border border-[#E8C5CE]/60">
-              <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 bg-[#1B6B5A]/10 rounded-full flex items-center justify-center flex-shrink-0">
-                  <BookOpen className="w-5 h-5 text-[#1B6B5A]" />
-                </div>
-                <h3 className="text-xl font-semibold text-[#1E2B28]">{t.approach.trainingTitle}</h3>
-              </div>
               <div className="space-y-4">
-                {t.approach.training.split('\n\n').map((paragraph, index) => (
+                {t.approach.philosophy.map((paragraph, index) => (
                   <p key={index} className="text-[#3A4A46] leading-[1.75]">{paragraph}</p>
                 ))}
               </div>
             </div>
 
             <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow border border-[#E8C5CE]/60">
+              <div className="flex items-center gap-3 mb-5">
+                <div className="w-10 h-10 bg-[#E8C5CE]/60 rounded-full flex items-center justify-center flex-shrink-0">
+                  <Award className="w-5 h-5 text-[#B76E79]" />
+                </div>
+                <h3 className="text-xl font-semibold text-[#1E2B28]">{t.approach.credentialsTitle}</h3>
+              </div>
+              <div className="space-y-5">
+                {t.approach.credentialBlocks.map((block, index) => (
+                  <div key={index} className={index > 0 ? 'pt-5 border-t border-[#E8C5CE]/40' : ''}>
+                    <h4 className="text-[15px] font-semibold text-[#1B6B5A] mb-1.5">{block.title}</h4>
+                    <p className="text-[#3A4A46] leading-[1.75]">{block.text}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          <div className="flex justify-center mb-10">
+            <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow border border-[#E8C5CE]/60 max-w-xl w-full md:w-2/3">
               <div className="flex items-center gap-3 mb-4">
                 <div className="w-10 h-10 bg-[#E8C5CE]/60 rounded-full flex items-center justify-center flex-shrink-0">
                   <Shield className="w-5 h-5 text-[#B76E79]" />
@@ -378,7 +377,9 @@ function App() {
                     <div className="w-6 h-6 bg-[#E8C5CE]/70 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
                       <span className="text-sm font-medium text-[#B76E79]">{index + 1}</span>
                     </div>
-                    <p className="text-[#3A4A46] leading-[1.75]">{principle}</p>
+                    <p className="text-[#3A4A46] leading-[1.75]">
+                      <span className="font-semibold text-[#1E2B28]">{principle.title}</span> — {principle.text}
+                    </p>
                   </div>
                 ))}
               </div>

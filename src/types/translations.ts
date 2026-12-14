@@ -63,13 +63,11 @@ export interface Translations {
     introParagraphs: string[];
     introClosing: string;
     philosophyTitle: string;
-    philosophy: string;
+    philosophy: string[];
     credentialsTitle: string;
-    credentials: string;
-    trainingTitle: string;
-    training: string;
+    credentialBlocks: { title: string; text: string }[];
     principlesTitle: string;
-    principles: string[];
+    principles: { title: string; text: string }[];
     vision: string;
     closing: string;
     ctaButton: string;
