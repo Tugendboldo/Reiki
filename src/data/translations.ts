@@ -997,12 +997,12 @@ export const translations = {
       credentialsTitle: 'Mis cualificaciones',
       credentials: 'Soy Maestra de Reiki Usui Tibetano, reconocida y federada por la Asociación Española de Reiki. Esto significa, en concreto, que estoy autorizada para impartir formaciones de Reiki en todos sus niveles, certificarlas y formar a nuevos Maestros y Maestras de Reiki — siempre en coherencia con la tradición, la ética profesional y el ritmo individual de cada persona.',
       trainingTitle: 'Mi formación continua',
-      training: 'Mi aprendizaje no termina aquí. Me he formado también en Reiki tradicional japonés (Gendai Reiki Ho), así como en enfoques complementarios como la psicología integrativa femenina y el trabajo corporal y emocional. Estos elementos se integran con cuidado en mis espacios grupales y vivenciales — sin carácter formativo ni certificador.',
+      training: 'Mi aprendizaje es un camino en constante evolución. Además de mi formación como Maestra de Reiki Usui Tibetano, he profundizado en las prácticas tradicionales japonesas a través de Gendai Reiki Ho.\n\nContinúo ampliando mi mirada con estudios de Psicología Femenina Integrativa y formación en tradiciones ancestrales de conexión con la naturaleza, prácticas rituales y exploración simbólica, que incorporan recursos como el tambor, la meditación y el trabajo con los elementos naturales.\n\nEl movimiento consciente y la expresión creativa también forman parte de mi camino. Estos aprendizajes enriquecen mi manera de facilitar experiencias individuales y colectivas, siempre desde la escucha, el respeto y los límites de mi formación profesional.',
       principlesTitle: 'Qué puedes esperar de mí',
       principles: [
-        'Te acompaño desde la presencia, la escucha y el respeto.',
-        'No realizo diagnósticos ni interpreto estados de salud.',
-        'Mi labor es crear un espacio seguro — para la autorregulación y el equilibrio interior.'
+        'Presencia y escucha cercana. Un acompañamiento cálido, honesto y respetuoso, donde puedes sentirte libre de explorar a tu propio ritmo.',
+        'Libertad para sentir, descubrir y expresarte. Un espacio donde la quietud, el movimiento y la creatividad tienen lugar, sin exigencias ni necesidad de hacerlo perfecto.',
+        'Compromiso, claridad y respeto. Una práctica consciente de sus posibilidades y límites, sin diagnósticos ni promesas de resultados, en la que tu autonomía y bienestar son siempre importantes.'
       ],
       vision: 'Para mí, el Reiki es una práctica viva y un camino de claridad interior, sostenido por la sencillez, la ética y la transparencia. Lo encuentras en mis sesiones individuales, espacios grupales y formaciones.',
       closing: '¿Tienes alguna pregunta sobre mi trabajo o quieres saber qué camino es el adecuado para ti? Escríbeme — te responderé personalmente.',

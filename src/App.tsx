@@ -358,7 +358,11 @@ function App() {
                 </div>
                 <h3 className="text-xl font-semibold text-[#1E2B28]">{t.approach.trainingTitle}</h3>
               </div>
-              <p className="text-[#3A4A46] leading-[1.75]">{t.approach.training}</p>
+              <div className="space-y-4">
+                {t.approach.training.split('\n\n').map((paragraph, index) => (
+                  <p key={index} className="text-[#3A4A46] leading-[1.75]">{paragraph}</p>
+                ))}
+              </div>
             </div>
 
             <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow border border-[#E8C5CE]/60">
