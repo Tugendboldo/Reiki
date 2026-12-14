@@ -315,12 +315,19 @@ function App() {
                 className="w-full max-w-2xl mx-auto rounded-2xl shadow-xl"
               />
             </div>
-            <p className="text-[16px] sm:text-[17px] font-medium text-[#B76E79] mb-4">
-              {t.approach.subtitle}
-            </p>
-            <p className="text-[16px] sm:text-[17px] text-[#3A4A46] leading-[1.8] max-w-2xl mx-auto">
-              {t.approach.welcome}
-            </p>
+            <div className="my-10 max-w-2xl mx-auto text-center space-y-4">
+              <p className="font-serif text-[22px] text-[#1B6B5A]">
+                {t.approach.subtitle}
+              </p>
+              {t.approach.introParagraphs.map((paragraph, index) => (
+                <p key={index} className="text-[17px] text-[#1E2B28] leading-[1.75]">
+                  {paragraph}
+                </p>
+              ))}
+              <p className="text-[16px] font-semibold text-[#1B6B5A] pt-2">
+                {t.approach.introClosing}
+              </p>
+            </div>
           </div>
 
           <div className="grid md:grid-cols-2 gap-6 md:gap-8 mb-10 items-stretch">

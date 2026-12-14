@@ -60,7 +60,8 @@ export interface Translations {
     title: string;
     titleHighlight: string;
     subtitle: string;
-    welcome: string;
+    introParagraphs: string[];
+    introClosing: string;
     philosophyTitle: string;
     philosophy: string;
     credentialsTitle: string;

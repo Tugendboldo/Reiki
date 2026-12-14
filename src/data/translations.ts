@@ -68,7 +68,12 @@ export const translations = {
       title: 'Hallo, schön, dass du da bist.',
       titleHighlight: ' ',
       subtitle: 'Ich bin Erika Yuliana Castro.',
-      welcome: 'Ich begleite Wohlbefindens- und Selbst Erkundungsprozesse aus einer gelassenen, ehrlichen und respektvollen Präsenz heraus — in deinem eigenen Rhythmus. Hier teile ich die Grundlagen und das Engagement, die meine Arbeit tragen:',
+      introParagraphs: [
+        'Ich glaube an die Räume, in denen wir authentisch sein dürfen, uns gehört fühlen und neue Wege entdecken können, um uns selbst zu begegnen.',
+        'Meine Art zu begleiten verbindet Feinfühligkeit und nahe Zuhören mit der Freude am Erkunden, an Kreativität und Respekt vor dem Rhythmus jedes Menschen.',
+        'Denn für mich kann Wohlbefinden auch ein Weg der Neugier, des Ausdrucks und der Freude sein.'
+      ],
+      introClosing: 'Diese sind die Wurzeln, die Erfahrung und die Werte, die meine Arbeit tragen.',
       philosophyTitle: 'Meine Philosophie',
       philosophy: 'Meine Praxis gründet auf dem Usui-Tibetischen Reiki sowie dem traditionellen japanischen Reiki. Für mich ist das innere Gleichgewicht kein Ziel, das man erreichen oder erzwingen kann – es ist ein natürlicher Vorgang, der sich entfaltet, sobald dein Körper Sicherheit, Ruhe und Präsenz erfährt. Deshalb betrachte ich Körper, Energie und emotionale Prozesse nie getrennt, sondern immer als ein Ganzes.',
       credentialsTitle: 'Meine Qualifikationen',
@@ -982,7 +987,12 @@ export const translations = {
       title: 'Hola, qué bueno que estás aquí.',
       titleHighlight: ' ',
       subtitle: 'Soy Erika Yuliana Castro.',
-      welcome: 'Acompaño procesos de bienestar y autoconocimiento desde una presencia serena, honesta y respetuosa con tu propio ritmo. Aquí te comparto las bases y el compromiso que sostienen mi trabajo:',
+      introParagraphs: [
+        'Creo en los espacios donde podemos ser auténticos, sentirnos escuchados y descubrir nuevas formas de conectar con nosotros mismos.',
+        'Mi manera de acompañar une la sensibilidad y la escucha cercana con la alegría de explorar, la creatividad y el respeto por el ritmo de cada persona.',
+        'Porque para mí, el bienestar también puede ser un camino de curiosidad, expresión y disfrute.'
+      ],
+      introClosing: 'Estas son las raíces, la experiencia y los valores que sostienen mi trabajo.',
       philosophyTitle: 'Mi Filosofía',
       philosophy: 'Mi práctica se fundamenta en el Reiki Usui Tibetano y en el Reiki tradicional japonés. Para mí, el equilibrio interior no es una meta que se pueda alcanzar o forzar — es un proceso natural que se despliega en el momento en que tu cuerpo experimenta seguridad, calma y presencia. Por eso nunca separo el cuerpo, la energía y los procesos emocionales: siempre los entiendo como un todo.',
       credentialsTitle: 'Mis cualificaciones',
