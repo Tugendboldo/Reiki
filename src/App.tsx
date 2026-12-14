@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Phone, MapPin, Clock, Heart, Sparkles, Menu, X, Star, User, Calendar, Activity, Compass, Award, BookOpen, Shield, Quote } from 'lucide-react';
+import { Phone, MapPin, Clock, Heart, Sparkles, Menu, X, Star, User, Activity, Compass, Award, BookOpen, Shield, Quote } from 'lucide-react';
 import { BioenergetischeMassage, Reiki, Kristalltherapie, Fortbildungskurse, MakrameeWorkshops } from './components/ServicePages';
 import { LanguageSelector } from './components/LanguageSelector';
 import { LeafletMap } from './components/LeafletMap';
@@ -127,74 +127,38 @@ function App() {
         
         {/* Content */}
         <div className="relative z-10 w-full py-20">
-          {isDe ? (
-            <div className="text-left max-w-[700px]">
-              <div className="relative z-10 inline-block px-4 py-1.5 rounded-full bg-teal-700/80 text-teal-50 text-[11px] sm:text-[13px] tracking-widest uppercase mb-6">
-                <Sparkles className="w-4 h-4 inline mr-1.5" />
-                <span>{t.hero.badge}</span>
-              </div>
-              <div className="relative z-10 text-[14px] sm:text-[16px] font-medium text-white tracking-wide mb-4 drop-shadow-md">
-                ERIKA NATURAL HEALING
-              </div>
-              <h1 className="relative z-10 text-[30px] sm:text-[48px] font-light text-white leading-tight mb-4 drop-shadow-lg">
-                {t.hero.title}
-              </h1>
-              <div className="relative z-10 text-[12px] sm:text-[14px] font-medium text-teal-300 tracking-wide mb-6 drop-shadow-md whitespace-pre-line">
-                {'GANZHEITLICHES WOHLBEFINDEN · BEWUSSTE BEWEGUNG · KREATIVITÄT\nONLINE UND VOR ORT'}
-              </div>
-              <p className="relative z-10 text-[16px] sm:text-[18px] text-stone-100 mb-8 leading-[1.6] drop-shadow-md font-light whitespace-pre-line">
-                {t.hero.description}
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4 justify-start">
-                <button
-                  onClick={() => document.getElementById('features')?.scrollIntoView({ behavior: 'smooth' })}
-                  className="relative z-10 px-6 py-3 bg-teal-700 hover:bg-teal-800 text-white text-[16px] rounded-lg tracking-wide transition-colors"
-                >
-                  <div className="flex items-center space-x-2">
-                    <Calendar className="w-5 h-5" />
-                    <span>{t.hero.bookAppointment}</span>
-                  </div>
-                </button>
-                <button
-                  onClick={() => handleServiceClick('fortbildungskurse')}
-                  className="relative z-10 px-6 py-3 border border-white/30 hover:border-white/60 text-white text-[16px] rounded-lg tracking-wide transition-colors"
-                >
-                  {t.hero.discoverServices}
-                </button>
-              </div>
+          <div className="text-left max-w-[700px]">
+            <div className="relative z-10 inline-block px-4 py-1.5 rounded-full bg-teal-700/80 text-teal-50 text-[11px] sm:text-[13px] tracking-widest uppercase mb-6">
+              <Sparkles className="w-4 h-4 inline mr-1.5" />
+              <span>{t.hero.badge}</span>
             </div>
-          ) : (
-            <div className="text-left">
-              <div className="relative z-10 inline-block px-4 py-1.5 rounded-full bg-teal-700/80 text-teal-50 text-xs tracking-widest uppercase mb-6">
-                <Sparkles className="w-4 h-4 inline mr-1.5" />
-                <span>{t.hero.badge}</span>
-              </div>
-              <h1 className="relative z-10 text-4xl md:text-6xl font-light text-white leading-tight mb-6 drop-shadow-lg">
-                {t.hero.title}{' '}
-                <span className="block text-teal-300 font-normal">{t.hero.titleHighlight}</span>
-              </h1>
-              <p className="relative z-10 text-base sm:text-lg md:text-xl text-stone-100 mb-8 leading-relaxed drop-shadow-md font-light max-w-3xl whitespace-pre-line">
-                {t.hero.subtitle}
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4 justify-start">
-                <button
-                  onClick={() => document.getElementById('features')?.scrollIntoView({ behavior: 'smooth' })}
-                  className="relative z-10 px-6 py-3 bg-teal-700 hover:bg-teal-800 text-white rounded-lg text-sm tracking-wide transition-colors"
-                >
-                  <div className="flex items-center space-x-2">
-                    <Calendar className="w-5 h-5" />
-                    <span>{t.hero.bookAppointment}</span>
-                  </div>
-                </button>
-                <button
-                  onClick={() => handleServiceClick('fortbildungskurse')}
-                  className="relative z-10 px-6 py-3 border border-white/30 hover:border-white/60 text-white rounded-lg text-sm tracking-wide transition-colors"
-                >
-                  {t.hero.discoverServices}
-                </button>
-              </div>
+            <h1 className="relative z-10 text-[28px] sm:text-[44px] font-light text-white leading-tight mb-4 drop-shadow-lg whitespace-pre-line">
+              {t.hero.title}
+            </h1>
+            <p className="relative z-10 text-[16px] sm:text-[18px] text-stone-100 mb-8 leading-[1.6] drop-shadow-md font-light">
+              {t.hero.subtitle}
+            </p>
+            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-start">
+              <button
+                onClick={() => handleServiceClick('reiki')}
+                className="relative z-10 px-5 py-2.5 sm:px-6 sm:py-3 bg-teal-700 hover:bg-teal-800 text-white text-[16px] rounded-lg tracking-wide transition-colors"
+              >
+                {t.hero.bookAppointment}
+              </button>
+              <button
+                onClick={() => handleServiceClick('fortbildungskurse')}
+                className="relative z-10 px-5 py-2.5 sm:px-6 sm:py-3 border border-white/30 hover:border-white/60 text-white text-[16px] rounded-lg tracking-wide transition-colors"
+              >
+                {t.hero.discoverServices}
+              </button>
+              <button
+                onClick={() => document.getElementById('workshops')?.scrollIntoView({ behavior: 'smooth' })}
+                className="relative z-10 px-5 py-2.5 sm:px-6 sm:py-3 border border-white/30 hover:border-white/60 text-white text-[16px] rounded-lg tracking-wide transition-colors"
+              >
+                {t.hero.thirdButton}
+              </button>
             </div>
-          )}
+          </div>
         </div>
       </section>
 
@@ -209,9 +173,9 @@ function App() {
             </div>
           ) : (
             <div className="grid md:grid-cols-3 gap-4 md:gap-8 text-center">
-              <p className="text-lg md:text-xl font-medium text-teal-700">{t.hero.spaceToHold}</p>
-              <p className="text-lg md:text-xl font-medium text-teal-700">{t.hero.timeToExplore}</p>
-              <p className="text-lg md:text-xl font-medium text-teal-700">{t.hero.pathToIntegrate}</p>
+              <p className="text-[20px] sm:text-[22px] font-medium text-teal-700">{t.hero.spaceToHold}</p>
+              <p className="text-[20px] sm:text-[22px] font-medium text-teal-700">{t.hero.timeToExplore}</p>
+              <p className="text-[20px] sm:text-[22px] font-medium text-teal-700">{t.hero.pathToIntegrate}</p>
             </div>
           )}
         </div>
@@ -221,19 +185,9 @@ function App() {
       <section id="features" className="pt-6 pb-16 px-4 sm:px-6 lg:px-8 bg-stone-50">
         <div className="max-w-7xl mx-auto">
           <div className="max-w-3xl mx-auto mb-10 bg-white/70 backdrop-blur-sm border border-teal-100 rounded-2xl p-6 md:p-8 shadow-sm">
-            {isDe ? (
-              <div className="text-center text-base md:text-lg text-stone-700 font-light leading-[1.6] space-y-4">
-                <p>{t.approach.intro}</p>
-                <p>{t.approach.introDescription}</p>
-                <p>{t.approach.intro3}</p>
-                <p>{t.approach.intro4}</p>
-                <p>{t.approach.intro5}</p>
-              </div>
-            ) : (
-              <p className="text-center text-base md:text-lg text-stone-700 font-light leading-relaxed whitespace-pre-line">
-                {t.hero.description}
-              </p>
-            )}
+            <p className="text-center text-base md:text-lg text-stone-700 font-light leading-[1.6] whitespace-pre-line">
+              {t.hero.description}
+            </p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -335,9 +289,9 @@ function App() {
               <Compass className="w-4 h-4" />
               <span>{t.approach.badge}</span>
             </div>
-            <h2 className={`${isDe ? 'text-[28px] sm:text-[36px]' : 'text-3xl md:text-4xl'} font-bold text-gray-900 mb-6`}>
+            <h2 className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent text-[28px] sm:text-[36px] font-bold mb-6">
               {t.approach.title}
-              <span className="bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-600 bg-clip-text text-transparent">{t.approach.titleHighlight}</span>
+              <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">{t.approach.titleHighlight}</span>
             </h2>
 
             <div className="mt-8 mb-12">
@@ -355,19 +309,19 @@ function App() {
                 <Quote className="w-6 h-6 text-cyan-600" />
               </div>
               <div>
-                <p className="text-2xl md:text-3xl font-light text-gray-800 mb-4 leading-relaxed">
+                <p className="text-[28px] sm:text-[36px] font-light text-gray-800 mb-4 leading-relaxed">
                   {t.approach.intro}
                 </p>
-                <p className="text-lg text-gray-600 leading-relaxed">
+                <p className="text-[16px] sm:text-[18px] text-gray-600 leading-[1.6]">
                   {t.approach.introDescription}
                 </p>
-                <p className="text-lg text-gray-600 leading-relaxed mt-4">
+                <p className="text-[16px] sm:text-[18px] text-gray-600 leading-[1.6] mt-4">
                   {t.approach.intro3}
                 </p>
-                <p className="text-lg text-gray-600 leading-relaxed mt-4">
+                <p className="text-[16px] sm:text-[18px] text-gray-600 leading-[1.6] mt-4">
                   {t.approach.intro4}
                 </p>
-                <p className="text-lg text-gray-600 leading-relaxed mt-4">
+                <p className="text-[16px] sm:text-[18px] text-gray-600 leading-[1.6] mt-4">
                   {t.approach.intro5}
                 </p>
               </div>

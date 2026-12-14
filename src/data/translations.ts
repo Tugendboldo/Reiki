@@ -11,17 +11,18 @@ export const translations = {
       brandSubtitle: 'Reiki & ganzheitliche Begleitung'
     },
     hero: {
-      badge: 'USUI-REIKI-MEISTERIN · TRADITIONELLE JAPANISCHE REIKI-PRAKTIKEN',
-      title: 'Zurück zu deinen Wurzeln. Dem Feinen lauschen. Deinen Rhythmus achten.',
-      titleHighlight: 'GANZHEITLICHES WOHLBEFINDEN · BEWUSSTE BEWEGUNG · KREATIVITÄT',
-      subtitle: 'ONLINE UND VOR ORT',
+      badge: 'USUI-REIKI-MEISTERIN · HANNOVER & ONLINE',
+      title: 'Zurück zu deinen Wurzeln.\nAuf das Leise hören.\nDeinem Rhythmus folgen.',
+      titleHighlight: ' ',
+      subtitle: 'Reiki, bewusste Bewegung und Kreativität: für dich allein oder in der Gruppe.',
       description: 'Ein Raum der Ruhe, Präsenz und inneren Verbindung, in dem Usui-Reiki, traditionelle japanische Praktiken, bewusste Bewegung und Kreativität zusammenkommen und neue Wege der persönlichen und gemeinsamen Erkundung öffnen.\n\nIch lade dich ein, innezuhalten, deinem Körper zuzuhören, deine Feinfühligkeit zu wecken und durch Stille, Bewegung, Symbole und kreatives Gestalten neue Ausdrucksformen zu entdecken.\n\nEinzelsitzungen, Reiki-Ausbildungen und Erlebnis-Workshops, live online und vor Ort in Hannover. Die Reiki-Ausbildungen finden auf Spanisch statt.',
       featuresHeading: 'Alle Angebote entstehen aus demselben Respekt: dem Respekt vor deinem individuellen Rhythmus. Nichts wird hier erzwungen. Es entsteht lediglich ein geschützter Raum – ein Raum, in dem sich Heilung zeigen kann, sobald Ruhe, Offenheit und Vertrauen da sind.',
       spaceToHold: 'Ein eigener Rhythmus.',
       timeToExplore: 'Ein Körper, der lauscht.',
       pathToIntegrate: 'Eine Praxis mit Wurzeln.',
-      bookAppointment: 'Sitzungen und Erlebnisse entdecken',
-      discoverServices: 'Reiki-Ausbildungen ansehen'
+      bookAppointment: 'Reiki-Sitzung',
+      discoverServices: 'Reiki-Ausbildung (auf Spanisch)',
+      thirdButton: 'Kreis & Workshops'
     },
     features: {
       holisticHealing: {
@@ -458,17 +459,18 @@ export const translations = {
       brandSubtitle: 'Reiki & Holistic Support'
     },
     hero: {
-      badge: 'MAESTRA DE REIKI USUI · PRÁCTICAS DE REIKI TRADICIONAL JAPONÉS',
-      title: 'ERIKA NATURAL HEALING',
-      titleHighlight: 'Volver a tu raíz. Escuchar lo sutil. Honrar tu ritmo.',
-      subtitle: 'ONLINE Y PRESENCIAL',
+      badge: 'MAESTRA DE REIKI USUI · HANNOVER Y ONLINE',
+      title: 'Volver a tu raíz.\nEscuchar lo sutil.\nHonrar tu ritmo.',
+      titleHighlight: ' ',
+      subtitle: 'Reiki, movimiento consciente y creatividad: a solas o en grupo.',
       description: 'Un espacio de calma, presencia y conexión interior donde el Reiki Usui, las prácticas tradicionales japonesas, el movimiento consciente y la creatividad se encuentran para abrir nuevas formas de exploración personal y colectiva.\n\nTe invito a hacer una pausa, escuchar tu cuerpo, despertar tu sensibilidad y descubrir otras maneras de expresarte a través de la quietud, el movimiento, los símbolos y la creación.\n\nSesiones individuales, formaciones de Reiki y talleres vivenciales, online en directo y presenciales en Hannover.',
       featuresHeading: 'Every offering comes from the same respect: respect for your individual rhythm. Nothing here is forced. What emerges is simply a protected space – a space where healing can reveal itself, once calm, openness, and trust are present.',
       spaceToHold: 'BIENESTAR INTEGRAL',
       timeToExplore: 'MOVIMIENTO CONSCIENTE',
       pathToIntegrate: 'CREATIVIDAD',
-      bookAppointment: 'Descubrir sesiones y experiencias',
-      discoverServices: 'Explorar formaciones de Reiki'
+      bookAppointment: 'Sesión de Reiki',
+      discoverServices: 'Formación de Reiki',
+      thirdButton: 'Círculo y talleres'
     },
     features: {
       holisticHealing: {
@@ -490,7 +492,7 @@ export const translations = {
     },
     approach: {
       badge: 'My Approach',
-      title: 'Un ritmo propio. Un cuerpo que escucha. Una práctica con raíces.',
+      title: 'Hola, qué bueno que estás aquí.',
       titleHighlight: ' ',
       intro: 'Hay momentos en los que necesitamos alejarnos del ruido cotidiano y encontrar un espacio para simplemente estar, sentir y escuchar.',
       introDescription: 'Mi trabajo reúne la sencillez y la profundidad del Reiki Usui Tibetano y las prácticas tradicionales japonesas con el movimiento consciente, el masaje bioenergético y la exploración creativa.',
@@ -905,17 +907,18 @@ export const translations = {
       brandSubtitle: 'Reiki & Acompañamiento Holístico'
     },
     hero: {
-      badge: 'MAESTRA DE REIKI USUI · PRÁCTICAS DE REIKI TRADICIONAL JAPONÉS',
-      title: 'ERIKA NATURAL HEALING',
-      titleHighlight: 'Volver a tu raíz. Escuchar lo sutil. Honrar tu ritmo.',
-      subtitle: 'ONLINE Y PRESENCIAL',
+      badge: 'MAESTRA DE REIKI USUI · HANNOVER Y ONLINE',
+      title: 'Volver a tu raíz.\nEscuchar lo sutil.\nHonrar tu ritmo.',
+      titleHighlight: ' ',
+      subtitle: 'Reiki, movimiento consciente y creatividad: a solas o en grupo.',
       description: 'Un espacio de calma, presencia y conexión interior donde el Reiki Usui, las prácticas tradicionales japonesas, el movimiento consciente y la creatividad se encuentran para abrir nuevas formas de exploración personal y colectiva.\n\nTe invito a hacer una pausa, escuchar tu cuerpo, despertar tu sensibilidad y descubrir otras maneras de expresarte a través de la quietud, el movimiento, los símbolos y la creación.\n\nSesiones individuales, formaciones de Reiki y talleres vivenciales, online en directo y presenciales en Hannover.',
       featuresHeading: 'Todas las propuestas nacen del mismo respeto: el respeto por tu ritmo individual. Aquí nada se fuerza. Solo se crea un espacio protegido – un espacio donde la sanación puede mostrarse, en cuanto la calma, la apertura y la confianza estén presentes.',
       spaceToHold: 'BIENESTAR INTEGRAL',
       timeToExplore: 'MOVIMIENTO CONSCIENTE',
       pathToIntegrate: 'CREATIVIDAD',
-      bookAppointment: 'Descubrir sesiones y experiencias',
-      discoverServices: 'Explorar formaciones de Reiki'
+      bookAppointment: 'Sesión de Reiki',
+      discoverServices: 'Formación de Reiki',
+      thirdButton: 'Círculo y talleres'
     },
     features: {
       holisticHealing: {
@@ -937,7 +940,7 @@ export const translations = {
     },
     approach: {
       badge: 'Mi Enfoque',
-      title: 'Un ritmo propio. Un cuerpo que escucha. Una práctica con raíces.',
+      title: 'Hola, qué bueno que estás aquí.',
       titleHighlight: ' ',
       intro: 'Hay momentos en los que necesitamos alejarnos del ruido cotidiano y encontrar un espacio para simplemente estar, sentir y escuchar.',
       introDescription: 'Mi trabajo reúne la sencillez y la profundidad del Reiki Usui Tibetano y las prácticas tradicionales japonesas con el movimiento consciente, el masaje bioenergético y la exploración creativa.',
