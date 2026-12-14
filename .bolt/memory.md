@@ -2,28 +2,35 @@
 
 ## Product intent & audience
 
-- Personal/practitioner website presenting the owner's philosophy, practice, and offerings.
-- Content appears to be German-language (sections like "Mein Ansatz"), revising the earlier assumption that the site is Spanish; mixed or updated language context should be confirmed.
-- Homepage flow includes services overview, approach section ("Mein Ansatz", `id="approach"`), about, and contact sections, plus a workshop banner.
+- Personal practitioner website for "Erika Natural Healing" — Reiki Usui master offering individual sessions, Reiki trainings/formaciones, and experiential workshops.
+- Primary audience language is Spanish; the site has a language selector with German, English, and Spanish versions (German section names like "Mein Ansatz" earlier caused language confusion — now explained by i18n).
+- Homepage flow: hero (portada), introduction/approach section ("Mi Enfoque"/"Mein Ansatz", `id="approach"`), services, about, contact; a workshop banner sits between services and the approach section.
+- Owner is based in Hannover; offerings run both online (live) and in person.
 
 ## Brand personality & voice
 
-- Honest, personal, and reflective copy.
-- Preserve established wording unless a specific text change is requested.
+- Calm, reflective, poetic copy centered on presence, listening to the body, and inner connection.
+- User supplies exact copy for sensitive sections and expects it applied verbatim, without rewriting — preserve wording unless explicitly changed.
+- Signature phrasing introduced in the hero: "Volver a tu raíz. Escuchar lo sutil. Honrar tu ritmo."
 
 ## Visual design & UX direction
 
-- Homepage uses a linear, sectioned layout; workshop banner now sits between the services overview and the "Mein Ansatz" (approach) section so visitors see it earlier.
-- Prefer stable placement of banners/CTAs relative to named sections; content, image, and click behavior of existing components should remain unchanged when repositioning.
+- Hero structure: small label lines (name, title/credentials, tagline lines, "Online y presencial"), large title, multi-paragraph intro text, two CTA buttons (services anchor, formaciones page).
+- Users care about legibility on mobile — hero and intro text should use readable font sizes on small screens.
+- Preserve existing colors, typography, and photos when only text changes are requested.
+- Text boxes in the intro should respect line breaks where intended.
+- Prefer smooth-scroll to named section anchors (`id="approach"`, services) for CTA buttons.
 
 ## Decisions, constraints & rationale
 
-- Moved the workshop banner above the "Mein Ansatz" section (was previously between About and Contact) to increase early visibility; verified build passes.
-- Earlier: removed an introductory sentence from the philosophy section ("Mi Filosofía") so it begins directly with "Mi práctica se fundamenta en el Reiki Usui Tibetano…"; all other content left intact.
-- Project uses Vite with React (per framework setup; global instructions live in `.bolt/prompt`).
+- Fully replaced hero and intro copy with user-provided exact texts (label, title, subtitle, three text paragraphs, intro title + five paragraphs, two buttons with destinations: services section and Formaciones page).
+- The new Spanish copy was applied across all three language versions (de/en/es) so it displays identically regardless of selector; user was informed and may request per-language variants later — treat this as a pending possible follow-up.
+- Earlier: workshop banner moved above the "Mein Ansatz" section for early visibility; removed an intro sentence from the philosophy section.
+- i18n structure: translations live in a translations file per language plus a types/default-language module; hero keys were extended with new fields.
+- Stack: Vite + React (global tooling/UI instructions live in `.bolt/prompt`).
 
 ## Open questions & assumptions
 
-- Site language is ambiguous: earlier context was Spanish ("Mi Filosofía"), latest section names are German. Confirm the active language(s) before making copy edits.
-- Exact page structure and design system are not fully documented here.
-- Assume future edits should be localized and avoid unrelated changes unless requested.
+- Should German and English versions eventually get their own translations of the new copy, or keep the Spanish text everywhere? Awaiting user direction.
+- Exact design system tokens (colors, type scale) are not documented here; infer from existing components when styling.
+- Assume future edits stay localized to requested sections unless told otherwise.
