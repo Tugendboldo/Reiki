@@ -38,10 +38,10 @@ export const translations = {
     },
     servicesGrid: {
       items: [
-        { title: 'Reiki-Ausbildungen', modality: 'Online (live)', description: 'Tibetisches Usui-Reiki — Grad I, II, III und Meisterschaft, Schritt für Schritt von zu Hause aus, integriert mit traditionellen japanischen Praktiken.', link: 'Stufen und Termine ansehen' },
-        { title: 'Reiki-Einzelsitzungen', modality: 'Online und vor Ort', description: 'Ein intimer Raum nur für dich — begleitet von Präsenz, innerer Stille und Körperbewusstsein.', link: 'Sitzung reservieren' },
-        { title: 'Monatliche Kreise & Workshops', modality: 'Online und vor Ort', description: 'Gemeinsam zur Ruhe kommen: monatliche Reiki-Kreise und Erlebnis-Workshops für bewusstes Wohlbefinden.', link: 'Treffen ansehen' },
-        { title: 'Bioenergetische Massage', modality: 'Vor Ort in Hannover', description: 'Bewusste Körperarbeit auf der Massageliege, die alltägliche Verspannungen löst und dein inneres Gleichgewicht stärkt.', link: 'Termin vereinbaren' }
+        { title: 'Reiki-Ausbildungen', modality: 'Online (live)', description: 'Tibetisches Usui-Reiki — Grad I, II, III und Meisterschaft, Schritt für Schritt von zu Hause aus, integriert mit traditionellen japanischen Praktiken.', link: 'Stufen und Termine entdecken' },
+        { title: 'Reiki-Einzelsitzungen', modality: 'Online und vor Ort', description: 'Ein intimer Raum nur für dich — begleitet von Präsenz, innerer Stille und Körperbewusstsein.', link: 'Meine Sitzung reservieren' },
+        { title: 'Monatliche Kreise & Workshops', modality: 'Online und vor Ort', description: 'Gemeinsam zur Ruhe kommen: monatliche Reiki-Kreise und Erlebnis-Workshops für bewusstes Wohlbefinden.', link: 'Kreise des Monats ansehen' },
+        { title: 'Bioenergetische Massage', modality: 'Vor Ort in Hannover', description: 'Bewusste Körperarbeit auf der Massageliege, die alltägliche Verspannungen löst und dein inneres Gleichgewicht stärkt.', link: 'Termin in Hannover vereinbaren' }
       ],
       closing: 'Alle Angebote entstehen aus demselben Respekt: dem Respekt vor deinem individuellen Rhythmus. Nichts wird hier erzwungen. Es entsteht lediglich ein geschützter Raum — in dem Ruhe, inneres Gleichgewicht und Vertrauen sich auf natürliche Weise zeigen können.'
     },
@@ -954,10 +954,10 @@ export const translations = {
     },
     servicesGrid: {
       items: [
-        { title: 'Formaciones en Reiki', modality: 'Online en vivo', description: 'Reiki Usui Tibetano — Nivel I, II, III y Maestría, paso a paso desde casa, integrado con prácticas tradicionales japonesas.', link: 'Ver niveles y fechas' },
-        { title: 'Sesiones Individuales de Reiki', modality: 'Online y Presencial', description: 'Un espacio íntimo solo para ti — acompañado de presencia, quietud mental y escucha corporal.', link: 'Reservar sesión' },
-        { title: 'Círculos y Talleres Mensuales', modality: 'Online y Presencial', description: 'Llegar juntos a la calma: encuentros mensuales de Reiki y talleres vivenciales para el bienestar consciente.', link: 'Ver encuentros' },
-        { title: 'Masaje Bioenergético', modality: 'Presencial en Hannover', description: 'Trabajo corporal consciente en camilla que libera tensiones físicas cotidianas y fortalece tu equilibrio interior.', link: 'Agendar sesión' }
+        { title: 'Formaciones en Reiki', modality: 'Online en vivo', description: 'Reiki Usui Tibetano — Nivel I, II, III y Maestría, paso a paso desde casa, integrado con prácticas tradicionales japonesas.', link: 'Explorar niveles y fechas' },
+        { title: 'Sesiones Individuales de Reiki', modality: 'Online y Presencial', description: 'Un espacio íntimo solo para ti — acompañado de presencia, quietud mental y escucha corporal.', link: 'Reservar mi sesión' },
+        { title: 'Círculos y Talleres Mensuales', modality: 'Online y Presencial', description: 'Llegar juntos a la calma: encuentros mensuales de Reiki y talleres vivenciales para el bienestar consciente.', link: 'Ver encuentros del mes' },
+        { title: 'Masaje Bioenergético', modality: 'Presencial en Hannover', description: 'Trabajo corporal consciente en camilla que libera tensiones físicas cotidianas y fortalece tu equilibrio interior.', link: 'Agendar sesión en Hannover' }
       ],
       closing: 'Todas las propuestas nacen del mismo respeto: el respeto por tu ritmo individual. Aquí nada se fuerza. Solo se crea un espacio protegido — donde la calma, el equilibrio interior y la confianza pueden mostrarse de forma natural.'
     },

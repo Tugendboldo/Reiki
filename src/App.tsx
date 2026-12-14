@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Phone, MapPin, Clock, Heart, Menu, X, User, Compass, Award, BookOpen, Shield, Quote, Leaf, Circle } from 'lucide-react';
+import { Phone, MapPin, Clock, Heart, Menu, X, User, Compass, Award, BookOpen, Shield, Quote, Leaf, Circle, Sparkles, Hand, Moon } from 'lucide-react';
 import { BioenergetischeMassage, Reiki, Kristalltherapie, Fortbildungskurse, MakrameeWorkshops } from './components/ServicePages';
 import { LanguageSelector } from './components/LanguageSelector';
 import { LeafletMap } from './components/LeafletMap';
@@ -213,22 +213,34 @@ function App() {
       <section id="features" className="pt-4 pb-16 px-4 sm:px-6 lg:px-8 bg-[#F9F7F2]">
         <div className="max-w-7xl mx-auto">
           <div className="grid md:grid-cols-2 gap-6">
-            {t.servicesGrid.items.map((item, index) => (
+            {t.servicesGrid.items.map((item, index) => {
+              const isGreen = index % 2 === 0;
+              const cardIcons = [Sparkles, Hand, Moon, Leaf];
+              const Icon = cardIcons[index];
+              return (
               <div
                 key={index}
                 onClick={() => handleServiceClick(serviceKeys[index])}
-                className="text-left p-8 bg-[#FCFBF9] border border-[#E6E2D8] rounded-2xl shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 cursor-pointer"
+                className="text-left p-8 bg-[#FCFBF9] border border-[#E6E2D8] rounded-2xl shadow-sm hover:shadow-[0_16px_36px_-16px_rgba(27,107,90,0.3)] hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col justify-between"
               >
-                <span className={`inline-block text-[11px] tracking-widest uppercase px-3 py-1 rounded-full mb-4 ${index % 2 === 0 ? 'text-[#1B6B5A] bg-[#1B6B5A]/10' : 'text-[#B76E79] bg-[#E8C5CE]/60'}`}>
-                  {item.modality}
-                </span>
-                <h3 className="font-serif text-2xl text-[#1E2B28] mb-3">{item.title}</h3>
-                <p className="text-[15px] text-[#2C3A36] leading-[1.7] mb-5">{item.description}</p>
-                <span className="inline-flex items-center gap-2 text-[14px] font-medium text-[#1B6B5A]">
-                  {item.link} <span aria-hidden="true">→</span>
+                <div>
+                  <span className={`inline-block text-[11px] tracking-widest uppercase px-3 py-1 rounded-full mb-4 ${isGreen ? 'text-[#1B6B5A] bg-[#E6F0ED]' : 'text-[#A65A64] bg-[#F5E6E8]'}`}>
+                    {item.modality}
+                  </span>
+                  <div className="flex items-center gap-2.5 mb-3">
+                    <Icon className={`w-5 h-5 flex-shrink-0 ${isGreen ? 'text-[#1B6B5A]' : 'text-[#B86B75]'}`} strokeWidth={1.5} />
+                    <h3 className="font-serif text-2xl text-[#1B6B5A]">{item.title}</h3>
+                  </div>
+                  <p className="text-[15px] text-[#2C3A36] leading-[1.7] mb-6">{item.description}</p>
+                </div>
+                <span
+                  className={`inline-flex items-center gap-2 self-start px-5 py-2.5 rounded-full text-[14px] font-medium transition-all duration-300 group ${isGreen ? 'bg-[#E6F0ED] text-[#1B6B5A] hover:bg-[#1B6B5A] hover:text-white' : 'bg-[#F5E6E8] text-[#9E525C] hover:bg-[#B86B75] hover:text-white'}`}
+                >
+                  {item.link} <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </span>
               </div>
-            ))}
+              );
+            })}
           </div>
 
           <p className="font-serif italic text-[19px] text-center text-[#3A4A46] leading-[1.7] max-w-2xl mx-auto mt-14">
