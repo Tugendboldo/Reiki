@@ -11,17 +11,29 @@ export const translations = {
       brandSubtitle: 'Reiki & ganzheitliche Begleitung'
     },
     hero: {
-      badge: 'USUI-REIKI-MEISTERIN · TRADITIONELLE JAPANISCHE REIKI-PRAKTIKEN',
-      title: 'ERIKA NATURAL HEALING',
-      titleHighlight: 'Zurück zu deinen Wurzeln. Dem Feinen lauschen. Deinen Rhythmus achten.',
-      subtitle: 'GANZHEITLICHES WOHLBEFINDEN · BEWUSSTE BEWEGUNG · KREATIVITÄT\nONLINE UND VOR ORT',
-      description: 'Ein Raum der Ruhe, Präsenz und inneren Verbindung, in dem Usui-Reiki, traditionelle japanische Praktiken, bewusste Bewegung und Kreativität zusammenkommen und neue Wege der persönlichen und gemeinsamen Erkundung öffnen.\n\nIch lade dich ein, innezuhalten, deinem Körper zuzuhören, deine Feinfühligkeit zu wecken und durch Stille, Bewegung, Symbole und kreatives Gestalten neue Ausdrucksformen zu entdecken.\n\nEinzelsitzungen, Reiki-Ausbildungen und Erlebnis-Workshops, live online und vor Ort in Hannover. Die Reiki-Ausbildungen finden auf Spanisch statt.',
-      featuresHeading: 'Alle Angebote entstehen aus demselben Respekt: dem Respekt vor deinem individuellen Rhythmus. Nichts wird hier erzwungen. Es entsteht lediglich ein geschützter Raum – ein Raum, in dem sich Heilung zeigen kann, sobald Ruhe, Offenheit und Vertrauen da sind.',
-      spaceToHold: 'Ein eigener Rhythmus.',
-      timeToExplore: 'Ein Körper, der lauscht.',
-      pathToIntegrate: 'Eine Praxis mit Wurzeln.',
+      badge: 'USUI-REIKI-MEISTERIN · TRADITIONELLE JAPANISCHE PRAKTIKEN · ONLINE UND VOR ORT',
+      title: 'Zurück zu deinen Wurzeln. Dem Feinen lauschen. Deinen Rhythmus achten.',
+      subtitle: 'Usui-Reiki, traditionelle japanische Praktiken, bewusste Bewegung und kreatives Gestalten — live online von überall und vor Ort in Hannover.',
       bookAppointment: 'Sitzungen und Erlebnisse entdecken',
       discoverServices: 'Reiki-Ausbildungen ansehen'
+    },
+    manifesto: {
+      lines: ['Ein eigener Rhythmus.', 'Ein Körper, der lauscht.', 'Eine Praxis mit Wurzeln.'],
+      paragraphs: [
+        'Manchmal brauchen wir Abstand vom Lärm des Alltags und einen Raum, um einfach da zu sein, zu spüren und zuzuhören.',
+        'Meine Arbeit verbindet die Einfachheit und Tiefe des tibetischen Usui-Reiki und traditioneller japanischer Praktiken mit bewusster Bewegung, bioenergetischer Massage und kreativer Erkundung. Durch freien Tanz, Schreiben, Geschichten, Symbole und Gestalten mit den Händen lade ich dich ein, das zu erforschen, wofür manchmal die Worte fehlen, das sich aber auf andere Weise ausdrücken kann.',
+        'Ich glaube an den Wert persönlicher Prozesse und an den Reichtum gemeinsamen Gestaltens: Geschichten teilen, andere Stimmen hören, neue Perspektiven entdecken und unserer Fantasie Raum geben.',
+        'Von der Stille einer Einzelsitzung bis zur Freiheit der Bewegung und des gemeinsamen Gestaltens ist jede Erfahrung eine Einladung, deinen eigenen Rhythmus — mit Feingefühl, Respekt und Präsenz — zu erkunden.'
+      ]
+    },
+    servicesGrid: {
+      items: [
+        { title: 'Reiki-Ausbildungen', modality: 'Online (live)', description: 'Tibetisches Usui-Reiki — Grad I, II, III und Meisterschaft, Schritt für Schritt von zu Hause aus, integriert mit traditionellen japanischen Praktiken.', link: 'Stufen und Termine ansehen' },
+        { title: 'Reiki-Einzelsitzungen', modality: 'Online und vor Ort', description: 'Ein intimer Raum nur für dich — begleitet von Präsenz, innerer Stille und Körperbewusstsein.', link: 'Sitzung reservieren' },
+        { title: 'Monatliche Kreise & Workshops', modality: 'Online und vor Ort', description: 'Gemeinsam zur Ruhe kommen: monatliche Reiki-Kreise und Erlebnis-Workshops für bewusstes Wohlbefinden.', link: 'Treffen ansehen' },
+        { title: 'Bioenergetische Massage', modality: 'Vor Ort in Hannover', description: 'Bewusste Körperarbeit auf der Massageliege, die alltägliche Verspannungen löst und dein inneres Gleichgewicht stärkt.', link: 'Termin vereinbaren' }
+      ],
+      closing: 'Alle Angebote entstehen aus demselben Respekt: dem Respekt vor deinem individuellen Rhythmus. Nichts wird hier erzwungen. Es entsteht lediglich ein geschützter Raum — in dem Ruhe, inneres Gleichgewicht und Vertrauen sich auf natürliche Weise zeigen können.'
     },
     features: {
       holisticHealing: {
@@ -84,11 +96,11 @@ export const translations = {
       certifiedReikiMaster: 'Zertifizierte Reiki-Meisterin'
     },
     workshopBanner: {
-      badge: 'Erlebnisräume',
-      title: 'Workshops – Räume der ',
-      titleHighlight: 'intuitiven Erforschung',
-      description: 'Erlebnistreffen, die persönliche Prozesse aus einer sensiblen, integrativen und zutiefst respektvollen Sichtweise begleiten. Körper, Intuition und Bewusstsein kommen zusammen, um zu fühlen, zu erforschen und zu integrieren – ohne Analyse oder Interpretation.',
-      buttonText: 'Zu den Workshops'
+      badge: 'BEWEGUNG · KREATIVITÄT · GEMEINSCHAFT',
+      title: 'Erkunden, gestalten, teilen',
+      titleHighlight: ' ',
+      description: 'Es gibt Erfahrungen, die mit einer Bewegung, einem Bild, einer Geschichte oder der Neugier beginnen, etwas Neues zu entdecken.\nIch lade dich ein zu erkunden — durch freien Tanz, Schreiben, Geschichten, Symbole und kreatives Gestalten.\nEin Raum, um in deinem eigenen Tempo zu experimentieren und zu entdecken, wie bereichernd es ist, auch gemeinsam mit anderen zu schaffen.',
+      buttonText: 'Workshops und Begegnungen entdecken'
     },
     serviceDetails: {
       bioenergetischeMassage: {
@@ -905,17 +917,29 @@ export const translations = {
       brandSubtitle: 'Reiki & Acompañamiento Holístico'
     },
     hero: {
-      badge: 'MAESTRA DE REIKI USUI · PRÁCTICAS DE REIKI TRADICIONAL JAPONÉS',
-      title: 'ERIKA NATURAL HEALING',
-      titleHighlight: 'Volver a tu raíz. Escuchar lo sutil. Honrar tu ritmo.',
-      subtitle: 'ONLINE Y PRESENCIAL',
-      description: 'Un espacio de calma, presencia y conexión interior donde el Reiki Usui, las prácticas tradicionales japonesas, el movimiento consciente y la creatividad se encuentran para abrir nuevas formas de exploración personal y colectiva.\n\nTe invito a hacer una pausa, escuchar tu cuerpo, despertar tu sensibilidad y descubrir otras maneras de expresarte a través de la quietud, el movimiento, los símbolos y la creación.\n\nSesiones individuales, formaciones de Reiki y talleres vivenciales, online en directo y presenciales en Hannover.',
-      featuresHeading: 'Todas las propuestas nacen del mismo respeto: el respeto por tu ritmo individual. Aquí nada se fuerza. Solo se crea un espacio protegido – un espacio donde la sanación puede mostrarse, en cuanto la calma, la apertura y la confianza estén presentes.',
-      spaceToHold: 'BIENESTAR INTEGRAL',
-      timeToExplore: 'MOVIMIENTO CONSCIENTE',
-      pathToIntegrate: 'CREATIVIDAD',
+      badge: 'MAESTRA DE REIKI USUI · PRÁCTICAS TRADICIONALES JAPONESAS · ONLINE Y PRESENCIAL',
+      title: 'Volver a tu raíz. Escuchar lo sutil. Honrar tu ritmo.',
+      subtitle: 'Reiki Usui, prácticas tradicionales japonesas, movimiento consciente y creación manual — online en directo desde cualquier lugar y presencial en Hannover.',
       bookAppointment: 'Descubrir sesiones y experiencias',
       discoverServices: 'Explorar formaciones de Reiki'
+    },
+    manifesto: {
+      lines: ['Un ritmo propio.', 'Un cuerpo que escucha.', 'Una práctica con raíces.'],
+      paragraphs: [
+        'Hay momentos en los que necesitamos alejarnos del ruido cotidiano y encontrar un espacio para simplemente estar, sentir y escuchar.',
+        'Mi trabajo reúne la sencillez y la profundidad del Reiki Usui Tibetano y las prácticas tradicionales japonesas con el movimiento consciente, el masaje bioenergético y la exploración creativa. A través de la danza libre, la escritura, los relatos, los símbolos y la creación manual, te invito a explorar aquello que a veces no encuentra palabras, pero puede expresarse de otras maneras.',
+        'Creo en el valor de los procesos personales y también en la riqueza de crear en comunidad: compartir historias, escuchar otras voces, descubrir nuevas perspectivas y dar espacio a nuestra imaginación.',
+        'Desde la quietud de una sesión individual hasta la libertad del movimiento y la creación colectiva, cada experiencia es una invitación a explorar tu propio ritmo — con sensibilidad, respeto y presencia.'
+      ]
+    },
+    servicesGrid: {
+      items: [
+        { title: 'Formaciones en Reiki', modality: 'Online en vivo', description: 'Reiki Usui Tibetano — Nivel I, II, III y Maestría, paso a paso desde casa, integrado con prácticas tradicionales japonesas.', link: 'Ver niveles y fechas' },
+        { title: 'Sesiones Individuales de Reiki', modality: 'Online y Presencial', description: 'Un espacio íntimo solo para ti — acompañado de presencia, quietud mental y escucha corporal.', link: 'Reservar sesión' },
+        { title: 'Círculos y Talleres Mensuales', modality: 'Online y Presencial', description: 'Llegar juntos a la calma: encuentros mensuales de Reiki y talleres vivenciales para el bienestar consciente.', link: 'Ver encuentros' },
+        { title: 'Masaje Bioenergético', modality: 'Presencial en Hannover', description: 'Trabajo corporal consciente en camilla que libera tensiones físicas cotidianas y fortalece tu equilibrio interior.', link: 'Agendar sesión' }
+      ],
+      closing: 'Todas las propuestas nacen del mismo respeto: el respeto por tu ritmo individual. Aquí nada se fuerza. Solo se crea un espacio protegido — donde la calma, el equilibrio interior y la confianza pueden mostrarse de forma natural.'
     },
     features: {
       holisticHealing: {
@@ -978,11 +1002,11 @@ export const translations = {
       certifiedReikiMaster: 'Maestra Reiki Certificada'
     },
     workshopBanner: {
-      badge: 'Espacios Vivenciales',
-      title: 'Workshops – Espacios de ',
-      titleHighlight: 'Exploración Intuitiva',
-      description: 'Encuentros vivenciales que acompañan procesos personales desde una mirada sensible, integradora y profundamente respetuosa. Cuerpo, intuición y conciencia se encuentran para sentir, explorar e integrar – sin análisis ni interpretación.',
-      buttonText: 'A los Workshops'
+      badge: 'MOVIMIENTO · CREATIVIDAD · COMUNIDAD',
+      title: 'Explorar, crear y compartir',
+      titleHighlight: ' ',
+      description: 'Hay experiencias que comienzan con un movimiento, una imagen, una historia o la curiosidad de descubrir algo nuevo.\nTe invito a explorar a través de la danza libre, la escritura, los relatos, los símbolos y la creación manual.\nUn espacio para experimentar a tu propio ritmo y descubrir la riqueza de crear también junto a otras personas.',
+      buttonText: 'Descubrir talleres y encuentros'
     },
     serviceDetails: {
       bioenergetischeMassage: {

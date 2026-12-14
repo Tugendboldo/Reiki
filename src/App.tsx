@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Phone, MapPin, Clock, Heart, Sparkles, Menu, X, Star, User, Calendar, Activity, Compass, Award, BookOpen, Shield, Quote } from 'lucide-react';
+import { Phone, MapPin, Clock, Heart, Menu, X, User, Compass, Award, BookOpen, Shield, Quote } from 'lucide-react';
 import { BioenergetischeMassage, Reiki, Kristalltherapie, Fortbildungskurse, MakrameeWorkshops } from './components/ServicePages';
 import { LanguageSelector } from './components/LanguageSelector';
 import { LeafletMap } from './components/LeafletMap';
@@ -15,6 +15,7 @@ function App() {
   
   const t = translations[currentLanguage];
   const isDe = currentLanguage === 'de';
+  const serviceKeys: ('fortbildungskurse' | 'reiki' | 'kristalltherapie' | 'bioenergetische-massage')[] = ['fortbildungskurse', 'reiki', 'kristalltherapie', 'bioenergetische-massage'];
 
   const handleServiceClick = (page: CurrentPage) => {
     setCurrentPage(page);
@@ -121,37 +122,32 @@ function App() {
             alt="Peaceful mountain lake surrounded by nature" 
             className="w-full h-full object-cover"
           />
-          {/* Overlay for better text readability */}
-          <div className="absolute inset-0 bg-gradient-to-r from-stone-900/75 via-stone-900/55 to-stone-900/30"></div>
+        {/* Overlay for better text readability */}
+          <div className="absolute inset-0 bg-gradient-to-b from-[rgba(15,32,28,0.55)] to-[rgba(15,32,28,0.35)]"></div>
         </div>
         
         {/* Content */}
         <div className="relative z-10 w-full py-20">
-          <div className="text-left">
-            <div className="relative z-10 inline-block px-4 py-1.5 rounded-full bg-teal-700/80 text-teal-50 text-xs tracking-widest uppercase mb-6">
-              <Sparkles className="w-4 h-4 inline mr-1.5" />
-              <span>{t.hero.badge}</span>
+          <div className="text-left max-w-[700px]">
+            <div className="relative z-10 text-[11px] sm:text-[12px] tracking-widest uppercase text-[#F5F2EB] mb-5">
+              {t.hero.badge}
             </div>
-            <h1 className="relative z-10 text-4xl md:text-6xl font-light text-white leading-tight mb-6 drop-shadow-lg">
-              {t.hero.title}{' '}
-              <span className="block text-teal-300 font-normal">{t.hero.titleHighlight}</span>
+            <h1 className="relative z-10 font-serif text-[34px] sm:text-[48px] lg:text-[56px] font-medium text-[#FDFBF7] leading-[1.15] mb-5 drop-shadow-sm">
+              {t.hero.title}
             </h1>
-            <p className="relative z-10 text-base sm:text-lg md:text-xl text-stone-100 mb-8 leading-relaxed drop-shadow-md font-light max-w-3xl whitespace-pre-line">
+            <p className="relative z-10 text-[16px] sm:text-[18px] text-[#F0EDE6] mb-8 leading-[1.6] font-light max-w-[65ch]">
               {t.hero.subtitle}
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-start">
+            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-start">
               <button
-                onClick={() => handleServiceClick('reiki')}
-                className="relative z-10 px-6 py-3 bg-teal-700 hover:bg-teal-800 text-white rounded-lg text-sm tracking-wide transition-colors"
+                onClick={() => document.getElementById('features')?.scrollIntoView({ behavior: 'smooth' })}
+                className="relative z-10 px-6 py-3 bg-[#1B6B5A] hover:bg-[#145346] text-white text-[15px] font-medium rounded-lg tracking-wide transition-colors"
               >
-                <div className="flex items-center space-x-2">
-                  <Calendar className="w-5 h-5" />
-                  <span>{t.hero.bookAppointment}</span>
-                </div>
+                {t.hero.bookAppointment}
               </button>
               <button
                 onClick={() => handleServiceClick('fortbildungskurse')}
-                className="relative z-10 px-6 py-3 border border-white/30 hover:border-white/60 text-white rounded-lg text-sm tracking-wide transition-colors"
+                className="relative z-10 px-6 py-3 bg-[rgba(20,40,35,0.65)] border border-[rgba(255,255,255,0.7)] hover:bg-[rgba(20,40,35,0.85)] text-white text-[15px] font-medium rounded-lg tracking-wide transition-colors"
               >
                 {t.hero.discoverServices}
               </button>
@@ -161,73 +157,47 @@ function App() {
       </section>
 
       {/* Hero Tagline */}
-      <section className="pt-16 pb-6 px-6 sm:px-10 lg:px-16 bg-stone-50">
-        <div className="max-w-5xl mx-auto">
-          <div className="grid md:grid-cols-3 gap-4 md:gap-8 text-center">
-            <p className="text-lg md:text-xl font-medium text-teal-700">{t.hero.spaceToHold}</p>
-            <p className="text-lg md:text-xl font-medium text-teal-700">{t.hero.timeToExplore}</p>
-            <p className="text-lg md:text-xl font-medium text-teal-700">{t.hero.pathToIntegrate}</p>
+      <section className="py-20 px-6 sm:px-10 lg:px-16 bg-[#F9F7F2]">
+        <div className="max-w-2xl mx-auto text-center">
+          <div className="space-y-2 mb-10">
+            {t.manifesto.lines.map((line, index) => (
+              <p key={index} className="font-serif text-[26px] sm:text-[30px] text-[#1B6B5A] leading-snug">{line}</p>
+            ))}
+          </div>
+          <div className="space-y-5">
+            {t.manifesto.paragraphs.map((paragraph, index) => (
+              <p key={index} className="text-[15px] sm:text-[17px] text-[#2C3A36] leading-[1.7]">
+                {paragraph}
+              </p>
+            ))}
           </div>
         </div>
       </section>
 
       {/* Features Section */}
-      <section id="features" className="pt-6 pb-16 px-4 sm:px-6 lg:px-8 bg-stone-50">
+      <section id="features" className="pt-4 pb-16 px-4 sm:px-6 lg:px-8 bg-[#F9F7F2]">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl mx-auto mb-10 bg-white/70 backdrop-blur-sm border border-teal-100 rounded-2xl p-6 md:p-8 shadow-sm">
-            <p className="text-center text-base md:text-lg text-stone-700 font-light leading-[1.6] whitespace-pre-line">
-              {t.hero.description}
-            </p>
+          <div className="grid md:grid-cols-2 gap-6">
+            {t.servicesGrid.items.map((item, index) => (
+              <div
+                key={index}
+                onClick={() => handleServiceClick(serviceKeys[index])}
+                className="text-left p-8 bg-[#FCFBF9] border border-[#E6E2D8] rounded-2xl shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 cursor-pointer"
+              >
+                <span className="inline-block text-[11px] tracking-widest uppercase text-[#1B6B5A] bg-[#1B6B5A]/10 px-3 py-1 rounded-full mb-4">
+                  {item.modality}
+                </span>
+                <h3 className="font-serif text-2xl text-[#1E2B28] mb-3">{item.title}</h3>
+                <p className="text-[15px] text-[#2C3A36] leading-[1.7] mb-5">{item.description}</p>
+                <span className="inline-flex items-center gap-2 text-[14px] font-medium text-[#1B6B5A]">
+                  {item.link} <span aria-hidden="true">→</span>
+                </span>
+              </div>
+            ))}
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <button
-              onClick={() => handleServiceClick('reiki')}
-              className="text-center p-8 bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 hover:scale-105 flex flex-col justify-center cursor-pointer border border-purple-100/50"
-            >
-              <div className="w-14 h-14 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-sm">
-                <Heart className="w-7 h-7 text-purple-600" />
-              </div>
-              <h3 className="text-lg font-semibold mb-2 text-stone-800">{t.features.holisticHealing.title}</h3>
-              <p className="text-gray-600 text-sm px-2">{t.features.holisticHealing.description}</p>
-            </button>
-
-            <button
-              onClick={() => handleServiceClick('kristalltherapie')}
-              className="text-center p-8 bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 hover:scale-105 flex flex-col justify-center cursor-pointer border border-purple-100/50"
-            >
-              <div className="w-14 h-14 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-sm">
-                <Sparkles className="w-7 h-7 text-purple-600" />
-              </div>
-              <h3 className="text-lg font-semibold mb-2 text-stone-800">{t.features.crystalReiki.title}</h3>
-              <p className="text-gray-600 text-sm px-2">{t.features.crystalReiki.description}</p>
-            </button>
-
-            <button
-              onClick={() => handleServiceClick('fortbildungskurse')}
-              className="text-center p-8 bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 hover:scale-105 flex flex-col justify-center cursor-pointer border border-purple-100/50"
-            >
-              <div className="w-14 h-14 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-sm">
-                <User className="w-7 h-7 text-purple-600" />
-              </div>
-              <h3 className="text-lg font-semibold mb-2 text-stone-800">{t.features.personalCare.title}</h3>
-              <p className="text-gray-600 text-sm px-2">{t.features.personalCare.description}</p>
-            </button>
-
-            <button
-              onClick={() => handleServiceClick('bioenergetische-massage')}
-              className="text-center p-8 bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 hover:scale-105 flex flex-col justify-center cursor-pointer border border-purple-100/50"
-            >
-              <div className="w-14 h-14 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-sm">
-                <Activity className="w-7 h-7 text-purple-600" />
-              </div>
-              <h3 className="text-lg font-semibold mb-2 text-stone-800">{t.features.bioenergeticMassage.title}</h3>
-              <p className="text-gray-600 text-sm px-2">{t.features.bioenergeticMassage.description}</p>
-            </button>
-          </div>
-
-          <p className="text-center text-lg md:text-xl text-stone-600 font-light italic leading-relaxed max-w-3xl mx-auto mt-14">
-            {t.hero.featuresHeading}
+          <p className="font-serif italic text-[19px] text-center text-[#3A4A46] leading-[1.7] max-w-2xl mx-auto mt-14">
+            {t.servicesGrid.closing}
           </p>
         </div>
       </section>
@@ -244,27 +214,24 @@ function App() {
                 alt="Workshops"
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-r from-teal-900/85 via-teal-900/70 to-teal-900/40"></div>
+              <div className="absolute inset-0 bg-gradient-to-r from-[rgba(18,68,57,0.85)] to-[rgba(18,68,57,0.85)]"></div>
             </div>
 
             <div className="relative z-10 p-8 md:p-12 lg:p-16">
-              <div className="inline-flex items-center space-x-2 bg-teal-500/30 backdrop-blur-sm text-teal-50 px-4 py-2 rounded-full text-sm font-medium mb-6">
-                <Sparkles className="w-4 h-4" />
-                <span>{t.workshopBanner.badge}</span>
+              <div className="inline-block bg-[#F5F2EB]/90 text-[#145346] px-4 py-1.5 rounded-full text-[11px] tracking-widest uppercase mb-6">
+                {t.workshopBanner.badge}
               </div>
-              <h2 className="text-3xl md:text-4xl font-light text-white mb-6 leading-tight">
+              <h2 className="font-serif text-[30px] md:text-[34px] lg:text-[40px] font-medium text-[#FDFBF7] mb-6 leading-tight">
                 {t.workshopBanner.title}
-                <span className="block text-teal-300 font-normal">{t.workshopBanner.titleHighlight}</span>
               </h2>
-              <p className="text-lg text-stone-200 mb-8 leading-relaxed max-w-2xl font-light">
+              <p className="text-[16px] sm:text-[17px] text-white/90 mb-8 leading-[1.6] max-w-xl whitespace-pre-line font-light">
                 {t.workshopBanner.description}
               </p>
               <button
                 onClick={(e) => { e.stopPropagation(); handleServiceClick('makramee-workshops'); }}
-                className="inline-flex items-center gap-2 px-6 py-3 bg-teal-600 hover:bg-teal-700 text-white rounded-lg text-sm tracking-wide transition-all duration-300 transform hover:scale-105 shadow-lg"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-[#F5F2EB] hover:bg-white text-[#145346] text-[15px] font-medium rounded-lg transition-colors"
               >
-                <Sparkles className="w-5 h-5" />
-                <span>{t.workshopBanner.buttonText}</span>
+                {t.workshopBanner.buttonText}
               </button>
             </div>
           </div>
@@ -402,9 +369,9 @@ function App() {
                   />
                 </div>
 
-                <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-8">
+                <h2 className="font-serif text-[28px] sm:text-[36px] font-medium text-[#1B6B5A] mb-8">
                   {t.about.title}
-                  <span className="bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">{t.about.titleHighlight}</span>
+                  <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">{t.about.titleHighlight}</span>
                 </h2>
               </div>
 

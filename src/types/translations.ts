@@ -15,15 +15,21 @@ export interface Translations {
   hero: {
     badge: string;
     title: string;
-    titleHighlight: string;
     subtitle: string;
-    description: string;
-    featuresHeading: string;
-    spaceToHold: string;
-    timeToExplore: string;
-    pathToIntegrate: string;
     bookAppointment: string;
     discoverServices: string;
+  };
+
+  // Manifesto Section
+  manifesto: {
+    lines: string[];
+    paragraphs: string[];
+  };
+
+  // Services Grid
+  servicesGrid: {
+    items: { title: string; modality: string; description: string; link: string }[];
+    closing: string;
   };
   
   // Features

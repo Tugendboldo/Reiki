@@ -2,6 +2,17 @@
 @tailwind components;
 @tailwind utilities;
 
+@theme {
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  background-color: #F9F7F2;
+  color: #1E2B28;
+}
+
 /* Leaflet map custom styles */
 .leaflet-container {
   font-family: system-ui, -apple-system, sans-serif;
