@@ -70,10 +70,10 @@ export const translations = {
       subtitle: 'Ich bin Erika Yuliana Castro.',
       introParagraphs: [
         'Ich glaube an die Räume, in denen wir authentisch sein dürfen, uns gehört fühlen und neue Wege entdecken können, um uns selbst zu begegnen.',
-        'Meine Art zu begleiten verbindet Feinfühligkeit und nahe Zuhören mit der Freude am Erkunden, an Kreativität und Respekt vor dem Rhythmus jedes Menschen.',
+        'Meine Art zu begleiten verbindet Feinfühligkeit und nahes Zuhören mit der Freude am Erkunden, an Kreativität und Respekt vor dem Rhythmus jedes Menschen.',
         'Denn für mich kann Wohlbefinden auch ein Weg der Neugier, des Ausdrucks und der Freude sein.'
       ],
-      introClosing: 'Diese sind die Wurzeln, die Erfahrung und die Werte, die meine Arbeit tragen.',
+      introClosing: 'Diese sind die Wurzeln, die Erfahrungen und die Werte, die meine Arbeit tragen.',
       philosophyTitle: 'Meine Philosophie',
       philosophy: 'Meine Praxis gründet auf dem Usui-Tibetischen Reiki sowie dem traditionellen japanischen Reiki. Für mich ist das innere Gleichgewicht kein Ziel, das man erreichen oder erzwingen kann – es ist ein natürlicher Vorgang, der sich entfaltet, sobald dein Körper Sicherheit, Ruhe und Präsenz erfährt. Deshalb betrachte ich Körper, Energie und emotionale Prozesse nie getrennt, sondern immer als ein Ganzes.',
       credentialsTitle: 'Meine Qualifikationen',
