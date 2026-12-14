@@ -135,18 +135,21 @@ function App() {
               {t.hero.title}{' '}
               <span className="block text-teal-300 font-normal">{t.hero.titleHighlight}</span>
             </h1>
-            <p className="relative z-10 text-lg md:text-xl text-stone-200 mb-8 leading-relaxed drop-shadow-md font-light">
+            <p className="relative z-10 text-base sm:text-lg md:text-xl text-stone-100 mb-8 leading-relaxed drop-shadow-md font-light max-w-3xl whitespace-pre-line">
               {t.hero.subtitle}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-start">
-              <button className="relative z-10 px-6 py-3 bg-teal-700 hover:bg-teal-800 text-white rounded-lg text-sm tracking-wide transition-colors">
+              <button 
+                onClick={() => document.getElementById('features')?.scrollIntoView({ behavior: 'smooth' })}
+                className="relative z-10 px-6 py-3 bg-teal-700 hover:bg-teal-800 text-white rounded-lg text-sm tracking-wide transition-colors"
+              >
                 <div className="flex items-center space-x-2">
                   <Calendar className="w-5 h-5" />
                   <span>{t.hero.bookAppointment}</span>
                 </div>
               </button>
               <button 
-                onClick={() => document.getElementById('features')?.scrollIntoView({ behavior: 'smooth' })}
+                onClick={() => handleServiceClick('fortbildungskurse')}
                 className="relative z-10 px-6 py-3 border border-white/30 hover:border-white/60 text-white rounded-lg text-sm tracking-wide transition-colors"
               >
                 {t.hero.discoverServices}
@@ -177,7 +180,7 @@ function App() {
       <section id="features" className="pt-6 pb-16 px-4 sm:px-6 lg:px-8 bg-stone-50">
         <div className="max-w-7xl mx-auto">
           <div className="max-w-3xl mx-auto mb-10 bg-white/70 backdrop-blur-sm border border-teal-100 rounded-2xl p-6 md:p-8 shadow-sm">
-            <p className="text-center text-base md:text-lg text-stone-700 font-light leading-relaxed">
+            <p className="text-center text-base md:text-lg text-stone-700 font-light leading-relaxed whitespace-pre-line">
               {t.hero.description}
             </p>
           </div>
@@ -306,6 +309,15 @@ function App() {
                 </p>
                 <p className="text-lg text-gray-600 leading-relaxed">
                   {t.approach.introDescription}
+                </p>
+                <p className="text-lg text-gray-600 leading-relaxed mt-4">
+                  {t.approach.intro3}
+                </p>
+                <p className="text-lg text-gray-600 leading-relaxed mt-4">
+                  {t.approach.intro4}
+                </p>
+                <p className="text-lg text-gray-600 leading-relaxed mt-4">
+                  {t.approach.intro5}
                 </p>
               </div>
             </div>

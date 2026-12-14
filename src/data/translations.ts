@@ -11,17 +11,17 @@ export const translations = {
       brandSubtitle: 'Reiki & ganzheitliche Begleitung'
     },
     hero: {
-      badge: 'Zertifizierte Reiki-Meisterin',
-      title: 'Willkommen bei ',
-      titleHighlight: 'Erika Natural Healing',
-      subtitle: 'Wenn der Körper zur Ruhe kommt, erinnert sich die Energie an ihre natürlich Harmonie.',
-      description: 'Hier findest du meine Angebote: persönliche Sitzungen und Ausbildungen in Reiki Usui Tibetano und traditionellem japanischem Reiki, sowie erfahrungsbasierte Räume, die dich sanft zurück zu deinem Körper, deiner Präsenz und deiner inneren Wahrnehmung führen. Schau dich in Ruhe um – und finde, was gerade zu dir passt.',
+      badge: 'MAESTRA DE REIKI USUI · PRÁCTICAS DE REIKI TRADICIONAL JAPONÉS',
+      title: 'ERIKA NATURAL HEALING',
+      titleHighlight: 'Volver a tu raíz. Escuchar lo sutil. Honrar tu ritmo.',
+      subtitle: 'ONLINE Y PRESENCIAL',
+      description: 'Un espacio de calma, presencia y conexión interior donde el Reiki Usui, las prácticas tradicionales japonesas, el movimiento consciente y la creatividad se encuentran para abrir nuevas formas de exploración personal y colectiva.\n\nTe invito a hacer una pausa, escuchar tu cuerpo, despertar tu sensibilidad y descubrir otras maneras de expresarte a través de la quietud, el movimiento, los símbolos y la creación.\n\nSesiones individuales, formaciones de Reiki y talleres vivenciales, online en directo y presenciales en Hannover.',
       featuresHeading: 'Alle Angebote entstehen aus demselben Respekt: dem Respekt vor deinem individuellen Rhythmus. Nichts wird hier erzwungen. Es entsteht lediglich ein geschützter Raum – ein Raum, in dem sich Heilung zeigen kann, sobald Ruhe, Offenheit und Vertrauen da sind.',
-      spaceToHold: 'Ein Raum zum Halten.',
-      timeToExplore: 'Zeit zum Erforschen.',
-      pathToIntegrate: 'Ein Weg zur Integration.',
-      bookAppointment: 'Termin buchen',
-      discoverServices: 'Leistungen entdecken'
+      spaceToHold: 'BIENESTAR INTEGRAL',
+      timeToExplore: 'MOVIMIENTO CONSCIENTE',
+      pathToIntegrate: 'CREATIVIDAD',
+      bookAppointment: 'Descubrir sesiones y experiencias',
+      discoverServices: 'Explorar formaciones de Reiki'
     },
     features: {
       holisticHealing: {
@@ -43,10 +43,13 @@ export const translations = {
     },
     approach: {
       badge: 'Mein Ansatz',
-      title: ' ',
-      titleHighlight: 'Hallo, schön dass du hier bist.',
-      intro: 'Ich bin Erika Yuliana Castro.',
-      introDescription: 'Ich begleite Menschen auf ihrem Weg zurück zu sich selbst – durch Reiki, Körperarbeit und ein tiefes Lauschen auf das, was Körper und Energie zu sagen haben. Denn ich glaube: Heilung lässt sich nicht erzwingen. Sie zeigt sich von selbst – in dem Moment, in dem sich dein Körper sicher, gehalten und wirklich präsent fühlt.',
+      title: 'Un ritmo propio. Un cuerpo que escucha. Una práctica con raíces.',
+      titleHighlight: ' ',
+      intro: 'Hay momentos en los que necesitamos alejarnos del ruido cotidiano y encontrar un espacio para simplemente estar, sentir y escuchar.',
+      introDescription: 'Mi trabajo reúne la sencillez y la profundidad del Reiki Usui Tibetano y las prácticas tradicionales japonesas con el movimiento consciente, el masaje bioenergético y la exploración creativa.',
+      intro3: 'A través de la danza libre, la escritura, los relatos, los símbolos y la creación manual, te invito a explorar aquello que a veces no encuentra palabras, pero puede expresarse de otras maneras.',
+      intro4: 'Creo en el valor de los procesos personales y también en la riqueza de crear en comunidad: compartir historias, escuchar otras voces, descubrir nuevas perspectivas y dar espacio a nuestra imaginación.',
+      intro5: 'Desde la quietud de una sesión individual hasta la libertad del movimiento y la creación colectiva, cada experiencia es una invitación a explorar tu propio ritmo, con sensibilidad, respeto y presencia.',
       philosophyTitle: 'Meine Philosophie',
       philosophy: 'Vielleicht fragst du dich, worauf meine Arbeit eigentlich basiert. Hier eine ehrliche Antwort: Meine Praxis gründet auf dem Usui-Tibetischen Reiki sowie dem traditionellen japanischen Reiki. Für mich ist Heilung kein Ziel, das man erreichen oder erzwingen kann – sie ist ein natürlicher Vorgang, der sich entfaltet, sobald dein Körper Sicherheit, Ruhe und Präsenz erfährt. Deshalb betrachte ich Körper, Energie und emotionale Prozesse nie getrennt, sondern immer als ein Ganzes.',
       credentialsTitle: 'Meine Qualifikationen',
@@ -455,17 +458,17 @@ export const translations = {
       brandSubtitle: 'Reiki & Holistic Support'
     },
     hero: {
-      badge: 'Certified Reiki Master',
-      title: 'Welcome to ',
-      titleHighlight: 'Erika Natural Healing',
-      subtitle: 'When the body comes to rest, energy remembers its natural harmony.',
-      description: 'Here you´ll find what I offer: individual sessions and trainings in Usui Tibetan Reiki and traditional Japanese Reiki, along with experiential spaces that gently guide you back to your body, your presence, and your inner awareness. Take your time to look around – and discover what resonates with you right now.',
+      badge: 'MAESTRA DE REIKI USUI · PRÁCTICAS DE REIKI TRADICIONAL JAPONÉS',
+      title: 'ERIKA NATURAL HEALING',
+      titleHighlight: 'Volver a tu raíz. Escuchar lo sutil. Honrar tu ritmo.',
+      subtitle: 'ONLINE Y PRESENCIAL',
+      description: 'Un espacio de calma, presencia y conexión interior donde el Reiki Usui, las prácticas tradicionales japonesas, el movimiento consciente y la creatividad se encuentran para abrir nuevas formas de exploración personal y colectiva.\n\nTe invito a hacer una pausa, escuchar tu cuerpo, despertar tu sensibilidad y descubrir otras maneras de expresarte a través de la quietud, el movimiento, los símbolos y la creación.\n\nSesiones individuales, formaciones de Reiki y talleres vivenciales, online en directo y presenciales en Hannover.',
       featuresHeading: 'Every offering comes from the same respect: respect for your individual rhythm. Nothing here is forced. What emerges is simply a protected space – a space where healing can reveal itself, once calm, openness, and trust are present.',
-      spaceToHold: 'A space to hold.',
-      timeToExplore: 'Time to explore.',
-      pathToIntegrate: 'A path to integrate.',
-      bookAppointment: 'Book Appointment',
-      discoverServices: 'Discover Services'
+      spaceToHold: 'BIENESTAR INTEGRAL',
+      timeToExplore: 'MOVIMIENTO CONSCIENTE',
+      pathToIntegrate: 'CREATIVIDAD',
+      bookAppointment: 'Descubrir sesiones y experiencias',
+      discoverServices: 'Explorar formaciones de Reiki'
     },
     features: {
       holisticHealing: {
@@ -487,10 +490,13 @@ export const translations = {
     },
     approach: {
       badge: 'My Approach',
-      title: ' ',
-      titleHighlight: 'Hello, I´m glad you´re here.',
-      intro: 'I am Erika Yuliana Castro.',
-      introDescription: 'I accompany people on their journey back to themselves – through Reiki, bodywork, and a deep listening to what the body and energy have to say. Because I believe healing can´t be forced. It reveals itself on its own – in the moment your body feels safe, held, and truly present.',
+      title: 'Un ritmo propio. Un cuerpo que escucha. Una práctica con raíces.',
+      titleHighlight: ' ',
+      intro: 'Hay momentos en los que necesitamos alejarnos del ruido cotidiano y encontrar un espacio para simplemente estar, sentir y escuchar.',
+      introDescription: 'Mi trabajo reúne la sencillez y la profundidad del Reiki Usui Tibetano y las prácticas tradicionales japonesas con el movimiento consciente, el masaje bioenergético y la exploración creativa.',
+      intro3: 'A través de la danza libre, la escritura, los relatos, los símbolos y la creación manual, te invito a explorar aquello que a veces no encuentra palabras, pero puede expresarse de otras maneras.',
+      intro4: 'Creo en el valor de los procesos personales y también en la riqueza de crear en comunidad: compartir historias, escuchar otras voces, descubrir nuevas perspectivas y dar espacio a nuestra imaginación.',
+      intro5: 'Desde la quietud de una sesión individual hasta la libertad del movimiento y la creación colectiva, cada experiencia es una invitación a explorar tu propio ritmo, con sensibilidad, respeto y presencia.',
       philosophyTitle: 'My Philosophy',
       philosophy: 'You might be wondering what my work is actually built on. Here´s an honest answer: My practice is grounded in Usui Tibetan Reiki and traditional Japanese Reiki. To me, healing isn´t a goal to be reached or forced — it´s a natural process that unfolds the moment your body experiences safety, calm, and presence. That´s why I never separate body, energy, and emotional processes; I always see them as one whole.',
       credentialsTitle: 'My Qualifications',
@@ -899,17 +905,17 @@ export const translations = {
       brandSubtitle: 'Reiki & Acompañamiento Holístico'
     },
     hero: {
-      badge: 'Maestra Reiki Certificada',
-      title: 'Bienvenido a ',
-      titleHighlight: 'Erika Natural Healing',
-      subtitle: 'Cuando el cuerpo descansa, la energía recuerda su equilibrio natural.',
-      description: 'Aquí encontrarás mis servicios: sesiones individuales y formaciones en Reiki Usui Tibetano y Reiki tradicional japonés, además de espacios vivenciales que te llevan, con suavidad, de vuelta a tu cuerpo, tu presencia y tu percepción interior. Tómate tu tiempo para explorar – y descubre lo que resuena contigo ahora.',
+      badge: 'MAESTRA DE REIKI USUI · PRÁCTICAS DE REIKI TRADICIONAL JAPONÉS',
+      title: 'ERIKA NATURAL HEALING',
+      titleHighlight: 'Volver a tu raíz. Escuchar lo sutil. Honrar tu ritmo.',
+      subtitle: 'ONLINE Y PRESENCIAL',
+      description: 'Un espacio de calma, presencia y conexión interior donde el Reiki Usui, las prácticas tradicionales japonesas, el movimiento consciente y la creatividad se encuentran para abrir nuevas formas de exploración personal y colectiva.\n\nTe invito a hacer una pausa, escuchar tu cuerpo, despertar tu sensibilidad y descubrir otras maneras de expresarte a través de la quietud, el movimiento, los símbolos y la creación.\n\nSesiones individuales, formaciones de Reiki y talleres vivenciales, online en directo y presenciales en Hannover.',
       featuresHeading: 'Todas las propuestas nacen del mismo respeto: el respeto por tu ritmo individual. Aquí nada se fuerza. Solo se crea un espacio protegido – un espacio donde la sanación puede mostrarse, en cuanto la calma, la apertura y la confianza estén presentes.',
-      spaceToHold: 'Un espacio para sostener.',
-      timeToExplore: 'Un tiempo para explorar.',
-      pathToIntegrate: 'Un proceso para integrar.',
-      bookAppointment: 'Reservar Cita',
-      discoverServices: 'Descubrir Servicios'
+      spaceToHold: 'BIENESTAR INTEGRAL',
+      timeToExplore: 'MOVIMIENTO CONSCIENTE',
+      pathToIntegrate: 'CREATIVIDAD',
+      bookAppointment: 'Descubrir sesiones y experiencias',
+      discoverServices: 'Explorar formaciones de Reiki'
     },
     features: {
       holisticHealing: {
@@ -931,10 +937,13 @@ export const translations = {
     },
     approach: {
       badge: 'Mi Enfoque',
-      title: ' ',
-      titleHighlight: 'Hola, qué bueno que estás aquí.',
-      intro: 'Soy Erika Yuliana Castro.',
-      introDescription: 'Acompaño a las personas en su camino de regreso a sí mismas – a través del Reiki, el trabajo corporal y una escucha profunda de lo que el cuerpo y la energía tienen que decir. Porque creo que la sanación no se puede forzar. Se manifiesta por sí sola – en el momento en que tu cuerpo se siente seguro, sostenido y verdaderamente presente.',
+      title: 'Un ritmo propio. Un cuerpo que escucha. Una práctica con raíces.',
+      titleHighlight: ' ',
+      intro: 'Hay momentos en los que necesitamos alejarnos del ruido cotidiano y encontrar un espacio para simplemente estar, sentir y escuchar.',
+      introDescription: 'Mi trabajo reúne la sencillez y la profundidad del Reiki Usui Tibetano y las prácticas tradicionales japonesas con el movimiento consciente, el masaje bioenergético y la exploración creativa.',
+      intro3: 'A través de la danza libre, la escritura, los relatos, los símbolos y la creación manual, te invito a explorar aquello que a veces no encuentra palabras, pero puede expresarse de otras maneras.',
+      intro4: 'Creo en el valor de los procesos personales y también en la riqueza de crear en comunidad: compartir historias, escuchar otras voces, descubrir nuevas perspectivas y dar espacio a nuestra imaginación.',
+      intro5: 'Desde la quietud de una sesión individual hasta la libertad del movimiento y la creación colectiva, cada experiencia es una invitación a explorar tu propio ritmo, con sensibilidad, respeto y presencia.',
       philosophyTitle: 'Mi Filosofía',
       philosophy: 'Mi práctica se fundamenta en el Reiki Usui Tibetano y en el Reiki tradicional japonés. Para mí, la sanación no es una meta que se pueda alcanzar o forzar — es un proceso natural que se despliega en el momento en que tu cuerpo experimenta seguridad, calma y presencia. Por eso nunca separo el cuerpo, la energía y los procesos emocionales: siempre los entiendo como un todo.',
       credentialsTitle: 'Mis cualificaciones',

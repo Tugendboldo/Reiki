@@ -53,6 +53,9 @@ export interface Translations {
     titleHighlight: string;
     intro: string;
     introDescription: string;
+    intro3: string;
+    intro4: string;
+    intro5: string;
     philosophyTitle: string;
     philosophy: string;
     credentialsTitle: string;
