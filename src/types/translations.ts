@@ -93,15 +93,6 @@ export interface Translations {
     certifiedReikiMaster: string;
   };
   
-  // Workshop Banner
-  workshopBanner: {
-    badge: string;
-    title: string;
-    titleHighlight: string;
-    description: string;
-    buttonText: string;
-  };
-  
   // Service Details
   serviceDetails: {
     bioenergetischeMassage: {

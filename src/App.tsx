@@ -54,7 +54,7 @@ function App() {
     return <Fortbildungskurse onBack={() => handleBackToHome('features')} currentLanguage={currentLanguage} />;
   }
   if (currentPage === 'makramee-workshops') {
-    return <MakrameeWorkshops onBack={() => handleBackToHome('workshops')} currentLanguage={currentLanguage} />;
+    return <MakrameeWorkshops onBack={() => handleBackToHome('features')} currentLanguage={currentLanguage} />;
   }
 
   return (
@@ -260,42 +260,6 @@ function App() {
           <p className="font-serif italic text-[19px] text-center text-[#3A4A46] leading-[1.7] max-w-2xl mx-auto mt-14">
             {t.servicesGrid.closing}
           </p>
-        </div>
-      </section>
-
-      {/* Workshop Banner */}
-      <section id="workshops" className="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-teal-50 via-cyan-50 to-purple-50/40">
-        <div className="max-w-5xl mx-auto">
-          <div className="relative overflow-hidden rounded-3xl shadow-xl group cursor-pointer"
-            onClick={() => handleServiceClick('makramee-workshops')}
-          >
-            <div className="absolute inset-0 z-0">
-              <img
-                src="/photo_2026-08-14_17-52-21.jpg"
-                alt="Workshops"
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-r from-[rgba(18,68,57,0.85)] to-[rgba(18,68,57,0.85)]"></div>
-            </div>
-
-            <div className="relative z-10 p-8 md:p-12 lg:p-16">
-              <div className="inline-block bg-[#F5F2EB]/90 text-[#145346] px-4 py-1.5 rounded-full text-[11px] tracking-widest uppercase mb-6">
-                {t.workshopBanner.badge}
-              </div>
-              <h2 className="font-serif text-[30px] md:text-[34px] lg:text-[40px] font-medium text-[#FDFBF7] mb-6 leading-tight">
-                {t.workshopBanner.title}
-              </h2>
-              <p className="text-[16px] sm:text-[17px] text-white/90 mb-8 leading-[1.6] max-w-xl whitespace-pre-line font-light">
-                {t.workshopBanner.description}
-              </p>
-              <button
-                onClick={(e) => { e.stopPropagation(); handleServiceClick('makramee-workshops'); }}
-                className="inline-flex items-center gap-2 px-6 py-3 bg-[#F5F2EB] hover:bg-white text-[#145346] text-[15px] font-medium rounded-lg transition-colors"
-              >
-                {t.workshopBanner.buttonText}
-              </button>
-            </div>
-          </div>
         </div>
       </section>
 
