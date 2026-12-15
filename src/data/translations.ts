@@ -113,6 +113,13 @@ export const translations = {
       bookPersonalAppointment: 'Persönlichen Termin buchen',
       certifiedReikiMaster: 'Zertifizierte Reiki-Meisterin'
     },
+    workshopBanner: {
+      badge: 'BEWEGUNG · KREATIVITÄT · GEMEINSCHAFT',
+      title: 'Erkunden, gestalten, teilen',
+      titleHighlight: ' ',
+      description: 'Es gibt Erfahrungen, die mit einer Bewegung, einem Bild, einer Geschichte oder der Neugier beginnen, etwas Neues zu entdecken.\nIch lade dich ein zu erkunden — durch freien Tanz, Schreiben, Geschichten, Symbole und kreatives Gestalten.\nEin Raum, um in deinem eigenen Tempo zu experimentieren und zu entdecken, wie bereichernd es ist, auch gemeinsam mit anderen zu schaffen.',
+      buttonText: 'Workshops und Begegnungen entdecken'
+    },
     serviceDetails: {
       bioenergetischeMassage: {
         title: 'Bioenergetische Massage',
@@ -581,6 +588,13 @@ export const translations = {
       holisticHealing: 'Sanación Holística',
       bookPersonalAppointment: 'Reservar Cita Personal',
       certifiedReikiMaster: 'Maestra Reiki Certificada'
+    },
+    workshopBanner: {
+      badge: 'MOVIMIENTO · CREATIVIDAD · COMUNIDAD',
+      title: 'Explorar, crear y compartir',
+      titleHighlight: ' ',
+      description: 'Hay experiencias que comienzan con un movimiento, una imagen, una historia o la curiosidad de descubrir algo nuevo.\nTe invito a explorar a través de la danza libre, la escritura, los relatos, los símbolos y la creación manual.\nUn espacio para experimentar a tu propio ritmo y descubrir la riqueza de crear también junto a otras personas.',
+      buttonText: 'Descubrir talleres y encuentros'
     },
     serviceDetails: {
       bioenergetischeMassage: {

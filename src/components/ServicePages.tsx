@@ -772,13 +772,12 @@ export const MakrameeWorkshops: React.FC<ServicePageProps> = ({ onBack, currentL
             {t.hero.badge}
           </div>
           <h1 className="font-serif text-[34px] md:text-[48px] font-medium text-[#FDFBF7] leading-[1.15] mb-6">
-            {t.hero.title.split('. ').map((line, index) => (
-              <span key={index} className="block">{line.trim()}</span>
-            ))}
+            {t.hero.title}
           </h1>
-          <p className="text-[17px] leading-[1.6] text-white/90 max-w-xl mx-auto mb-8">
+          <p className="text-[17px] leading-[1.6] text-white/90 max-w-xl mx-auto mb-4">
             {t.hero.text}
           </p>
+          <p className="text-[14px] text-white/75 tracking-wide mb-8">{t.hero.smallLine}</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <button
               onClick={() => scrollTo('eventos')}
@@ -799,8 +798,7 @@ export const MakrameeWorkshops: React.FC<ServicePageProps> = ({ onBack, currentL
       {/* 2 · Tres caminos */}
       <section className="py-16 px-4">
         <div className="max-w-5xl mx-auto">
-          <h2 className="font-serif text-[24px] md:text-[32px] font-medium text-[#1B6B5A] text-center mb-3">{t.pathsTitle}</h2>
-          <p className="text-[13px] text-[#3A4A46]/80 text-center tracking-wide mb-10">{t.hero.smallLine}</p>
+          <h2 className="font-serif text-[24px] md:text-[32px] font-medium text-[#1B6B5A] text-center mb-10">{t.pathsTitle}</h2>
           <div className="grid md:grid-cols-3 gap-6">
             {t.paths.map((path, index) => (
               <div key={index} className="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E6E2D8] hover:shadow-md hover:-translate-y-1 transition-all duration-300">
@@ -954,16 +952,12 @@ export const MakrameeWorkshops: React.FC<ServicePageProps> = ({ onBack, currentL
       </section>
 
       {/* 4 · Lista de espera */}
-      <section id="lista-espera" className="relative overflow-hidden py-16 px-4">
-        <div className="absolute inset-0">
-          <img src="/photo_2026-08-14_17-52-21.jpg" alt="" aria-hidden="true" className="w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-b from-[rgba(18,68,57,0.8)] to-[rgba(18,68,57,0.85)]"></div>
-        </div>
-        <div className="relative max-w-2xl mx-auto">
-          <h2 className="font-serif text-[24px] md:text-[32px] font-medium text-[#FDFBF7] text-center mb-4">{t.waitlistTitle}</h2>
-          <p className="text-[17px] leading-[1.6] text-white/90 text-center mb-8">{t.waitlistText}</p>
+      <section id="lista-espera" className="py-16 px-4 bg-[#F9F2F4]">
+        <div className="max-w-2xl mx-auto">
+          <h2 className="font-serif text-[24px] md:text-[32px] font-medium text-[#1B6B5A] text-center mb-4">{t.waitlistTitle}</h2>
+          <p className="text-[17px] leading-[1.6] text-[#3A4A46] text-center mb-8">{t.waitlistText}</p>
           {waitlistSent ? (
-            <p className="text-center font-serif text-[22px] text-[#FDFBF7] py-8">{t.waitlistForm.smallPrint}</p>
+            <p className="text-center font-serif text-[22px] text-[#1B6B5A] py-8">{t.waitlistForm.smallPrint}</p>
           ) : (
             <form
               onSubmit={(e) => { e.preventDefault(); setWaitlistSent(true); }}
