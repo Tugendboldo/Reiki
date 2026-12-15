@@ -243,39 +243,27 @@ export const translations = {
         ]
       },
       kristalltherapie: {
-        title: 'Gruppenangebote',
-        subtitle: 'Räume für gemeinsame Heilung, bewusste Praxis und tiefe Erforschung',
-        intro: 'Die Gruppenangebote von Erika Natural Healing sind Räume für geteilte Heilung, bewusste Praxis und tiefe Erforschung.',
-        intro2: 'Sie sind geschaffen, um echte Prozesse aus dem Körper, der Energie und der gelebten Erfahrung zu begleiten, und respektieren dabei den Rhythmus und Moment jedes Einzelnen.',
-        practiceToHold: 'Praxis zum Halten.',
-        explorationToOpen: 'Erforschung zum Öffnen.',
-        integrationToTransform: 'Integration zum Transformieren.',
-        circleName: 'Kreis von Licht und Heilung',
-        circleIntro: 'ist ein monatliches Treffen für bewusste Reiki-Praxis, offen für Reiki-Praktizierende aller Stufen und auch für Menschen, die Reiki empfangen oder zum ersten Mal kennenlernen möchten.',
-        noExperienceNeeded: 'Es ist keine Vorerfahrung erforderlich: Alle Menschen sind willkommen.',
-        rootedIn: 'Dieser Raum entspringt dem traditionellen japanischen Reiki und der Erfahrungspraxis.',
-        notFromMind: 'Hier kommt man nicht, um vom Verstand zu lernen, sondern um sich vom Körper, der Atmung und der Präsenz her zu erinnern.',
-        duringMeetings: 'Während dieser Treffen führen wir durch:',
-        practicesList: [
-          'traditionelle Reiki-Praktiken (Hatsurei Ho, Kenyoku, Gassho)',
-          'geführte Meditationen und Praktiken der inneren Verbindung',
-          'Übungen für bewusste Atmung',
-          'Gruppen-Reiki, Reiki-Gitter und Selbstanwendung',
-          'Praktiken der Reinigung, des Zuhörens und der bewussten Präsenz'
+        title: 'Monatliche Reiki-Kreise: eine lebendige Praxis in Gemeinschaft',
+        intro: 'Reiki allein zu praktizieren ist ein wunderbarer Rückzugsort – aber in der Gruppe hat die Praxis eine ganz eigene Kraft. Einmal im Monat öffne ich diesen Raum – online und in Präsenz in Hannover – um den Alltag anzuhalten, gemeinsam zu atmen und die Erfahrung des Reiki in Einfachheit und Respekt lebendig zu halten.',
+        agendaTitle: 'Was wir beim Treffen tun?',
+        agendaItems: [
+          'Ankommen und Loslassen – Kenyoku und Gassho',
+          'Atmung und geführte Meditation – Kokyu-ho',
+          'Gemeinsame Praxis – Reiki Mawashi / Gruppen-Auto-Reiki',
+          'Abschluss und Austausch'
         ],
-        groupEnergy: 'Die Energie, die in der Gruppe entsteht, ist zutiefst transformierend.',
-        whenWeTogether: 'Wenn wir gemeinsam heilen, dehnt sich die Schwingung aus, das Herz öffnet sich und der Prozess jedes Einzelnen wird von der liebevollen Kraft der Gruppe getragen.',
-        invitation: 'Diese Treffen sind eine Einladung, dir eine heilige Zeit zu schenken, zu deinem Zentrum zurückzukehren und dich daran zu erinnern, dass du auf deinem Heilungsweg nicht allein bist.',
-        contactText: 'Wenn du den Ruf spürst, schreibe mir für weitere Informationen oder um deinen Platz zu reservieren.',
-        pleasureText: 'Es wird mir eine Freude sein, dich zu begleiten.',
-        eachMeeting: 'Jedes Treffen hat eine Absicht, die das energetische Feld der Gruppe öffnet.',
-        spaceFlexible: 'Der Raum bleibt jedoch lebendig und flexibel, damit die Energie uns zeigen kann, was in diesem Moment geheilt werden muss.',
-        contributionTitle: 'Bewusster Beitrag',
-        contributionText: 'Der Kreis von Licht und Heilung wird mit einem bewussten, liebevollen Beitrag angeboten, als eine Form, den Raum, die Zeit und die geteilte Energie zu tragen.',
-        contributionFlexible: 'Der Beitrag ist nicht ausschließend: Wenn du ihn zu einem bestimmten Zeitpunkt nicht leisten kannst, kannst du mir schreiben.',
-        listenBody: 'Auf deinen Körper und deine Energie zu hören, kann der erste Schritt sein.',
-        ctaPrimary: 'Meine Sitzung reservieren',
-        ctaSecondary: 'Mehr erfahren'
+        whoForTitle: 'Für wen ist dieser Raum?',
+        whoForItems: [
+          'Für neugierige Menschen ohne Vorerfahrung, die Reiki kennenlernen und in Gemeinschaft üben möchten.',
+          'Für Praktizierende jeden Levels, die ihre monatliche Praxis stärken, Erfahrungen austauschen und die Praxis nicht allein halten möchten.'
+        ],
+        detailsTitle: 'Praktische Details',
+        details: [
+          { label: 'Frequenz', value: 'Einmal im Monat (Termine werden im Kalender und per E-Mail angekündigt).' },
+          { label: 'Dauer', value: 'Etwa 90 Minuten.' },
+          { label: 'Modalität', value: 'Online live (Zoom) oder in Präsenz in Hannover (kleine Gruppe).' }
+        ],
+        ctaButton: 'Nächsten Termin erfragen und Platz reservieren →'
       },
       fortbildungskurse: {
         title: 'Ausbildungen im Usui-Tibetischen Reiki',
@@ -378,45 +366,55 @@ export const translations = {
         invitationClosing: 'Ich freue mich darauf, dich kennenzulernen.'
       },
       makrameeWorkshops: {
-        title: 'Workshops - Räume der intuitiven Erforschung',
-        subtitle: 'Erlebnistreffen für inneres Lauschen, Körper und persönliche Prozesse',
-        intro: 'Die Räume der intuitiven Erforschung sind Erlebnisworkshops, die geschaffen wurden, um persönliche Prozesse aus einer sensiblen, integrativen und zutiefst respektvollen Sichtweise zu begleiten.',
-        description1: 'Es sind Begegnungen, in denen Körper, Intuition und Bewusstsein zusammentreffen und Erfahrungen entstehen, die nicht erklären oder korrigieren wollen, sondern aus direkter Erfahrung heraus fühlen, erforschen und integrieren.',
-        description2: 'Es geht nicht darum, aus dem Verstand zu lernen, sondern zu erlauben, dass die Erfahrung spricht und die Bedingungen zu schaffen, damit jede Person Zugang zu ihren eigenen Erkenntnissen findet.',
-        approachTitle: 'Eine integrative Begleitung',
-        approachDesc: 'Meine Art der Begleitung stützt sich auf eine integrative Perspektive, die Reiki, Präsenzpraktiken, Ressourcen der integrativen Frauenpsychologie und traditionelle Praktiken der symbolischen und körperlichen Arbeit vereint.',
-        approachDesc2: 'Das bedeutet, einen Raum zu schaffen, in dem Körper, Emotion und persönliche Erfahrung ohne Eile, ohne Urteil und ohne die Forderung nach sofortiger Veränderung gehört werden können.',
-        approachDesc3: 'Ich arbeite nicht aus der Analyse oder Diagnose heraus. Ich begleite aus dem Zuhören, dem Halt und dem Verständnis innerer Prozesse heraus, wobei ich die Zeiträume und die Weisheit respektiere, die jede Person bereits in sich trägt.',
-        approachDesc4: 'Wo es angemessen ist, werden Worte, Fragen oder Reflexionen integriert, die helfen, Sinn zu geben, innere Lasten zu erleichtern und den Prozess mit größerer Klarheit und Freundlichkeit zu begleiten, immer aus einem nicht-invasiven Ort heraus.',
-        workshopsTitle: 'Wie entwickeln sich diese Workshops?',
-        workshopsDesc: 'Die Treffen beinhalten körperliche, kreative und symbolische Ansätze, die auf intuitive Weise Zugang zur inneren Welt ermöglichen, ohne Analyse oder Interpretation.',
-        workshopsDesc2: 'Durch den Körper, das Symbol und die direkte Erfahrung werden Integrationsprozesse ermöglicht, die auf natürliche Weise entstehen, wenn der Raum sicher ist und gut gehalten wird.',
-        notForced: 'Nichts wird erzwungen.',
-        safePath: 'Jede Person geht ihren eigenen Weg innerhalb eines sorgfältig gehaltenen und respektvollen Raumes.',
-        focusTitle: 'Ein sensibler und integrativer Ansatz',
-        focusSubtitle: 'Die Arbeit ist darauf ausgerichtet:',
-        focusList: [
-          'die Verbindung mit dem Körper zu fördern',
-          'Räume des inneren Zuhörens zu öffnen',
-          'das Entstehen von Intuition zu ermöglichen',
-          'tiefe Verständnisse ohne Urteil oder Anforderung zu erleichtern'
+        hero: {
+          badge: 'ERLEBNISWORKSHOPS · KREATIVITÄT, BEWEGUNG UND NATUR',
+          title: 'Spielen. Im Körper ankommen. Die Erde ehren.',
+          text: 'Ein Ort für alle, die spüren, dass sich das Leben auch im Tanzen, im Schaffen mit den Händen, im Erzählen von Geschichten und im Gehen zwischen Bäumen entdecken lässt.',
+          smallLine: 'Online und in Präsenz in Hannover und Umgebung · Auf Spanisch und Deutsch',
+          ctaEvents: 'Kommende Termine ansehen',
+          ctaWaitlist: 'Auf die Warteliste'
+        },
+        pathsTitle: 'Drei Wege',
+        paths: [
+          { number: '01', title: 'Körper in Bewegung', modality: 'ONLINE UND PRÄSENZ', phrase: 'Was, wenn auch dein Körper etwas zu erzählen hätte?', text: 'Freier Tanz und bewusste Bewegung, ohne Choreografien.' },
+          { number: '02', title: 'Intuitive Kunst, Symbole und Geschichten', modality: 'ONLINE UND PRÄSENZ', phrase: 'Schaffen, ohne es perfekt zu machen.', text: 'Collage, Schreiben und gestalterisches Arbeiten.' },
+          { number: '03', title: 'Natur und Gemeinschaft', modality: 'PRÄSENZ IN HANNOVER', phrase: 'Die Erde begehen. Den Weg teilen.', text: 'Spaziergänge zwischen Bäumen, Geschichten und Gesten der Dankbarkeit.' }
         ],
-        invitationTitle: 'Diese Workshops sind eine Einladung, die Kontrolle, die Selbstanforderung und die Rolle des "Wissen-Müssens" loszulassen, um sich einer freieren, authentischeren und präsenteren Erfahrung zu öffnen.',
-        forWhomTitle: 'Für wen sind diese Räume?',
-        forWhomDesc: 'Diese Treffen sind für Menschen gedacht, die den Ruf spüren:',
-        forWhomList: [
-          'ihre innere Welt zu erforschen',
-          'ihren persönlichen Weg zu vertiefen',
-          'neue Perspektiven aus der Erfahrung zu öffnen',
-          'ihre Praxis aus einem erfahrungsbasierten Ansatz heraus zu nähren'
+        pathsClosing: 'Du musst nicht tanzen können, Kunst schaffen oder irgendeine spirituelle Tradition praktizieren. Nur Neugier mitbringen.',
+        eventsTitle: 'Kommende Termine und Reservierung',
+        eventsNote: 'Beispielhafte Termine und Preise – editierbar.',
+        events: [
+          { date: 'Samstag, 18. Januar', time: '16:00', modality: 'Präsenz in Hannover', language: 'Spanisch', duration: '2,5 Std.', price: '35 €', spots: 'Noch 5 Plätze', status: 'available' },
+          { date: 'Samstag, 8. Februar', time: '16:00', modality: 'Online (Zoom)', language: 'Spanisch', duration: '2 Std.', price: '25 €', spots: 'Letzte Plätze', status: 'few' },
+          { date: 'Samstag, 15. März', time: '11:00', modality: 'Präsenz in Hannover', language: 'Spanisch', duration: '2,5 Std.', price: '35 €', spots: 'Ausgebucht', status: 'soldout' }
         ],
-        noExperience: 'Es ist keine Vorerfahrung erforderlich.',
-        onlyOpenness: 'Nur Offenheit, Neugier und Bereitschaft zu erforschen.',
-        finalInvitationTitle: '✨ Einladung',
-        finalInvitation: 'Wenn du neugierig bist, an einem respektvollen, sensiblen und tiefen Ort zu erforschen, können diese Workshops ein Einstieg sein.',
-        finalInvitationCTA: 'Entdecke die kommenden Treffen und reserviere deinen Platz.',
-        ctaPrimary: 'Termin vereinbaren',
-        ctaSecondary: 'Nächste Workshops ansehen'
+        reserveButton: 'Platz reservieren',
+        notifyButton: 'Benachrichtigen, falls ein Platz frei wird',
+        paymentButton: 'Platz bezahlen',
+        paymentNote: 'Dein Platz ist bestätigt, sobald die Zahlung eingegangen ist.',
+        cancelPolicy: 'Stornierungsrichtlinie (editierbar): Du kannst bis 48 Stunden vor dem Treffen per E-Mail oder Telefon stornieren.',
+        bookingTitle: 'Einzelsitzungen',
+        bookingIntro: 'Buche deinen Termin mit Erika: Reiki, bioenergetische Massage oder ein 15-minütiges unverbindliches Erstgespräch.',
+        bookingCalUrl: '',
+        bookingSessions: ['Reiki', 'Bioenergetische Massage', '15-minütiges unverbindliches Gespräch'],
+        form: { name: 'Name', namePlaceholder: 'Dein vollständiger Name', email: 'E-Mail-Adresse', emailPlaceholder: 'du@beispiel.de', event: 'Treffen', eventPlaceholder: 'Treffen auswählen...', language: 'Sprache', languageOptions: ['Spanisch', 'Deutsch'], message: 'Nachricht (optional)', messagePlaceholder: 'Möchtest du mir etwas erzählen?', privacy: 'Ich habe die', privacyLink: 'Datenschutzerklärung gelesen und akzeptiere sie', submit: 'Platz reservieren', success: '¡Gracias! Te escribo en 24 horas para confirmar tu lugar.' },
+        waitlistTitle: 'Gehen, tanzen und schaffen wir gemeinsam?',
+        waitlistText: 'Melde dich für die Liste an und erhalte die Termine 48 Stunden bevor die Reservierung öffnet.',
+        waitlistForm: { name: 'Name', email: 'E-Mail-Adresse', interests: 'Interessen', interestOptions: ['Bewegung', 'Kunst', 'Natur', 'Reiki', 'Reiki-Ausbildung'], language: 'Sprache', languageOptions: ['ES', 'DE'], privacy: 'Ich habe die Datenschutzerklärung gelesen und akzeptiere sie.', submit: 'Ich will als Erste Bescheid wissen', smallPrint: 'Du erhältst nur Neuigkeiten zu den Treffen. Du kannst dich jederzeit abmelden.' },
+        howTitle: 'Wie ich arbeite',
+        howText: [
+          'Die Räume der intuitiven Erforschung sind Erlebnistreffen, die persönliche Prozesse aus einer sensiblen, integrativen und respektvollen Sichtweise begleiten. Meine Begleitung vereint Reiki, Präsenzpraktiken, Ressourcen der integrativen Frauenpsychologie und traditionelle Praktiken der symbolischen und körperlichen Arbeit.',
+          'Die Treffen beinhalten körperliche, kreative und symbolische Angebote, die einen intuitiven Zugang zur inneren Welt ermöglichen. Ich arbeite nicht aus der Analyse oder Diagnose heraus: Ich begleite aus dem Zuhören und dem Halt – und nichts wird erzwungen. Wo es angemessen ist, werden Worte oder Reflexionen integriert, die helfen, den Prozess mit Klarheit und Freundlichkeit zu begleiten.'
+        ],
+        faqTitle: 'Häufige Fragen',
+        faqItems: [
+          { question: 'In welcher Sprache finden die Treffen statt?', answer: 'Die Treffen werden auf Spanisch und Deutsch angeboten, je nach Gruppe und Format. Jedes Treffen gibt seine Sprache an.' },
+          { question: 'Was soll ich mitbringen?', answer: 'Bequeme Kleidung zum Bewegen, Wasser und, wenn du magst, ein Notizbuch. Für Treffen in der Natur: passendes Schuhwerk und Kleidung nach Jahreszeit.' },
+          { question: 'Kann ich stornieren?', answer: 'Ja. Du kannst bis 48 Stunden vor dem Treffen stornieren, und dein Platz wird für eine andere Person frei.' },
+          { question: 'Sind das Therapien?', answer: 'Nein. Es sind Erlebnistreffen zur kreativen Exploration und sie ersetzen keine medizinische oder psychologische Betreuung.' }
+        ],
+        closingButton: 'Erika schreiben',
+        floatingButton: 'Reservieren'
       }
     },
     contact: {
@@ -476,453 +474,6 @@ export const translations = {
     common: {
       backToServices: '← Zurück zu den Leistungen',
       backToWorkshops: '← Zurück zu den Workshops'
-    }
-  },
-  en: {
-    nav: {
-      home: 'Home',
-      about: 'About',
-      approach: 'My Approach',
-      services: 'Services',
-      contact: 'Contact',
-      brandSubtitle: 'Reiki & Holistic Support'
-    },
-    hero: {
-      badge: 'Certified Reiki Master',
-      title: 'Welcome to ',
-      titleHighlight: 'Erika Natural Healing',
-      subtitle: 'When the body comes to rest, energy remembers its natural harmony.',
-      description: 'Here you´ll find what I offer: individual sessions and trainings in Usui Tibetan Reiki and traditional Japanese Reiki, along with experiential spaces that gently guide you back to your body, your presence, and your inner awareness. Take your time to look around – and discover what resonates with you right now.',
-      featuresHeading: 'Every offering comes from the same respect: respect for your individual rhythm. Nothing here is forced. What emerges is simply a protected space – a space where healing can reveal itself, once calm, openness, and trust are present.',
-      spaceToHold: 'BIENESTAR INTEGRAL',
-      timeToExplore: 'MOVIMIENTO CONSCIENTE',
-      pathToIntegrate: 'CREATIVIDAD',
-      bookAppointment: 'Book Appointment',
-      discoverServices: 'Discover Services'
-    },
-    features: {
-      holisticHealing: {
-        title: 'Reiki One-on-One Sessions',
-        description: 'A space just for you — held by presence and body awareness.'
-      },
-      crystalReiki: {
-        title: 'Group Gatherings',
-        description: 'Finding stillness together: monthly practice circles and workshops for conscious healing.'
-      },
-      personalCare: {
-        title: 'Reiki Training',
-        description: 'Usui Tibetan Reiki — Level I, II, III, and Mastery, step by step.'
-      },
-      bioenergeticMassage: {
-        title: 'Bioenergetic Massage',
-        description: 'Conscious bodywork that releases tension and strengthens your inner balance.'
-      }
-    },
-    approach: {
-      badge: 'My Approach',
-      title: 'Hola, qué bueno que estás aquí.',
-      titleHighlight: ' ',
-      intro: 'Hay momentos en los que necesitamos alejarnos del ruido cotidiano y encontrar un espacio para simplemente estar, sentir y escuchar.',
-      introDescription: 'Mi trabajo reúne la sencillez y la profundidad del Reiki Usui Tibetano y las prácticas tradicionales japonesas con el movimiento consciente, el masaje bioenergético y la exploración creativa.',
-      intro3: 'A través de la danza libre, la escritura, los relatos, los símbolos y la creación manual, te invito a explorar aquello que a veces no encuentra palabras, pero puede expresarse de otras maneras.',
-      intro4: 'Creo en el valor de los procesos personales y también en la riqueza de crear en comunidad: compartir historias, escuchar otras voces, descubrir nuevas perspectivas y dar espacio a nuestra imaginación.',
-      intro5: 'Desde la quietud de una sesión individual hasta la libertad del movimiento y la creación colectiva, cada experiencia es una invitación a explorar tu propio ritmo, con sensibilidad, respeto y presencia.',
-      philosophyTitle: 'My Philosophy',
-      philosophy: 'You might be wondering what my work is actually built on. Here´s an honest answer: My practice is grounded in Usui Tibetan Reiki and traditional Japanese Reiki. To me, healing isn´t a goal to be reached or forced — it´s a natural process that unfolds the moment your body experiences safety, calm, and presence. That´s why I never separate body, energy, and emotional processes; I always see them as one whole.',
-      credentialsTitle: 'My Qualifications',
-      credentials: 'I am a Reiki Master in Usui Tibetan Reiki, recognized and federated by the Asociación Española de Reiki. In practice, this means I´m authorized to offer Reiki training at every level, certify it, and train new Reiki Masters myself — always in alignment with tradition, professional ethics, and each person´s individual pace.',
-      trainingTitle: 'Continuing Education',
-      training: 'My learning doesn´t stop there. I´ve also trained in traditional Japanese Reiki (Gendai Reiki Ho), as well as complementary approaches such as integrative women´s psychology and body- and emotion-focused work. These elements are mindfully woven into my group and experiential spaces — without a training or certifying function.',
-      principlesTitle: 'What You Can Expect From Me',
-      principles: [
-        'I accompany you from presence, listening, and respect.',
-        'I don´t make diagnoses or interpret health conditions.',
-        'My role is to create a safe space — for self-regulation and inner balance.'
-      ],
-      vision: 'For me, Reiki is a living practice and a path to inner clarity, carried by simplicity, ethics, and transparency. You´ll find it in my individual sessions, group offerings, and trainings.',
-      closing: 'Do you have a question about my work, or want to know which path is right for you? Reach out — I´ll respond to you personally.'
-    },
-    about: {
-      badge: 'About Me',
-      title: 'About ',
-      titleHighlight: 'Me',
-      description1: 'Maybe you know that feeling: a moment when everything suddenly stands still – and you sense that something within you wants to change. That´s how it was for me with Reiki, too. It never came into my life by chance, but always exactly when I needed it most – during phases of deep inner transformation and personal reorientation.',
-      description2: 'For more than 12 years now, Reiki has accompanied me: in my own practice and in guiding others through theirs. It has always been a reliable companion – a presence that holds, brings order, and supports in a way that is loving, subtle, and deeply profound at once.',
-      description3: 'My path led me through different teachers and approaches. It taught me that clarity doesn´t arrive as a sudden enlightenment, but as a slow, honest process – an unfiltered meeting with oneself, to recognize which parts of one´s life reflect inner truth, and which merely follow outside expectations.',
-      description4: 'How I accompany you:',
-      description5: 'I create spaces where nothing has to be fought – only heard. Spaces for pause, stillness, and presence, where what truly matters can find its own order again.',
-      closingText: 'If you feel it´s time to pause and see yourself more clearly again: I invite you to take this moment for yourself.',
-      closingText2: 'Just reach out – I´d love to get to know you!',
-      certifiedTraining: 'Certified Training',
-      reikiMasterCert: 'Reiki Master Certificate',
-      experience: 'Years of Experience',
-      holisticHealing: 'Holistic Healing',
-      bookPersonalAppointment: 'Book Personal Appointment',
-      certifiedReikiMaster: 'Certified Reiki Master'
-    },
-    workshopBanner: {
-      badge: 'Experiential Spaces',
-      title: 'Workshops – Spaces of ',
-      titleHighlight: 'Intuitive Exploration',
-      description: 'Experiential gatherings that accompany personal processes from a sensitive, integrative, and deeply respectful perspective. Body, intuition, and consciousness come together to feel, explore, and integrate – without analysis or interpretation.',
-      buttonText: 'To the Workshops'
-    },
-    serviceDetails: {
-      bioenergetischeMassage: {
-        title: 'Bioenergetic Massage',
-        subtitle: 'Deep Relaxation and Holistic Balance',
-        intro1: 'Bioenergetic massage is an experience of body accompaniment that combines gentle massage with natural oils and conscious energetic work, aimed at promoting deep relaxation and holistic balance of the body.',
-        intro2: 'Through respectful contact and attentive presence, reflex zones, energy meridians, and the natural flow of vital energy are stimulated. The treatment accompanies the body to release tensions, activate circulation, and promote natural regulation and rest processes.',
-        intro3: 'During the session, work is done on energetic rebalancing (chakras and energy field), as well as on the activation of the lymphatic system and connective tissue, allowing the body to release accumulated burdens progressively and gently.',
-        howItWorks: 'How does bioenergetic massage work?',
-        howItWorksIntro: 'This approach acts in a global and integrative way, accompanying the body on different levels:',
-        benefitsList: [
-          'promotes relaxation of the nervous system',
-          'improves blood and lymph circulation',
-          'helps release muscular tensions and connective tissue',
-          'accompanies the balance of the hormonal and immune system',
-          'promotes a general feeling of calm, clarity, and well-being'
-        ],
-        benefitsClosing: 'The massage does not seek to force changes, but to create the conditions for the body to recover its natural balance and energy flow.',
-        usefulFor: 'What can it be useful for?',
-        usefulForIntro: 'Bioenergetic massage can accompany different moments and needs, for example:',
-        usefulForList: [
-          'states of stress, nervousness, and exhaustion',
-          'difficulties relaxing or falling asleep',
-          'muscular tensions, body pain, and stiffness',
-          'discomfort associated with physical or emotional fatigue',
-          'recovery and rest processes (rehabilitation, postoperative, with medical indication)',
-          'menstrual discomfort and menopause symptoms',
-          'feeling of heaviness in legs or body fatigue',
-          'need for mental clarity, calm, and inner stability'
-        ],
-        usefulForClosing: 'It can also be a support for people who want to improve their general well-being, feel more present in their body, and recover a sense of balance and vitality.',
-        approach: 'A respectful and conscious approach',
-        approachText1: 'Each session is adapted to the needs and moment of each person. The massage is offered from an ethical, careful, and non-invasive perspective, respecting boundaries, rhythms, and personal experience.',
-        approachText2: 'I do not make diagnoses or replace medical or psychological treatments. Bioenergetic massage is offered as a complementary well-being practice, oriented towards rest, natural regulation, and conscious body accompaniment.',
-        invitation: 'Invitation',
-        invitationText: 'If you feel the need to relax your body, slow down, and reconnect with your well-being, bioenergetic massage can be a space of care and presence for you.',
-        bookButton: 'Book bioenergetic massage session',
-        pricesButton: 'Prices',
-        pricesModal: {
-          title: 'Prices · Bioenergetic Massage',
-          individualSessions: 'Individual Sessions',
-          individualSessionsSubtitle: '(include aromatherapy and integrative energy work)',
-          session: 'Session',
-          duration: 'Duration',
-          price: 'Price',
-          individualPrices: [
-            { name: 'Bioenergetic Massage', duration: '60 min', price: '80 €' },
-            { name: 'Bioenergetic Massage', duration: '75 min', price: '95 €' },
-            { name: 'Bioenergetic Massage', duration: '90 min', price: '110 €' }
-          ],
-          combinedSessions: 'Combined Sessions',
-          combinedSessionsSubtitle: '(deeper bodywork with singing bowls or cupping, as needed)',
-          combinedSession: 'Combined Session',
-          combinedPrices: [
-            { name: 'Full back · Legs · Head', duration: '75 min', price: '105 €' },
-            { name: 'Full back · Legs · Head', duration: '90 min', price: '125 €' },
-            { name: 'Front half body (chest, abdomen, arms and legs)', duration: '75 min', price: '105 €' },
-            { name: 'Front half body (chest, abdomen, arms and legs)', duration: '90 min', price: '125 €' }
-          ],
-          importantNote: 'Important Note',
-          note1: 'All sessions are adapted to the needs and moment of each person.',
-          note2: 'The treatments are offered as complementary wellness practices and do not replace medical or physiotherapeutic treatments.',
-          close: 'Close'
-        }
-      },
-      reiki: {
-        title: 'Reiki sessions',
-        subtitle: 'One-to-One support - aimed at deep relaxation and natural self-regulation of the system',
-        whatIsReiki: 'What is Reiki?',
-        description1: 'Reiki is understood as universal life energy that supports harmony and balance. It is less a technique than a practice of mindfulness and presence that can lead the body into a state of deep relaxation. When this calm occurs, natural regulatory processes can unfold.',
-        description2: 'In sessions, I make myself available as a channel for this practice, always in respect of your personal rhythm and process. Healing is not forced – it is allowed to reveal itself.',
-        sessionTitle: 'Reiki Sessions',
-        sessionDuration: 'Duration: 30 min / 45–60 min',
-        sessionContact: 'With or without touch',
-        sessionMusic: 'Soft music or in silence',
-        sessionAroma: 'Aromatherapy and crystals (optional)',
-        sessionButton: 'Book your session',
-        sessionClosing: 'If you are going through a time of fatigue, stress, or need for reconnection, a Reiki session can be a first step to return to your center. Book your session or write to me to resolve any questions.',
-        reikiPrinciples: 'The Five Reiki Principles',
-        principlesIntro: 'The foundation of Reiki practice is based on five universal principles:',
-        principles: [
-          'Just for today, do not anger',
-          'Just for today, do not worry',
-          'Just for today, be grateful',
-          'Just for today, work honestly',
-          'Just for today, be kind to all living beings'
-        ],
-        directTreatment: 'How Does Reiki Work?',
-        directTreatmentDesc: 'The body stores tension and stress states, often without us being consciously aware of them. Through mindful touch or work in the energy field, the nervous system can shift from a state of heightened tension to a mode of rest and regeneration.',
-        directTreatmentBenefits: 'The goal of the session is not to force changes, but to open a space where letting go, breathing, and self-awareness become possible.',
-        distanceTreatment: 'What Is a Reiki Session with Me Like?',
-        distanceTreatmentDesc: 'The session takes place in a quiet and protected space. You lie clothed on a treatment table and can cover yourself with a blanket if needed. I offer sessions of 30 minutes as well as 45 to 60 minutes.',
-        distanceTreatmentBenefits: [
-          'Reiki is applied through gentle hand placement or without direct body contact',
-          'The session takes place in silence, accompanied by soft music',
-          'Aromatherapy or crystals can be used complementarily',
-          'No interpretations, evaluations or diagnoses are made'
-        ],
-        reikiEffects: 'Possible Effects of Reiki',
-        reikiEffectsIntro: 'Reiki is not directed exclusively at the body, but works holistically regulating. Many people report:',
-        physicalLevel: 'Physical Level',
-        physicalBenefits: [
-          'Deep relaxation',
-          'Improved body awareness',
-          'Increased well-being',
-          'More inner clarity'
-        ],
-        emotionalLevel: 'Emotional Level',
-        emotionalBenefits: [
-          'Emotional relief',
-          'Return to natural balance',
-          'No performance or goal achievement',
-          'Finding natural equilibrium'
-        ],
-        medicalDisclaimer: 'Reiki and Conventional Medicine – Legal Notice',
-        medicalDisclaimerText: [
-          'Reiki is a complementary method to promote well-being.',
-          'The services offered do not constitute medical, psychotherapeutic or healing treatment and do not replace them.',
-          'No diagnoses are made, no healing promises are given, and no existing therapies are recommended or discontinued.',
-          'In case of health complaints, medical or therapeutic clarification is always required.',
-          'All offers are made at the participant\'s own responsibility.'
-        ]
-      },
-      kristalltherapie: {
-        title: 'Group Gatherings',
-        subtitle: 'Spaces for shared healing, conscious practice and deep exploration',
-        intro: 'The group gatherings at Erika Natural Healing are spaces for shared healing, conscious practice and deep exploration.',
-        intro2: 'They are created to accompany real processes from the body, energy and lived experience, respecting the rhythm and moment of each person.',
-        practiceToHold: 'Practice to hold.',
-        explorationToOpen: 'Exploration to open.',
-        integrationToTransform: 'Integration to transform.',
-        circleName: 'Circle of Light and Healing',
-        circleIntro: 'is a monthly gathering for conscious Reiki practice, open to Reiki practitioners of all levels and also to people who wish to receive Reiki or experience it for the first time.',
-        noExperienceNeeded: 'No previous experience is necessary: all people are welcome.',
-        rootedIn: 'This space is rooted in traditional Japanese Reiki and experiential practice.',
-        notFromMind: 'Here we do not come to learn from the mind, but to remember from the body, breath and presence.',
-        duringMeetings: 'During these gatherings we engage in:',
-        practicesList: [
-          'traditional Reiki practices (Hatsurei Ho, Kenyoku, Gassho)',
-          'guided meditations and inner connection practices',
-          'conscious breathing exercises',
-          'group Reiki, Reiki grid and self-application',
-          'practices of purification, listening and conscious presence'
-        ],
-        groupEnergy: 'The energy generated in the group is deeply transformative.',
-        whenWeTogether: 'When we heal together, the vibration expands, the heart opens and each person\'s process is held by the loving force of the group.',
-        invitation: 'These gatherings are an invitation to gift yourself sacred time, return to your center and remember that you are not alone on your healing journey.',
-        contactText: 'If you feel the call, write to me for more information or to reserve your place.',
-        pleasureText: 'It will be my pleasure to accompany you.',
-        eachMeeting: 'Each gathering has an intention that opens the energetic field of the group.',
-        spaceFlexible: 'However, the space remains alive and flexible, so that the energy can show us what needs to be healed in that moment.',
-        contributionTitle: 'Conscious Contribution',
-        contributionText: 'The Circle of Light and Healing is offered with a conscious loving contribution, as a way to hold the space, time and shared energy.',
-        contributionFlexible: 'The contribution is not exclusive: if at any time you cannot make it, you can write to me.',
-        listenBody: 'Listening to your body and your energy can be the first step.',
-        ctaPrimary: 'Reserve my session',
-        ctaSecondary: 'Learn more'
-      },
-      fortbildungskurse: {
-        title: 'Training in Usui Tibetan Reiki',
-        subtitle: 'A Path of Personal Development',
-        mainDescription: 'Training in Usui Tibetan Reiki is a clearly structured yet mindful path of personal development. It combines practice, presence, and experience, allowing you to integrate Reiki step by step into your own life.',
-        description2: 'Each training level deepens access to Reiki through the body, conscious awareness, and continuous practice – always in respect of individual pace and process.',
-        certificationTitle: 'Qualification',
-        certificationText: 'I am a Reiki Master in Usui Tibetan Reiki, recognized and federated by the Spanish Reiki Association, and authorized to offer all training levels up to Mastery with initiation and certification.',
-
-        approachTitle: 'My Training Approach',
-        approachIntro: 'In my trainings, direct experience is central. Reiki is not conveyed as a technique, but as a lived practice that can accompany and deepen everyday life.',
-        approachIncludes: 'The training includes:',
-        approachList: [
-          'regular practice of giving and receiving Reiki',
-          'breathing, presence, and meditation exercises from traditional Japanese Reiki',
-          'mindful work with the body',
-          'space for integration and follow-up support'
-        ],
-        approachClosing: 'It is not about collecting grades, but developing a stable, authentic, and sustainable Reiki practice.',
-
-        formatsTitle: 'Training Formats',
-        formatsIntro: 'Reiki trainings are offered both in-person and online (live). In both formats, I place great emphasis on personal support, clear structure, and ethically responsible transmission.',
-        inPersonTitle: 'In-Person Format',
-        inPersonDesc: 'Training in a protected space with direct practice, exchange, and personal support.',
-        onlineTitle: 'Online Format (live)',
-        onlineDesc: 'Training in real-time with guided practice, space for questions, and individual support.',
-        initiationNote: 'Initiations are conducted consciously and in accordance with Reiki tradition.',
-        formatsInclude: 'Both formats include:',
-        formatsIncludeList: [
-          'Initiations (21 days after initiation, there is the possibility of a re-initiation to gently continue deepening the inner process)',
-          'comprehensive training materials',
-          'official certification',
-          'support after completion of training'
-        ],
-
-        levelsTitle: 'The Training Levels',
-
-        grade1: {
-          title: 'Reiki Grade I – Shoden',
-          subtitle: 'Foundation and Introduction',
-          description: 'The first grade forms the basis of Reiki practice. The focus is on self-treatment, body awareness, and conscious integration of Reiki into everyday life.',
-          learnTitle: 'In this level you learn:',
-          learnList: [
-            'to connect with Reiki energy',
-            'to apply self-treatment',
-            'to pass Reiki on to others',
-            'basic hand positions',
-            'to practically live the principles of Reiki'
-          ],
-          availability: 'Available in-person and online.'
-        },
-
-        grade2: {
-          title: 'Reiki Grade II – Okuden',
-          subtitle: 'Deepening and Focus',
-          description: 'The second grade expands the practice and enables more targeted work with Reiki. Attention is increasingly directed toward inner clarity, focus, and continuity.',
-          contentsTitle: 'Contents of this grade include:',
-          contentsList: [
-            'work with Reiki symbols',
-            'distance Reiki applications',
-            'accompanying processes and situations',
-            'deepening one\'s own practice'
-          ],
-          availability: 'Available in-person and online.'
-        },
-
-        grade3: {
-          title: 'Reiki Grade III – Shinpiden',
-          subtitle: 'Integration and Inner Maturity',
-          description: 'The third grade supports deep integration of Reiki as a personal path. It is aimed at people who want to consolidate their practice and deepen Reiki as part of their life understanding.',
-          supportsTitle: 'This grade promotes:',
-          supportsList: [
-            'maturation of one\'s own practice',
-            'clear inner alignment',
-            'connection of Reiki, everyday life, and consciousness'
-          ],
-          availability: 'Available in-person and online.'
-        },
-
-        mastery: {
-          title: 'Reiki Mastery Usui Tibetan',
-          description: 'Mastery is a path of responsibility and conscious transmission. It is aimed at people who feel the desire to teach Reiki, give initiations, and accompany others mindfully.',
-          permission: 'After completing the mastery, there is authorization to give Reiki trainings and issue certifications in Usui Tibetan Reiki, in harmony with tradition and its ethical responsibility.',
-          format: 'Format by individual arrangement.'
-        },
-
-        suitableForTitle: 'Who is this training suitable for?',
-        suitableForIntro: 'The training is aimed at:',
-        suitableForList: [
-          'people who want to get to know Reiki',
-          'persons seeking a conscious practice of self-care',
-          'therapists who want to integrate Reiki into their work',
-          'people with the desire to later pass on Reiki'
-        ],
-        suitableForNote: 'Prior knowledge is not required.',
-
-        invitationTitle: 'Invitation',
-        invitationText: 'If you feel that Reiki appeals to you – whether for your personal development or for a professional path – I am happy to accompany you on this path.',
-        invitationContact: 'Write to me for information about upcoming dates, formats, and availability.',
-        invitationClosing: 'I look forward to getting to know you.'
-      },
-      makrameeWorkshops: {
-        title: 'Workshops - Spaces of Intuitive Exploration',
-        subtitle: 'Experiential gatherings for inner listening, the body, and personal processes',
-        intro: 'The Spaces of Intuitive Exploration are experiential workshops created to accompany personal processes from a sensitive, integrative, and deeply respectful perspective.',
-        description1: 'They are gatherings where body, intuition, and consciousness meet, giving rise to experiences that do not seek to explain or correct, but to feel, explore, and integrate from direct experience.',
-        description2: 'It is not about learning from the mind, but about allowing experience to speak, creating the conditions for each person to access their own understandings.',
-        approachTitle: 'An integrative accompaniment',
-        approachDesc: 'My way of accompanying is supported by an integrative perspective that brings together Reiki, presence practices, resources from integrative feminine psychology, and ancestral practices of symbolic and body work.',
-        approachDesc2: 'This means creating a space where the body, emotion, and personal experience can be listened to without haste, without judgment, and without the demand for immediate change.',
-        approachDesc3: 'I do not work from analysis or diagnosis. I accompany from listening, holding, and understanding internal processes, respecting the timing and wisdom that each person already carries.',
-        approachDesc4: 'When appropriate, words, questions, or reflections are integrated that help to make sense, lighten the internal burden, and accompany the process with greater clarity and kindness, always from a non-invasive place.',
-        workshopsTitle: 'How do these workshops unfold?',
-        workshopsDesc: 'The gatherings include physical, creative, and symbolic proposals that allow access to the inner world in an intuitive way, without analysis or interpretation.',
-        workshopsDesc2: 'Through the body, symbol, and direct experience, integration processes are enabled that arise naturally when the space is safe and well held.',
-        notForced: 'Nothing is forced.',
-        safePath: 'Each person walks their own path within a carefully held and respectful space.',
-        focusTitle: 'A sensitive and integrative approach',
-        focusSubtitle: 'The work is oriented to:',
-        focusList: [
-          'foster connection with the body',
-          'open spaces for inner listening',
-          'allow intuition to emerge',
-          'facilitate deep understandings without judgment or demand'
-        ],
-        invitationTitle: 'These workshops are an invitation to release control, self-demand, and the role of "having to know," to open oneself to a freer, more authentic, and more present experience.',
-        forWhomTitle: 'Who are these spaces for?',
-        forWhomDesc: 'These gatherings are intended for people who feel called to:',
-        forWhomList: [
-          'explore their inner world',
-          'deepen their personal path',
-          'open new perspectives from experience',
-          'nourish their practice from an experiential approach'
-        ],
-        noExperience: 'No previous experience required.',
-        onlyOpenness: 'Only openness, curiosity, and willingness to explore.',
-        finalInvitationTitle: '✨ Invitation',
-        finalInvitation: 'If you feel curious to explore from a respectful, sensitive, and deep place, these workshops can be a gateway.',
-        finalInvitationCTA: 'Discover upcoming gatherings and reserve your place.',
-        ctaPrimary: 'Book appointment',
-        ctaSecondary: 'View upcoming workshops'
-      }
-    },
-    contact: {
-      badge: 'Contact',
-      title: 'Ready for Your ',
-      titleHighlight: 'Healing Journey?',
-      description: 'Reach out for a personal conversation, or book your appointment directly. I´d love to hear from you.',
-      phone: 'Phone',
-      phoneDesc: 'Feel free to call me for personal consultation',
-      location: 'Location',
-      locationDesc: 'Visit me at my practice in Hannover',
-      address: [
-        'Moving Bones',
-        'Fössestraße 77 L',
-        '30451 Hannover'
-      ],
-      hours: 'Opening Hours',
-      hoursDesc: 'Appointments by arrangement',
-      schedule: [
-        'Monday - Friday: 9:00 - 18:00',
-        'Saturday: 10:00 - 16:00',
-        'Sunday: By appointment'
-      ],
-      bookAppointment: 'Book Appointment',
-      name: 'Name',
-      namePlaceholder: 'Your full name',
-      telephone: 'Phone',
-      telephonePlaceholder: 'Your phone number',
-      desiredTreatment: 'Desired Treatment',
-      treatmentOptions: [
-        'Please select...',
-        'Reiki Treatment',
-        'Bioenergetic Massage',
-        'Crystal Therapy',
-        'Combination Treatment',
-        'Training Course',
-        'Macramé Workshop',
-        'Consultation'
-      ],
-      message: 'Message',
-      messagePlaceholder: 'Describe your wishes or questions...',
-      sendInquiry: 'Send Inquiry'
-    },
-    footer: {
-      description: 'Your trusted partner for holistic healing and spiritual development in Hannover.',
-      services: 'Services',
-      servicesList: [
-        'Reiki Treatments',
-        'Bioenergetic Massage',
-        'Crystal Therapy',
-        'Training Courses',
-        'Macramé Workshops'
-      ],
-      contact: 'Contact',
-      copyright: '© 2024 Erika Natural Healing. All rights reserved.'
-    },
-    common: {
-      backToServices: '← Back to Services',
-      backToWorkshops: '← Back to Workshops'
     }
   },
   es: {
@@ -1167,39 +718,27 @@ export const translations = {
         ]
       },
       kristalltherapie: {
-        title: 'Encuentros Grupales',
-        subtitle: 'Espacios de sanación compartida, práctica consciente y exploración profunda',
-        intro: 'Los encuentros grupales de Erika Natural Healing son espacios de sanación compartida, práctica consciente y exploración profunda.',
-        intro2: 'Están creados para acompañar procesos reales desde el cuerpo, la energía y la experiencia vivida, respetando el ritmo y el momento de cada persona.',
-        practiceToHold: 'Práctica para sostener.',
-        explorationToOpen: 'Exploración para abrir.',
-        integrationToTransform: 'Integración para transformar.',
-        circleName: 'Círculo de Luz y Sanación',
-        circleIntro: 'es un encuentro mensual de práctica consciente de Reiki, abierto a reikistas de todos los niveles y también a personas que desean recibir Reiki o conocerlo por primera vez.',
-        noExperienceNeeded: 'No es necesario tener experiencia previa: todas las personas son bienvenidas.',
-        rootedIn: 'Este espacio nace del Reiki tradicional japonés y de la práctica vivencial.',
-        notFromMind: 'Aquí no se viene a aprender desde la mente, sino a recordar desde el cuerpo, la respiración y la presencia.',
-        duringMeetings: 'Durante estos encuentros realizamos:',
-        practicesList: [
-          'prácticas tradicionales de Reiki (Hatsurei Ho, Kenyoku, Gassho)',
-          'meditaciones guiadas y prácticas de conexión interior',
-          'ejercicios de respiración consciente',
-          'Reiki grupal, parrilla de Reiki y autoaplicación',
-          'prácticas de purificación, escucha y presencia consciente'
+        title: 'Círculos Mensuales de Reiki: una práctica viva en compañía',
+        intro: 'Practicar Reiki a solas es un refugio maravilloso, pero practicarlo en grupo tiene una fuerza distinta. Una vez al mes abro este espacio —tanto online como presencial en Hannover— para detener la rutina, respirar juntos y mantener viva la experiencia del Reiki desde la sencillez y el respeto.',
+        agendaTitle: '¿Qué hacemos durante el encuentro?',
+        agendaItems: [
+          'Llegar y soltar – Kenyoku y Gassho',
+          'Respiración y meditación guiada – Kokyu-ho',
+          'Práctica compartida – Reiki Mawashi / Auto-Reiki grupal',
+          'Cierre e intercambio'
         ],
-        groupEnergy: 'La energía que se genera en grupo es profundamente transformadora.',
-        whenWeTogether: 'Cuando sanamos junt@s, la vibración se expande, el corazón se abre y el proceso de cada persona se ve sostenido por la fuerza amorosa del grupo.',
-        invitation: 'Estos encuentros son una invitación a regalarte un tiempo sagrado, volver a tu centro y recordar que no estás sola en tu camino de sanación.',
-        contactText: 'Si sientes el llamado, escríbeme para recibir más información o reservar tu lugar.',
-        pleasureText: 'Será un placer acompañarte.',
-        eachMeeting: 'Cada encuentro tiene una intención que abre el campo energético del grupo.',
-        spaceFlexible: 'Sin embargo, el espacio permanece vivo y flexible, para que la energía nos muestre qué necesita ser sanado en ese momento.',
-        contributionTitle: 'Aporte Consciente',
-        contributionText: 'El Círculo de Luz y Sanación se ofrece con aporte amoroso consciente, como una forma de sostener el espacio, el tiempo y la energía compartida.',
-        contributionFlexible: 'El aporte no es excluyente: si en algún momento no puedes realizarlo, puedes escribirme.',
-        listenBody: 'Escuchar tu cuerpo y tu energía puede ser el primer paso.',
-        ctaPrimary: 'Quiero reservar mi sesión',
-        ctaSecondary: 'Más información'
+        whoForTitle: '¿Para quién es este espacio?',
+        whoForItems: [
+          'Para personas curiosas sin experiencia previa que desean conocer el Reiki y practicar en compañía.',
+          'Para practicantes de cualquier nivel que quieren sostener su práctica mensual, intercambiar experiencias y no caminar solas en su camino.'
+        ],
+        detailsTitle: 'Detalles prácticos',
+        details: [
+          { label: 'Frecuencia', value: 'Una vez al mes (fechas anunciadas en el calendario y por correo).' },
+          { label: 'Duración', value: '90 minutos aproximadamente.' },
+          { label: 'Modalidad', value: 'Online en directo (Zoom) o presencial en Hannover (grupo reducido).' }
+        ],
+        ctaButton: 'Consultar próxima fecha y reservar mi lugar →'
       },
       fortbildungskurse: {
         title: 'Formación en Reiki Usui Tibetano',
@@ -1302,45 +841,55 @@ export const translations = {
         invitationClosing: 'Espero conocerte.'
       },
       makrameeWorkshops: {
-        title: 'Workshops - Espacios de exploración intuitiva',
-        subtitle: 'Encuentros vivenciales para la escucha interna, el cuerpo y los procesos personales',
-        intro: 'Los Espacios de exploración intuitiva son workshops vivenciales creados para acompañar procesos personales desde una mirada sensible, integradora y profundamente respetuosa.',
-        description1: 'Son encuentros donde el cuerpo, la intuición y la conciencia se encuentran, dando lugar a experiencias que no buscan explicar ni corregir, sino sentir, explorar e integrar desde la vivencia directa.',
-        description2: 'No se trata de aprender desde la mente, sino de permitir que la experiencia hable, creando las condiciones para que cada persona acceda a sus propias comprensiones.',
-        approachTitle: 'Un acompañamiento integrativo',
-        approachDesc: 'Mi forma de acompañar se apoya en una mirada integrativa que une Reiki, prácticas de presencia, recursos de la psicología femenina integrativa y prácticas ancestrales de trabajo simbólico y corporal.',
-        approachDesc2: 'Esto implica crear un espacio donde el cuerpo, la emoción y la experiencia personal puedan ser escuchados sin prisa, sin juicio y sin exigencia de cambio inmediato.',
-        approachDesc3: 'No trabajo desde el análisis ni desde el diagnóstico. Acompaño desde la escucha, el sostén y la comprensión de los procesos internos, respetando los tiempos y la sabiduría que cada persona ya porta.',
-        approachDesc4: 'Cuando es adecuado, se integran palabras, preguntas o reflexiones que ayudan a dar sentido, aliviar la carga interna y acompañar el proceso con mayor claridad y amabilidad, siempre desde un lugar no invasivo.',
-        workshopsTitle: '¿Cómo se desarrollan estos workshops?',
-        workshopsDesc: 'Los encuentros incluyen propuestas corporales, creativas y simbólicas que permiten acceder al mundo interno de manera intuitiva, sin análisis ni interpretación.',
-        workshopsDesc2: 'A través del cuerpo, el símbolo y la experiencia directa, se habilitan procesos de integración que surgen de forma natural cuando el espacio es seguro y está bien sostenido.',
-        notForced: 'Nada se fuerza.',
-        safePath: 'Cada persona recorre su propio camino dentro de un espacio cuidado, contenido y respetuoso.',
-        focusTitle: 'Un enfoque sensible e integrador',
-        focusSubtitle: 'El trabajo se orienta a:',
-        focusList: [
-          'favorecer la conexión con el cuerpo',
-          'abrir espacios de escucha interna',
-          'permitir que emerja la intuición',
-          'facilitar comprensiones profundas sin juicio ni exigencia'
+        hero: {
+          badge: 'TALLERES VIVENCIALES · CREATIVIDAD, MOVIMIENTO Y NATURALEZA',
+          title: 'Jugar. Habitar el cuerpo. Honrar la Tierra.',
+          text: 'Un lugar para quienes sienten que la vida también se descubre danzando, creando con las manos, compartiendo historias y caminando entre árboles.',
+          smallLine: 'Online y presencial en Hannover y alrededores · En español y alemán',
+          ctaEvents: 'Ver próximos encuentros',
+          ctaWaitlist: 'Unirme a la lista de espera'
+        },
+        pathsTitle: 'Tres caminos',
+        paths: [
+          { number: '01', title: 'Cuerpo en movimiento', modality: 'ONLINE Y PRESENCIAL', phrase: '¿Y si tu cuerpo también tuviera algo que contar?', text: 'Danza libre y movimiento consciente, sin coreografías.' },
+          { number: '02', title: 'Arte intuitivo, símbolos y relatos', modality: 'ONLINE Y PRESENCIAL', phrase: 'Crear sin hacerlo perfecto.', text: 'Collage, escritura y creación manual.' },
+          { number: '03', title: 'Naturaleza y comunidad', modality: 'PRESENCIAL EN HANNOVER', phrase: 'Caminar la Tierra. Compartir el camino.', text: 'Paseos entre árboles, historias y gestos de gratitud.' }
         ],
-        invitationTitle: 'Estos workshops son una invitación a soltar el control, la autoexigencia y el rol de "tener que saber", para abrirse a una experiencia más libre, auténtica y presente.',
-        forWhomTitle: '¿Para quiénes son estos espacios?',
-        forWhomDesc: 'Estos encuentros están pensados para personas que sienten el llamado a:',
-        forWhomList: [
-          'explorar su mundo interno',
-          'profundizar en su camino personal',
-          'abrir nuevas miradas desde la experiencia',
-          'nutrir su práctica desde un enfoque vivencial'
+        pathsClosing: 'No necesitas saber bailar, crear arte ni practicar ninguna tradición espiritual. Solo curiosidad.',
+        eventsTitle: 'Próximos encuentros y reserva',
+        eventsNote: 'Fechas y precios de ejemplo — editables.',
+        events: [
+          { date: 'Sábado 18 de enero', time: '16:00', modality: 'Presencial en Hannover', language: 'Español', duration: '2,5 h', price: '35 €', spots: 'Quedan 5 cupos', status: 'available' },
+          { date: 'Sábado 8 de febrero', time: '16:00', modality: 'Online (Zoom)', language: 'Español', duration: '2 h', price: '25 €', spots: 'Últimos cupos', status: 'few' },
+          { date: 'Sábado 15 de marzo', time: '11:00', modality: 'Presencial en Hannover', language: 'Español', duration: '2,5 h', price: '35 €', spots: 'Agotado', status: 'soldout' }
         ],
-        noExperience: 'No se requiere experiencia previa.',
-        onlyOpenness: 'Solo apertura, curiosidad y disposición a explorar.',
-        finalInvitationTitle: '✨ Invitación',
-        finalInvitation: 'Si sientes curiosidad por explorar desde un lugar respetuoso, sensible y profundo, estos workshops pueden ser una puerta de entrada.',
-        finalInvitationCTA: 'Descubre los próximos encuentros y reserva tu lugar.',
-        ctaPrimary: 'Reservar cita',
-        ctaSecondary: 'Ver próximos workshops'
+        reserveButton: 'Reservar mi lugar',
+        notifyButton: 'Avisarme si se libera un lugar',
+        paymentButton: 'Pagar mi lugar',
+        paymentNote: 'Tu lugar queda confirmado cuando se recibe el pago.',
+        cancelPolicy: 'Política de cancelación (editable): puedes cancelar hasta 48 horas antes del encuentro escribiéndonos por correo o teléfono.',
+        bookingTitle: 'Sesiones individuales',
+        bookingIntro: 'Reserva tu cita individual con Erika: Reiki, masaje bioenergético o una llamada de 15 minutos sin compromiso.',
+        bookingCalUrl: '',
+        bookingSessions: ['Reiki', 'Masaje bioenergético', 'Llamada de 15 minutos sin compromiso'],
+        form: { name: 'Nombre', namePlaceholder: 'Tu nombre completo', email: 'Correo electrónico', emailPlaceholder: 'tu@correo.com', event: 'Encuentro', eventPlaceholder: 'Elige el encuentro...', language: 'Idioma', languageOptions: ['Español', 'Alemán'], message: 'Mensaje (opcional)', messagePlaceholder: '¿Algo que quieras contarme?', privacy: 'He leído y acepto la', privacyLink: 'Datenschutzerklärung', submit: 'Reservar mi lugar', success: '¡Gracias! Te escribo en 24 horas para confirmar tu lugar.' },
+        waitlistTitle: '¿Caminamos, danzamos y creamos juntas?',
+        waitlistText: 'Únete a la lista y recibe las fechas 48 horas antes de abrir las reservas.',
+        waitlistForm: { name: 'Nombre', email: 'Correo electrónico', interests: 'Intereses', interestOptions: ['Movimiento', 'Arte', 'Naturaleza', 'Reiki', 'Formación de Reiki'], language: 'Idioma', languageOptions: ['ES', 'DE'], privacy: 'He leído y acepto la Datenschutzerklärung.', submit: 'Quiero ser la primera en saberlo', smallPrint: 'Solo recibirás novedades de los encuentros. Puedes darte de baja cuando quieras.' },
+        howTitle: 'Cómo trabajo',
+        howText: [
+          'Los Espacios de exploración intuitiva son encuentros vivenciales para acompañar procesos personales desde una mirada sensible, integradora y respetuosa. Mi forma de acompañar une Reiki, prácticas de presencia, recursos de la psicología femenina integrativa y prácticas ancestrales de trabajo simbólico y corporal.',
+          'Los encuentros incluyen propuestas corporales, creativas y simbólicas que permiten acceder al mundo interno de manera intuitiva. No trabajo desde el análisis ni el diagnóstico: acompaño desde la escucha y el sostén, y nada se fuerza. Cuando es adecuado, se integran palabras o reflexiones que ayudan a acompañar el proceso con claridad y amabilidad.'
+        ],
+        faqTitle: 'Preguntas frecuentes',
+        faqItems: [
+          { question: '¿En qué idioma son?', answer: 'Los encuentros se ofrecen en español y alemán, según el grupo y el formato. Cada encuentro indica su idioma.' },
+          { question: '¿Qué debo llevar?', answer: 'Ropa cómoda para moverse, agua y, si te apetece, una libreta. Para los encuentros en la naturaleza: calzado adecuado y abrigo según la estación.' },
+          { question: '¿Puedo cancelar?', answer: 'Sí. Puedes cancelar hasta 48 horas antes del encuentro y tu lugar queda libre para otra persona.' },
+          { question: '¿Son terapia?', answer: 'No. Son encuentros vivenciales de exploración creativa y no sustituyen atención médica ni psicológica.' }
+        ],
+        closingButton: 'Escribirle a Erika',
+        floatingButton: 'Reservar'
       }
     },
     contact: {

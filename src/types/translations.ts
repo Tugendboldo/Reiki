@@ -1,4 +1,4 @@
-export type Language = 'de' | 'en' | 'es';
+export type Language = 'de' | 'es';
 
 export interface Translations {
   // Navigation
@@ -223,52 +223,39 @@ export interface Translations {
       supportList: string[];
     };
     makrameeWorkshops: {
-      title: string;
-      subtitle: string;
-      description1: string;
-      description2: string;
-      highlights: string;
-      relaxingAtmosphere: string;
-      allMaterialsIncluded: string;
-      smallGroups: string;
-      workshopOffers: string;
-      wallHanging: {
+      hero: {
+        badge: string;
         title: string;
-        subtitle: string;
-        whatYouLearn: string;
-        learnList: string[];
-        yourProject: string;
-        projectList: string[];
+        text: string;
+        smallLine: string;
+        ctaEvents: string;
+        ctaWaitlist: string;
       };
-      plantHanger: {
-        title: string;
-        subtitle: string;
-        features: string;
-        featuresList: string[];
-        included: string;
-        includedList: string[];
-      };
-      jewelry: {
-        title: string;
-        subtitle: string;
-        projects: string;
-        projectsList: string[];
-        materials: string;
-        materialsList: string[];
-      };
-      meditativeEffect: string;
-      meditativeEffectDesc: string;
-      meditativeEffectList: string[];
-      suitableFor: string;
-      suitableForDesc: string;
-      suitableForList: string[];
-      workshopInfo: string;
-      schedule: string;
-      scheduleList: string[];
-      included: string;
-      includedList: string[];
-      special: string;
-      specialList: string[];
+      pathsTitle: string;
+      paths: { number: string; title: string; modality: string; phrase: string; text: string }[];
+      pathsClosing: string;
+      eventsTitle: string;
+      eventsNote: string;
+      events: { date: string; time: string; modality: string; language: string; duration: string; price: string; spots: string; status: 'available' | 'few' | 'soldout' }[];
+      reserveButton: string;
+      notifyButton: string;
+      paymentButton: string;
+      paymentNote: string;
+      cancelPolicy: string;
+      bookingTitle: string;
+      bookingIntro: string;
+      bookingCalUrl: string;
+      bookingSessions: string[];
+      form: { name: string; namePlaceholder: string; email: string; emailPlaceholder: string; event: string; eventPlaceholder: string; language: string; languageOptions: string[]; message: string; messagePlaceholder: string; privacy: string; privacyLink: string; submit: string; success: string };
+      waitlistTitle: string;
+      waitlistText: string;
+      waitlistForm: { name: string; email: string; interests: string; interestOptions: string[]; language: string; languageOptions: string[]; privacy: string; submit: string; smallPrint: string };
+      howTitle: string;
+      howText: string[];
+      faqTitle: string;
+      faqItems: { question: string; answer: string }[];
+      closingButton: string;
+      floatingButton: string;
     };
   };
   
