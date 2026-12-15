@@ -23,6 +23,11 @@ function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const openWorkshopsAt = (sectionId: string) => {
+    setCurrentPage('makramee-workshops');
+    setTimeout(() => document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' }), 200);
+  };
+
   const handleBackToHome = (targetSection: string = 'about') => {
     setCurrentPage('home');
     setTimeout(() => {
@@ -280,20 +285,31 @@ function App() {
 
             <div className="relative z-10 p-8 md:p-12 lg:p-16">
               <div className="inline-block bg-[#F5F2EB]/90 text-[#145346] px-4 py-1.5 rounded-full text-[11px] tracking-widest uppercase mb-6">
-                {t.workshopBanner.badge}
+                {t.serviceDetails.makrameeWorkshops.hero.badge}
               </div>
               <h2 className="font-serif text-[30px] md:text-[34px] lg:text-[40px] font-medium text-[#FDFBF7] mb-6 leading-tight">
-                {t.workshopBanner.title}
+                {t.serviceDetails.makrameeWorkshops.hero.title}
               </h2>
-              <p className="text-[16px] sm:text-[17px] text-white/90 mb-8 leading-[1.6] max-w-xl whitespace-pre-line font-light">
-                {t.workshopBanner.description}
+              <p className="text-[16px] sm:text-[17px] text-white/90 mb-4 leading-[1.6] max-w-xl whitespace-pre-line font-light">
+                {t.serviceDetails.makrameeWorkshops.hero.text}
               </p>
-              <button
-                onClick={(e) => { e.stopPropagation(); handleServiceClick('makramee-workshops'); }}
-                className="inline-flex items-center gap-2 px-6 py-3 bg-[#F5F2EB] hover:bg-white text-[#145346] text-[15px] font-medium rounded-lg transition-colors"
-              >
-                {t.workshopBanner.buttonText}
-              </button>
+              <p className="text-[14px] text-white/75 tracking-wide mb-8">
+                {t.serviceDetails.makrameeWorkshops.hero.smallLine}
+              </p>
+              <div className="flex flex-col sm:flex-row gap-3">
+                <button
+                  onClick={(e) => { e.stopPropagation(); openWorkshopsAt('eventos'); }}
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-[#F5F2EB] hover:bg-white text-[#145346] text-[15px] font-medium rounded-lg transition-colors"
+                >
+                  {t.serviceDetails.makrameeWorkshops.hero.ctaEvents}
+                </button>
+                <button
+                  onClick={(e) => { e.stopPropagation(); openWorkshopsAt('lista-espera'); }}
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-[rgba(20,40,35,0.65)] border border-[rgba(255,255,255,0.7)] hover:bg-[rgba(20,40,35,0.85)] text-white text-[15px] font-medium rounded-lg transition-colors"
+                >
+                  {t.serviceDetails.makrameeWorkshops.hero.ctaWaitlist}
+                </button>
+              </div>
             </div>
           </div>
         </div>
