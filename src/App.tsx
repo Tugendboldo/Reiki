@@ -138,7 +138,7 @@ function App() {
             <div className="relative z-10 text-[11px] sm:text-[12px] tracking-widest uppercase text-[#F5F2EB] mb-5">
               {t.hero.badge}
             </div>
-            <h1 className="relative z-10 font-serif text-[34px] sm:text-[48px] lg:text-[56px] font-medium text-[#FDFBF7] leading-[1.15] mb-5 drop-shadow-sm">
+            <h1 className="relative z-10 font-serif text-[32px] md:text-[52px] font-medium text-[#FDFBF7] leading-[1.15] mb-5 drop-shadow-sm whitespace-pre-line">
               {t.hero.title}
             </h1>
             <p className="relative z-10 text-[16px] sm:text-[18px] text-[#F0EDE6] mb-8 leading-[1.6] font-light max-w-[65ch]">
