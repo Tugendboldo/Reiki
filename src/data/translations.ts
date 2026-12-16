@@ -26,7 +26,7 @@ export const translations = {
         'Von der Stille einer Einzelsitzung bis zur Freiheit der Bewegung und des gemeinsamen Gestaltens ist jede Erfahrung eine Einladung, deinen eigenen Rhythmus — mit Feingefühl, Respekt und Präsenz — zu erkunden.'
       ],
       cards: [
-        { title: 'Die Praxis', text: 'Meine Arbeit verbindet die Einfachheit und Tiefe des tibetischen Usui-Reiki und traditioneller japanischer Praktiken mit bewusster Bewegung, bioenergetischer Massage und kreativer Erkundung. Durch Tanz, Schreiben und kreatives Gestalten lade ich dich ein, neue Ausdruckswege jenseits der Worte zu entdecken.' },
+        { title: 'Die Praxis', text: 'In meiner Arbeit verbinde ich die Einfachheit und Tiefe der traditionellen japanischen Reiki-Praxis mit dem Usui Tibetischen Reiki, bewusster Bewegung und kreativem Erforschen. Durch Tanz, Schreiben und kreatives Gestalten lade ich dich ein, neue Ausdruckswege jenseits der Worte zu entdecken.' },
         { title: 'Die Gemeinschaft', text: 'Ich glaube an den Wert persönlicher Prozesse und an den Reichtum gemeinsamen Gestaltens: Geschichten teilen, andere Stimmen hören, neue Perspektiven entdecken und unserer Fantasie Raum geben.' },
         { title: 'Dein Rhythmus', text: 'Von der Stille einer Einzelsitzung bis zur Freiheit der Bewegung und des gemeinsamen Gestaltens ist jede Erfahrung eine Einladung, deinen eigenen Rhythmus — mit Feingefühl, Respekt und Präsenz — zu erkunden.' }
       ],
