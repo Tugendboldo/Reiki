@@ -12,7 +12,7 @@ export const translations = {
     },
     hero: {
       badge: 'USUI-REIKI-MEISTERIN · TRADITIONELLE JAPANISCHE PRAKTIKEN · ONLINE UND VOR ORT',
-      title: 'Zurück zu deinen Wurzeln. Dem Feinen lauschen. Deinen Rhythmus achten.',
+      title: 'Verwurzeln. Das Leise hören. Deinen Rhythmus ehren.',
       subtitle: 'Usui-Reiki, traditionelle japanische Praktiken, bewusste Bewegung und kreatives Gestalten — live online von überall und vor Ort in Hannover.',
       bookAppointment: 'Sitzungen und Erlebnisse entdecken',
       discoverServices: 'Reiki-Ausbildungen ansehen'
