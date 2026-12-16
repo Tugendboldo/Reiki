@@ -18,7 +18,7 @@ export const translations = {
       discoverServices: 'Reiki-Ausbildungen ansehen'
     },
     manifesto: {
-      lines: ['Ein eigener Rhythmus.', 'Ein Körper, der lauscht.', 'Eine Praxis mit Wurzeln.'],
+      lines: ['Ein eigener Rhythmus.', 'Ein lauschender Körper.', 'Eine verwurzelte Praxis.'],
       paragraphs: [
         'Manchmal brauchen wir Abstand vom Lärm des Alltags und einen Raum, um einfach da zu sein, zu spüren und zuzuhören.',
         'Meine Arbeit verbindet die Einfachheit und Tiefe des tibetischen Usui-Reiki und traditioneller japanischer Praktiken mit bewusster Bewegung, bioenergetischer Massage und kreativer Erkundung. Durch freien Tanz, Schreiben, Geschichten, Symbole und Gestalten mit den Händen lade ich dich ein, das zu erforschen, wofür manchmal die Worte fehlen, das sich aber auf andere Weise ausdrücken kann.',
