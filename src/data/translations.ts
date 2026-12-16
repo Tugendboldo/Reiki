@@ -501,7 +501,7 @@ export const translations = {
         'Desde la quietud de una sesión individual hasta la libertad del movimiento y la creación colectiva, cada experiencia es una invitación a explorar tu propio ritmo — con sensibilidad, respeto y presencia.'
       ],
       cards: [
-        { title: 'La práctica', text: 'Mi trabajo reúne la sencillez y la profundidad de las prácticas de Reiki tradicional japonés con el Reiki Usui Tibetano, el movimiento consciente y la exploración creativa.\n\nA través de la danza libre, la escritura, los relatos y la creación artística con imágenes y elementos simbólicos, te invito a descubrir nuevas formas de expresión, más allá de las palabras.\n\nUn espacio donde la quietud, el movimiento y la creatividad se encuentran, respetando siempre tu propio ritmo.' },
+        { title: 'La práctica', text: 'En mi trabajo uno la sencillez y la profundidad de la práctica tradicional del Reiki japonés con el Reiki Usui Tibetano, el movimiento consciente y la exploración creativa. A través de la danza, la escritura y la creación manual, te invito a descubrir nuevas formas de expresión más allá de las palabras.' },
         { title: 'La comunidad', text: 'Creo en el valor de los procesos personales y también en la riqueza de crear en comunidad: compartir historias, escuchar otras voces, descubrir nuevas perspectivas y dar espacio a nuestra imaginación.' },
         { title: 'Tu ritmo', text: 'Desde la quietud de una sesión individual hasta la libertad del movimiento y la creación colectiva, cada experiencia es una invitación a explorar tu propio ritmo — con sensibilidad, respeto y presencia.' }
       ],
