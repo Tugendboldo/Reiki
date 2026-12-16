@@ -12,8 +12,8 @@ export const translations = {
     },
     hero: {
       badge: 'USUI-REIKI-MEISTERIN · TRADITIONELLE JAPANISCHE PRAKTIKEN · ONLINE UND VOR ORT',
-      title: 'Zurück zu deinen Wurzeln.\nDem Feinen lauschen.\nDeinen Rhythmus achten.',
-      subtitle: 'Bewusste Bewegung und kreatives Gestalten.',
+      title: 'Verwurzeln. Das Leise hören. Deinen Rhythmus ehren.',
+      subtitle: 'Usui-Reiki, traditionelle japanische Praktiken, bewusste Bewegung und kreatives Gestalten — live online von überall und vor Ort in Hannover.',
       bookAppointment: 'Sitzungen und Erlebnisse entdecken',
       discoverServices: 'Reiki-Ausbildungen ansehen'
     },
@@ -487,8 +487,8 @@ export const translations = {
     },
     hero: {
       badge: 'MAESTRA DE REIKI USUI · PRÁCTICAS TRADICIONALES JAPONESAS · ONLINE Y PRESENCIAL',
-      title: 'Volver a tu raíz.\nEscuchar lo sutil.\nHonrar tu ritmo.',
-      subtitle: 'Movimiento consciente y creación manual.',
+      title: 'Volver a tu raíz. Escuchar lo sutil. Honrar tu ritmo.',
+      subtitle: 'Reiki Usui, prácticas tradicionales japonesas, movimiento consciente y creación manual — online en directo desde cualquier lugar y presencial en Hannover.',
       bookAppointment: 'Descubrir sesiones y experiencias',
       discoverServices: 'Explorar formaciones de Reiki'
     },
